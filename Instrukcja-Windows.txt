@@ -1,0 +1,180 @@
+Locktopus Morph X 4.5.2
+
+Locktopus Morph X — Personal Cryptographic Data Protection System
+Jeśli chcesz chronić dokumenty, zdjęcia lub inne pliki, utwórz sejf. Jeśli chcesz mieć pod ręką loginy, hasła i kody do kont, utwórz bazę haseł. Możesz korzystać z każdego z tych rozwiązań osobno. Możesz też schować bazę wewnątrz sejfu i otwierać ją drugim hasłem.
+
+Zarówno sejf, jak i samodzielna baza są zapisane w pliku z rozszerzeniem .dat. W tej instrukcji nazywamy go plikiem DAT. To właśnie w nim znajdują się Twoje dane. Sama instalacja programu na innym urządzeniu nie przeniesie ich za Ciebie.
+
+Zanim zaczniesz pracę w Windows
+Rozpakuj cały pobrany pakiet ZIP do jednego folderu i uruchom program z tego folderu. Plik EXE korzysta z bibliotek znajdujących się obok niego. Jeśli system poprosi o środowisko uruchomieniowe, wybierz Microsoft .NET Desktop Runtime 10 dla Windows x64.
+
+Na pulpicie rozwiń Sejfy lub Bazy haseł. Jeśli widzisz tylko pierwszy plik, rozwiń również listę w tej sekcji. Powrót na pulpit pozwala przełączyć się między otwartymi plikami. Gdy odchodzisz od komputera, wybierz blokadę lub użyj Ctrl+Shift+L w aktywnym oknie programu.
+
+Jak utworzyć pierwszy sejf lub bazę
+1. W Konfiguracji wybierz sposób otwierania pliku. Jeśli chcesz podawać tylko hasło, wybierz profil Standard. Gdy wybierzesz profil wymagający dodatkowych plików, przygotuj też osobne miejsce na ich przechowywanie.
+
+2. Na pulpicie wybierz tworzenie nowego sejfu lub nowej bazy w odpowiedniej sekcji. Nadaj plikowi nazwę, która pomoże Ci go rozpoznać. Nazwa jest widoczna również po zablokowaniu pliku.
+
+3. Ustaw niepowtarzalne hasło o długości co najmniej 15 znaków. Możesz użyć generatora. Zanim zatwierdzisz, upewnij się, że potrafisz je odtworzyć lub masz bezpiecznie zapisaną kopię poza tworzonym plikiem. Jeśli program poprosi o zapis klucza lub udziałów, zachowaj także te pliki.
+
+4. Dodaj na próbę jeden dokument lub wpis. Poczekaj na zakończenie zapisu, zablokuj plik i otwórz go ponownie podstawową metodą. Dopiero gdy zobaczysz zapisany element, przenieś pozostałe dane i wykonaj kopię na innym nośniku.
+
+Jak otworzyć istniejący plik i co oznacza podpięcie
+Jeżeli masz już plik DAT, wybierz go w sekcji odpowiadającej jego zawartości. Podpięcie zapamiętuje, gdzie plik się znajduje. Gdy edytujesz podpiętą bazę, zapisujesz zmiany w tym właśnie miejscu. Odpięcie usuwa pozycję z pulpitu i pozostawia plik na dysku lub w chmurze. Polecenie usunięcia pliku ma inny skutek i może skasować Twoje dane.
+
+Gdy masz kilka plików o tej samej nazwie, przed edycją sprawdź ich lokalizacje. Po przeniesieniu pliku wskaż jego nowe położenie. Jeśli kopia otwiera się tylko do odczytu, sprawdź, którą wersję wybrano do edycji i czy masz prawo zapisu w jej folderze.
+
+Dokumenty w sejfie i ich jawne kopie
+Po odblokowaniu sejfu rozwiń Dokumenty i wybierz dodawanie plików. Locktopus umieszcza w sejfie zaszyfrowaną kopię. Na przykład po dodaniu skanu umowy z folderu Pobrane oryginał nadal leży w Pobranych i można go otworzyć bez hasła do sejfu.
+
+Jeśli zapiszesz odszyfrowany dokument poza sejfem, powstanie kolejna zwykła kopia. Zmiany wprowadzone w niej w edytorze nie wrócą same do sejfu. Dodaj poprawioną wersję i sprawdź jej zawartość przed usunięciem poprzedniej. Nie zakładaj, że usunięty dokument znajdziesz w koszu wpisów bazy haseł.
+
+Kiedy warto umieścić bazę w sejfie
+Jeżeli chcesz przenosić razem dokumenty i powiązane z nimi hasła, otwórz sejf i odszukaj sekcję Bazy haseł. Wybierz „Nowa baza”, aby zacząć od pustej bazy, albo „Dodaj bazę”, aby wstawić kopię istniejącej bazy DAT.
+
+Przy dodawaniu program prosi o dane dostępu, żeby sprawdzić wybraną bazę. Po sprawdzeniu pozostajesz w sejfie, a kopia jest zablokowana. Aby zobaczyć wpisy, otwórz tę kopię z listy baz i odblokuj ją. Zapis zmian w bazie wewnętrznej zmienia także plik sejfu. Oryginał poza sejfem pozostaje niezależny.
+
+Do sejfu i bazy wybierz różne hasła. Jeśli chcesz odzyskać każdą z tych warstw w razie utraty hasła, przygotuj osobne karty odzyskiwania dla sejfu oraz dla znajdującej się w nim bazy.
+
+Jak zapisać login i później go odnaleźć
+Otwórz bazę, wybierz kategorię i dodaj wpis. W nazwie wpisz coś, co odróżnia konto od innych, na przykład „Poczta prywatna”. Login to nazwa użytkownika lub adres e-mail, którego używasz podczas logowania. W polu adresu strony zapisz właściwy adres serwisu, żeby móc go sprawdzić przed wklejeniem hasła.
+
+Jeżeli potrzebujesz miejsca na numer klienta lub dodatkowy kod, dodaj pole, nadaj mu nazwę i wpisz wartość. Opcja „Ukryj wartość” zasłania tekst na ekranie. Po zapisaniu wpisu wyszukaj go po nazwie lub loginie. Przed skopiowaniem danych upewnij się, że masz otwarte właściwe konto i właściwą stronę.
+
+Porządkowanie wpisów na komputerze
+Naciśnij Ctrl+F, aby przejść do wyszukiwania. Możesz zawęzić wyniki, wpisując na przykład #dom, login:anna albo url:example.org. Kliknięcie nagłówka kolumny zmienia kolejność wyników. Aby przenieść wpis, przeciągnij go na wybraną kategorię.
+
+Co zrobić po zmianie hasła do serwisu
+Po udanej zmianie hasła na stronie otwórz właściwy wpis, zaktualizuj go i zapisz. Sama edycja wpisu w Locktopusie nie zmienia hasła w serwisie. Jeśli wpiszesz błędną wartość, zajrzyj do historii wpisu. Przywracanie pól nie przywraca wcześniejszej treści załączników.
+
+Usunięte wpisy odszukasz w koszu bazy. Przed jego opróżnieniem sprawdź, czy nie ma tam potrzebnych załączników. Limity historii obowiązują dla całej bazy. Ustawienie limitu na zero usuwa historię przy zapisie i wyłącza zachowywanie kolejnych wersji. Wcześniejsze kopie pliku nadal mogą zawierać stare hasła.
+
+Kody jednorazowe i sekret TOTP
+Gdy serwis proponuje logowanie z aplikacją uwierzytelniającą, wyświetla kod QR lub długi klucz tekstowy. W edytorze wpisu wybierz TOTP. Wprowadź ten klucz lub wczytaj obraz kodu QR. Nie wpisuj w pole sekretu krótkiego kodu, który zmienia się co kilkadziesiąt sekund.
+
+Wpisz w serwisie bieżący kod pokazany przez Locktopus i sprawdź, czy został przyjęty. Jeżeli kody nie działają, sprawdź automatyczne ustawienie czasu oraz wybrane konto. Zachowaj kody awaryjne serwisu w osobnym miejscu.
+
+Do zwykłego logowania kopiuj tylko bieżący kod. Osoba, która pozna sekret, może wytwarzać kolejne kody. Jeśli zapiszesz sekret i hasło w tej samej bazie, jej odblokowanie daje dostęp do obu. W przypadku szczególnie ważnych kont rozważ oddzielne urządzenie do generowania kodów.
+
+Jak dodać załącznik do wpisu
+W edytorze wpisu odszukaj Załączniki. Jeśli plik ma wymagać osobnego hasła, wybierz tę ochronę przed wskazaniem pliku. Dodaj plik, zatwierdź zmiany i zapisz cały wpis. Otwórz go ponownie i sprawdź, czy potrafisz odczytać załącznik. Plik źródłowy nadal pozostaje w miejscu, z którego go dodano.
+
+Gdy zapisujesz odszyfrowany załącznik poza bazą, nowa kopia traci ochronę bazy. Jeśli do załącznika utworzysz dodatkowy klucz lub udziały, przechowuj je oddzielnie. Nie umieszczaj jedynej kopii klucza do bazy wewnątrz niej. Bez klucza nie dotrzesz do załącznika.
+
+Jak korzystać z generatora i trenera
+W Narzędziach otwórz generator. Do konta, którego hasło będziesz kopiować, wygodne jest długie losowe hasło znakowe. Jeśli często wpisujesz hasło ręcznie, wypróbuj frazę ze słów, krótką historię MorphPhrase lub wymawialne słowa z sylab MorphSyllable. Zmiana ustawień może od razu wylosować inny tekst.
+
+W MorphTrainer obejrzyj hasło, a następnie odtwarzaj kolejne części i całość. Odstępy dodane przez trenera dla czytelności pomiń, ale zachowaj faktyczne spacje, wielkość liter i znaki hasła. Ikona oka pozwala sprawdzić, co wpisujesz. Ćwiczenie nie zastępuje zapisania hasła w miejscu, w którym będzie używane.
+
+Liczba bitów przy wyniku generatora zależy od tego, spośród ilu możliwości losowano i jak często może wypaść dany wynik. Dla tekstu wpisanego samodzielnie ocena jest przybliżona. Entropia Shannona w bitach na znak opisuje rozkład znaków. Nie mówi, jak szybko ktoś odgadnie znane powiedzenie.
+
+Jaki słownik przygotować do losowania
+Do zwykłych fraz przygotuj plik tekstowy UTF-8 z jednym słowem w każdym wierszu. W Słownikach możesz połączyć kilka źródeł. Eksport TXT daje czytelny plik. Do otwarcia sejfu potrzebujesz dokładnego hasła, a sam słownik nie pozwoli odtworzyć losowania.
+
+MorphSyllable przyjmuje plik TXT do 4 MiB. Wpisz po jednej sylabie w wierszu, każdą o długości od 1 do 8 liter. Po zastosowaniu filtrów muszą pozostać co najmniej dwie różne sylaby. Własny plik w MorphSyllable lub MorphPhrase zastępuje słownik wbudowany na czas korzystania z generatora. Sprawdź widoczną nazwę pliku. Odłącz go lub zamknij generator, aby wrócić do słownika wbudowanego.
+
+Jak ułożyć słownik do historii MorphPhrase
+Wybierz język opowieści, liczbę zdań i długość zdania. Jeśli chcesz użyć własnych słów, przygotuj plik TXT w kodowaniu UTF-8 o wielkości do 256 KiB. Każdy wiersz zawiera nazwę kategorii, średnik i wyraz zapisany małymi literami. Program potrzebuje informacji, kto wykonuje czynność, co robi i na czym. Oto przykład zapisu dla języka polskiego.
+kto;zegarmistrz
+czyn;wylicytował/wylicytowało
+co;karuzelę
+
+W polskich zdaniach podaj obie formy czasownika rozdzielone ukośnikiem i nazwę przedmiotu w bierniku. Możesz dodać określenia, na przykład „jak;brawurowo” i „jaka;tęczową”. Przykład pokazuje składnię. Do prawdziwego losowania przygotuj wiele różnych słów w każdej kategorii, ponieważ z kilku pozycji powstanie bardzo mało różnych haseł.
+
+Jak dobrać profil ochrony
+Standard pozwala otwierać plik samym hasłem. Zaawansowany wymaga także pliku klucza lub udziałów. Maksymalny, Ultra i Extreme wymagają hasła i odpowiedniej liczby udziałów. Każdy z tych trzech profili zwiększa też wymagania dotyczące pamięci i czasu otwierania. Wybierz Własny, jeśli chcesz ustawić parametry samodzielnie.
+
+Argon2id to sposób przetwarzania hasła na materiał potrzebny do otwarcia pliku. Więcej pamięci i przebiegów zwiększa koszt każdej próby, również Twojej. W Konfiguracji skorzystaj z kalibracji, a przed przeniesieniem danych sprawdź plik na najsłabszym urządzeniu. Ustawienie odpowiednie dla komputera może przekraczać możliwości telefonu.
+
+Program odczytuje parametry potrzebne do otwarcia z konkretnego pliku. Nie musisz przepisywać ustawień na drugim urządzeniu. Zmiana profilu w Konfiguracji nie zmienia ochrony zapisanej wcześniej bazy ani sejfu.
+
+Jak przechowywać plik klucza i udziały Shamira
+Jeżeli wybrano plik klucza, przy zwykłym otwieraniu potrzebujesz zarówno hasła do DAT, jak i właściwego pliku klucza. Zachowaj jego kopię oddzielnie. Polecenie „Zabezpiecz klucz” tworzy kopię klucza chronioną dodatkowym hasłem. Sprawdź ją przy otwieraniu DAT. Niezabezpieczony oryginał nadal działa, więc ustal, co zrobisz ze wszystkimi jego kopiami.
+
+W przypadku udziałów Shamira ustalasz, ile plików powstanie i ile z nich trzeba przedstawić. Przy ustawieniu 2 z 3 podajesz hasło do DAT oraz dowolne dwa różne udziały z właściwego zestawu. Dwie kopie tego samego udziału liczą się jako jeden. Rozmieść pliki tak, aby awaria jednego nośnika nie pozbawiła Cię dostępu. Zachowaj również hasło udziałów, jeżeli zostało ustawione.
+
+Sprawdzenie jednego udziału nie potwierdza jeszcze, że otworzysz sejf. Przetestuj wymagany zestaw z właściwym DAT. Ponowny podział może pozostawić wcześniejszy zestaw w użyciu. Jeśli dawne udziały mogły trafić do innej osoby, wykonaj pełną wymianę kluczy.
+
+Jak przygotować karty MorphRecovery na wypadek utraty hasła
+Dopóki możesz otworzyć plik, wejdź w jego Zabezpieczenia i wybierz MorphRecovery. Karta Standard pozwala odzyskać dostęp jednej osobie. Karty Shamira wybierz wtedy, gdy chcesz rozdzielić tę możliwość między kilka osób lub miejsc. Przykładowo możesz przygotować trzy karty, z których wystarczą dwie różne.
+
+Zapisz karty w PDF lub je wydrukuj. Dokończ weryfikację w kreatorze i upewnij się, że odzyskiwanie jest włączone dla tego pliku. Wykonaj próbę odzyskiwania bez zmiany poświadczeń. Do próby użyj dokumentów, które faktycznie zamierzasz przechowywać. Po aktywacji wykonaj nową kopię DAT.
+
+Każdy, kto ma właściwy DAT i wystarczającą liczbę kart, może przejąć dostęp. Nie trzymaj PDF obok DAT ani wszystkich kart progowych w jednym folderze. Sprawdź również, gdzie zapisują się pobrane dokumenty i czy trafiają do chmury. Drukarka może przechowywać kopie wydruków.
+
+Co zrobić, jeśli nie pamiętasz hasła
+Przy otwieraniu właściwego pliku wybierz „Odzyskaj dostęp”. Ta możliwość pojawia się tylko dla pliku z aktywnym odzyskiwaniem. Użyj karty Standard albo wymaganej liczby różnych kart Shamira. Możesz wczytać PDF lub zdjęcie karty, zeskanować kod QR albo wpisać lub wkleić sam blok oznaczony jako kod odzyskiwania. Nie kopiuj instrukcji ani numeru karty.
+
+Karty awaryjne działają inaczej niż zwykłe pliki udziałów. Do odzyskania wystarczą właściwy plik DAT i wymagane karty. Nie musisz znać starego hasła ani mieć pierwotnego klucza czy udziałów. Po odzyskaniu ustaw nowy dostęp, sprawdź go i przygotuj nowy zestaw kart.
+
+Jeśli nie widzisz polecenia odzyskiwania, sprawdź, czy otwierasz kopię zapisaną po aktywacji kart. Bez działającej metody dostępu nie ma centralnego resetu hasła. Karta nie zawiera dokumentów ani wpisów i nie odtworzy utraconego pliku DAT.
+
+Jak włączyć Windows Hello
+Otwórz plik zwykłą metodą, wejdź w Zabezpieczenia i wybierz „Włącz Windows Hello”. Po zablokowaniu otwórz ten sam plik i wybierz odblokowanie przez Windows Hello. Jeśli baza jest wewnątrz sejfu, najpierw otwórz sejf. Dostęp do bazy skonfiguruj oddzielnie.
+
+Powiązanie zależy od konta Windows, komputera i położenia pliku. Przed przeniesieniem pliku sprawdź podstawową metodę dostępu i wyłącz dotychczasowe powiązanie. Po przeniesieniu możesz skonfigurować je ponownie. Nie każdy komputer, na którym można potwierdzić operację PIN-em, obsługuje również zabezpieczenie klucza potrzebnego do otwarcia pliku.
+
+Jak zmienić hasło lub wymienić klucze
+Przed zmianą wykonaj kopię. W Konfiguracji wybierz docelowy profil, a następnie otwórz właściwy plik do edycji i przejdź do Zabezpieczeń. Zwykła zmiana dostępu pozwala ustawić nowe dane otwierania pliku, ale zachowuje klucze szyfrujące jego zawartość.
+
+Jeżeli ktoś mógł poznać hasło i zdobyć kopię pliku lub klucza, wybierz pełną wymianę kluczy. Program ponownie zaszyfruje dane. Ta operacja może wymagać dodatkowego miejsca i czasu. Korzystaj z niej także wtedy, gdy chcesz zastosować do istniejącego pliku nowe maskowanie lub limit katalogu.
+
+Starsze kopie nadal można otworzyć danymi lub kartami pasującymi do tych kopii. Po zmianie sprawdź nowe dane dostępu, odtwórz potrzebne powiązania i karty, a następnie wykonaj świeżą kopię.
+
+Dlaczego rozmiar DAT różni się od ilości danych
+Maskowanie rozmiaru uzupełnia plik wolnym miejscem, aby z jego wielkości trudniej było odgadnąć ilość danych. Plik może rosnąć skokowo, na przykład co 16 MiB. Przy stałej pojemności zajmuje od razu wybrany rozmiar. Część miejsca jest potrzebna do szyfrowania i odnajdywania zawartości. Nazwa, czas zmiany i rozmiar całego pliku pozostają widoczne.
+
+Przykład. Ustawiasz stałą pojemność 100 MiB i limit katalogu bazy 16 MiB. Na dysku widzisz plik o wielkości około 100 MiB. Wpisy, historia, kosz i opisy załączników nadal muszą zmieścić się w 16 MiB. Treść załączników zajmuje osobne miejsce w tym samym pliku. Zwiększenie pojemności DAT nie zmienia automatycznie limitu katalogu.
+
+Katalog bazy można ustawić w zakresie 1–128 MiB. Załączniki razem z tymi w koszu mają łączny limit 128 MiB. Dodatkowo obowiązuje limit pojedynczego dodawanego pliku i dostępne miejsce w DAT. Limity katalogu haseł nie dotyczą dokumentów sejfu. Wewnętrzna baza wraz z dopełnieniem może zajmować najwyżej 256 MiB.
+
+Jak ustawić kopie zapasowe w Windows
+Otwórz Konfigurację, przejdź do „Dostęp i prywatność”, a następnie do „Kopie i kontrola zapisu”. Włącz kopię przed każdą zmianą, wybierz folder, zastosuj ustawienia i zapisz konfigurację. Domyślne miejsce możesz otworzyć w Eksploratorze plików, wklejając w pasek adresu poniższą ścieżkę.
+
+%LOCALAPPDATA%\Locktopus Morph X\Kopie
+
+Domyślny folder kopii jest wspólny dla sejfów i baz i nie zależy od numeru wersji programu. Aby do niego wrócić, wybierz „Przywróć domyślny”, zastosuj zmianę i zapisz konfigurację. Baza wewnętrzna znajduje się w kopii całego sejfu. Po zmianie folderu poprzednie kopie zostają w dawnym miejscu. Gdy program nie może wykonać wymaganej kopii, sprawdź dostęp do wybranego dysku i ilość wolnego miejsca, a następnie ponów zapis.
+
+Jak przenieść dane na drugi sprzęt i uniknąć konfliktu
+Poczekaj, aż program skończy zapisywać, i zablokuj plik. Możesz skopiować zamknięty DAT na inny dysk lub do chmury. Jeśli korzystasz z synchronizacji, zaczekaj na jej zakończenie, zanim otworzysz plik na drugim urządzeniu. Plik klucza lub wymagane udziały przenieś osobno.
+
+Najprościej edytować tylko jedną kopię. Wyobraź sobie, że na komputerze zmieniasz hasło, a na telefonie dopisujesz notatkę do starszej kopii. Oba pliki mogą być poprawne, ale żaden nie zawiera obu zmian. Nie nadpisuj jednego drugim. Zapisz je pod różnymi nazwami, sprawdź oba i przenieś brakujące informacje do wybranej wersji.
+
+Numer rewizji pomaga rozpoznać kolejne zapisy. Sprawdzenie integralności w Zabezpieczeniach służy do wykrywania uszkodzeń. Poprawny wynik nie oznacza, że kopia jest najnowsza. Po błędzie zapisu zachowaj także kopię oznaczoną jako niepotwierdzona, jeśli jest dostępna. Sprawdź ją przed usunięciem jakiegokolwiek pliku.
+
+Kiedy wystarczy kopia podróżna
+Jeżeli w podróży potrzebujesz tylko kilku kont, zaznacz odpowiednie wpisy w bazie i wybierz „Kopia podróżna”. Utwórz nowy DAT z własnymi danymi dostępu. Trafią do niego nazwy, kategorie, loginy, hasła i adresy stron. Sprawdź przed wyjazdem, czy możesz się zalogować. Jeśli serwis wymaga kodu jednorazowego, zapewnij sobie oddzielny dostęp do kodów. Kopia podróżna nie zastępuje pełnej kopii bazy.
+
+Jak przenieść hasła z pliku KDBX
+KDBX to format baz używany między innymi przez KeePassXC i KeePassDX. Zachowaj oryginalny plik. Otwórz docelową bazę w Locktopusie, wybierz import KDBX i wskaż plik źródłowy. Podaj dane do otwarcia KDBX, a nie hasło do docelowej bazy DAT.
+
+Przed zatwierdzeniem przeczytaj podsumowanie. Jeśli wybierzesz aktualizację, program porównuje kategorię, tytuł i login. Gdy kilka wpisów pasuje do tego samego zestawu danych, program pomija niejednoznaczną aktualizację. Sprawdź pominięte pozycje. Załącznik o nazwie już użytej we wpisie nie zostanie zastąpiony w trybie aktualizacji.
+
+Po imporcie sprawdź kilka wpisów, pola dodatkowe i załączniki. Od tej chwili edytujesz dane w DAT. Zmiany nie zapisują się automatycznie w źródłowym KDBX.
+
+Jak przekazać bazę do innego programu
+KeePassXC i KeePassDX nie otwierają pliku DAT Locktopusa. Otwórz bazę w Locktopusie, wybierz eksport KDBX i ustaw nowe hasło dla eksportu. Zdecyduj, czy dołączyć sekrety TOTP i załączniki. W wyeksportowanym pliku do odczytu dołączonych załączników wystarcza hasło do KDBX. Ich osobne zabezpieczenia z DAT nie są przenoszone.
+
+Eksport obejmuje aktywne wpisy, grupy i pola własne. Historia, kosz, tagi Morph, ulubione i terminy pozostają w źródłowej bazie. Sprawdź także notatki oraz pola własne, bo mogą zawierać dane, których nie chcesz przekazać.
+
+Limit 32 MiB obowiązuje zarówno dla pliku KDBX, jak i dla jego zawartości po rozpakowaniu. Nawet mały plik może przekroczyć drugi limit. Gdy eksport jest za duży, spróbuj ponownie bez załączników i zabezpiecz je osobno. Otwórz wynik w docelowym programie i porównaj zawartość, zanim zrezygnujesz z oryginału.
+
+Co dzieje się podczas zapisu i blokowania
+Podczas zapisu program może wykorzystać niezmienione zaszyfrowane fragmenty DAT i zapisać tylko zmienione dane. Niektóre operacje, w tym pełna wymiana kluczy, wymagają ponownego zapisania całości. Zostaw wolne miejsce na kopię i plik tymczasowy. Nawet po niewielkiej zmianie dostawca chmury może przesłać cały plik.
+
+W Konfiguracji sprawdź czas blokowania po przejściu do innej aplikacji. Domyślne 180 sekund to trzy minuty. Ustawienie zera oznacza natychmiastową blokadę. Jeśli chcesz mieć chwilę na skopiowanie hasła z innego programu, ustaw odpowiedni czas. Gdy odkładasz urządzenie, zablokuj dostęp samodzielnie.
+
+Jak odczytać ostrzeżenia i chronić otwartą sesję
+Jeśli przy Zabezpieczeniach widzisz wykrzyknik, otwórz tę sekcję dla konkretnego pliku i przeczytaj zalecenie. Brak zapisanej kontroli bieżącej wersji oznacza, że warto wykonać pełne sprawdzenie integralności. Sam brak wyniku nie jest dowodem uszkodzenia. Jeśli kontrola zgłosi błąd, zachowaj oryginał i sprawdź niezależną kopię.
+
+Szyfrowanie XChaCha20-Poly1305 chroni zapisaną treść i pozwala wykryć zmianę chronionych danych. Kiedy wyświetlasz lub kopiujesz hasło, przez pewien czas jest ono dostępne w czytelnej postaci. Ochrona pól w pamięci nie zabezpieczy przed osobą patrzącą na ekran. Wklejaj tylko do właściwego okna, a w nazwach plików, wpisów i pól nie umieszczaj sekretów. Nazwy mogą trafić do dziennika lokalnego.
+
+Ochrona na komputerze i kontrola pakietu ZIP
+W sekcji „Dostęp i prywatność” ustaw czas wyświetlania hasła i zasady kopiowania. Jeśli włączysz blokadę po odłączeniu nośnika, sprawdź, czy wybrano właściwy nośnik klucza. W Stanie ochrony zobaczysz również, czy system pozwolił zablokować w pamięci bufory kluczy. Nie oznacza to, że każda kopia tekstu w pamięci komputera jest zaszyfrowana.
+
+Aby sprawdzić pobrany program, w Konfiguracji rozwiń System i wybierz „Sprawdź pakiet ZIP”. Użyj sumy SHA-256 dla całego pobranego ZIP z zaufanego źródła. Suma pliku EXE będzie inna. Jeśli wyniki się różnią, upewnij się, że wybrano właściwy pakiet i odpowiadającą mu sumę. Nie używaj niezweryfikowanej kopii.
+
+Autor i licencje
+Autorem programu Locktopus Morph X jest Witold Parafiniuk. Program jest bezpłatny do prywatnego, niekomercyjnego użytku domowego. Możesz instalować go na własnych urządzeniach i wykonywać kopie na własny użytek. Użytek zarobkowy, firmowy lub zawodowy wymaga zgody autora.
+
+Prawa do programu zachowuje Witold Parafiniuk. Biblioteki i inne składniki pochodzące od pozostałych autorów podlegają ich własnym licencjom. Teksty licencji i informacje o tych składnikach są dołączone do pakietu aplikacji.
