@@ -7,6 +7,18 @@ Ochrona dokumentów i haseł • Autor programu – Witold Parafiniuk
 | Windows x64 | [Pobierz ZIP](https://github.com/Vincenty64/Locktopus-Download/raw/refs/heads/main/Locktopus-Morph-X-4.5.2-R1-Windows-x64.zip) | Zainstaluj .NET Desktop Runtime 10 x64, rozpakuj cały folder i uruchom plik EXE. |
 | Android 11 lub nowszy | [Pobierz APK](https://github.com/Vincenty64/Locktopus-Download/raw/refs/heads/main/Locktopus-Morph-X-4.5.2-Android.apk) | Otwórz APK na urządzeniu arm64-v8a lub x86_64. |
 
+## Słowniki
+
+[Pobierz wszystkie słowniki (ZIP)](https://github.com/Vincenty64/Locktopus-Download/raw/main/Slowniki/Locktopus-Slowniki.zip) · [Sumy SHA-256](https://github.com/Vincenty64/Locktopus-Download/raw/main/Slowniki/SHA256.txt)
+
+Rozpakuj ZIP i wybierz w aplikacji plik TXT odpowiedni dla generatora. Możesz też pobrać pojedynczy plik z tabeli.
+
+| Generator | Polski | Angielski |
+|---|---|---|
+| MorphPhrase – historie | [PL · 500](https://github.com/Vincenty64/Locktopus-Download/raw/main/Slowniki/MorphPhrase-PL-500.txt) | [EN · 500](https://github.com/Vincenty64/Locktopus-Download/raw/main/Slowniki/MorphPhrase-EN-500.txt) |
+| MorphSyllable – sylaby | [PL · 500](https://github.com/Vincenty64/Locktopus-Download/raw/main/Slowniki/MorphSyllable-PL-500.txt) | [EN · 500](https://github.com/Vincenty64/Locktopus-Download/raw/main/Slowniki/MorphSyllable-EN-500.txt) |
+| Zwykłe frazy | [Phrase_pl.txt](https://github.com/Vincenty64/Locktopus-Download/raw/main/Slowniki/Phrase_pl.txt) | — |
+
 Przed aktualizacją wykonaj kopię zapasową danych i porównaj SHA-256 pobranego pliku z [sumami kontrolnymi](SHA256.txt).
 
 [Instrukcja Windows](Instrukcja-Windows.txt) • Na Androidzie otwórz README w aplikacji.
