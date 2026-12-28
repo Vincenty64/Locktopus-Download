@@ -17,7 +17,7 @@ Rozpakuj ZIP i wybierz w aplikacji plik TXT odpowiedni dla generatora. Możesz t
 |---|---|---|
 | MorphPhrase – historie | [PL · 500](https://github.com/Vincenty64/Locktopus-Download/raw/main/Slowniki/MorphPhrase-PL-500.txt) | [EN · 500](https://github.com/Vincenty64/Locktopus-Download/raw/main/Slowniki/MorphPhrase-EN-500.txt) |
 | MorphSyllable – sylaby | [PL · 500](https://github.com/Vincenty64/Locktopus-Download/raw/main/Slowniki/MorphSyllable-PL-500.txt) | [EN · 500](https://github.com/Vincenty64/Locktopus-Download/raw/main/Slowniki/MorphSyllable-EN-500.txt) |
-| Zwykłe frazy | [Phrase_pl.txt](https://github.com/Vincenty64/Locktopus-Download/raw/main/Slowniki/Phrase_pl.txt) | — |
+| Zwykłe frazy | [Phrase_pl.txt](https://github.com/Vincenty64/Locktopus-Download/raw/main/Slowniki/Phrase_pl.txt) | [Phrase_en.txt](https://github.com/Vincenty64/Locktopus-Download/raw/main/Slowniki/Phrase_en.txt) |
 
 Przed aktualizacją wykonaj kopię zapasową danych i porównaj SHA-256 pobranego pliku z [sumami kontrolnymi](SHA256.txt).
 
