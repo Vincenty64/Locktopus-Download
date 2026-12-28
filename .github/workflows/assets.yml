@@ -1,5 +1,7 @@
 name: Liczniki pobrań
 on:
+  schedule:
+    - cron: "23 * * * *"
   workflow_dispatch:
   release:
     types: [published]
@@ -8,7 +10,7 @@ permissions:
 concurrency: download-assets
 jobs:
   assets:
-    if: github.event_name == 'workflow_dispatch' || !github.event.release.prerelease
+    if: github.event_name != 'release' || !github.event.release.prerelease
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v6
@@ -36,3 +38,12 @@ jobs:
               [[ $digest == "$current" ]]
             fi
           done
+          gh api "repos/$GITHUB_REPOSITORY/releases/tags/$tag" > "$RUNNER_TEMP/release.json"
+          python3 .github/counts.py "${files[@]}"
+          if ! git diff --quiet -- README.md; then
+            git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m 'Aktualizuj liczniki pobrań' -- README.md
+            git push origin HEAD:main
+          fi
+          if [[ -f "$RUNNER_TEMP/notes.md" ]]; then
+            gh release edit "$tag" --notes-file "$RUNNER_TEMP/notes.md"
+          fi

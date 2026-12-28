@@ -1,15 +1,21 @@
 # Locktopus Morph X 4.5.2
 
+<!-- download-counts -->
+**Pobrania tego wydania** · Android APK **0** · Windows ZIP **0** · Słowniki ZIP **0**
+
+GitHub zlicza pobrania załączników. Wyniki odświeżamy co godzinę.
+<!-- download-counts -->
+
 Ochrona dokumentów i haseł • Autor programu – Witold Parafiniuk
 
 | System | Pobierz | Instalacja |
 |---|---|---|
-| Windows x64 | [Pobierz ZIP](https://github.com/Vincenty64/Locktopus-Download/raw/refs/heads/main/Locktopus-Morph-X-4.5.2-R1-Windows-x64.zip) | Zainstaluj .NET Desktop Runtime 10 x64, rozpakuj cały folder i uruchom plik EXE. |
-| Android 11 lub nowszy | [Pobierz APK](https://github.com/Vincenty64/Locktopus-Download/raw/refs/heads/main/Locktopus-Morph-X-4.5.2-Android.apk) | Otwórz APK na urządzeniu arm64-v8a lub x86_64. |
+| Windows x64 | [Pobierz ZIP](https://github.com/Vincenty64/Locktopus-Download/releases/download/v4.5.2-download/Locktopus-Morph-X-4.5.2-R1-Windows-x64.zip) | Zainstaluj .NET Desktop Runtime 10 x64, rozpakuj cały folder i uruchom plik EXE. |
+| Android 11 lub nowszy | [Pobierz APK](https://github.com/Vincenty64/Locktopus-Download/releases/download/v4.5.2-download/Locktopus-Morph-X-4.5.2-Android.apk) | Otwórz APK na urządzeniu arm64-v8a lub x86_64. |
 
 ## Słowniki
 
-[Pobierz wszystkie słowniki (ZIP)](https://github.com/Vincenty64/Locktopus-Download/raw/main/Slowniki/Locktopus-Slowniki.zip) · [Sumy SHA-256](https://github.com/Vincenty64/Locktopus-Download/raw/main/Slowniki/SHA256.txt)
+[Pobierz wszystkie słowniki (ZIP)](https://github.com/Vincenty64/Locktopus-Download/releases/download/v4.5.2-download/Locktopus-Slowniki.zip) · [Sumy SHA-256](https://github.com/Vincenty64/Locktopus-Download/raw/main/Slowniki/SHA256.txt)
 
 Rozpakuj ZIP i wybierz w aplikacji plik TXT odpowiedni dla generatora. Możesz też pobrać pojedynczy plik z tabeli.
 
