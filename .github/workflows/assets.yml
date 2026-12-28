@@ -1,0 +1,38 @@
+name: Liczniki pobrań
+on:
+  workflow_dispatch:
+  release:
+    types: [published]
+permissions:
+  contents: write
+concurrency: download-assets
+jobs:
+  assets:
+    if: github.event_name == 'workflow_dispatch' || !github.event.release.prerelease
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: main
+      - name: Sprawdź i podłącz pliki do wydania
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          tag=$(gh release view --json tagName --jq .tagName)
+          [[ $tag =~ ^v([0-9]+\.[0-9]+\.[0-9]+)-download$ ]]
+          v=${BASH_REMATCH[1]}
+          sha256sum -c SHA256.txt
+          (cd Slowniki && sha256sum -c SHA256.txt)
+          files=(Locktopus-Morph-X-"$v"-*Android.apk Locktopus-Morph-X-"$v"-*Windows-x64.zip Slowniki/Locktopus-Slowniki.zip)
+          [[ ${#files[@]} == 3 ]]
+          for file in "${files[@]}"; do
+            name=${file##*/}
+            digest=sha256:$(sha256sum "$file" | cut -d' ' -f1)
+            current=$(gh api "repos/$GITHUB_REPOSITORY/releases/tags/$tag" --jq ".assets[] | select(.name==\"$name\") | .digest")
+            if [[ -z $current ]]; then
+              gh release upload "$tag" "$file"
+            else
+              [[ $digest == "$current" ]]
+            fi
+          done
