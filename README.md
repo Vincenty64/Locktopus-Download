@@ -15,6 +15,8 @@
 - **Windows x64 (R1)** — zainstaluj .NET Desktop Runtime 10 x64, rozpakuj cały folder i uruchom plik EXE. [Instrukcja Windows](Instrukcja-Windows.txt)
 - **Android 11 lub nowszy (R1)** — otwórz plik APK na urządzeniu arm64-v8a lub x86_64. Instrukcję znajdziesz w aplikacji pod nazwą **README**.
 
+[Nowość w Androidzie R1 – trzy tryby zrzutów ekranu](#zrzuty-ekranu-w-androidzie-r1)
+
 **Przed aktualizacją wykonaj kopię pliku DAT.** Porównaj sumę kontrolną pakietu z wartością podaną dla jego nazwy.
 
 <!-- download-counts -->
@@ -38,7 +40,17 @@ GitHub zlicza pobrania załączników. Wyniki odświeżamy co godzinę.
 - **Dostęp do bazy.** Argon2id przetwarza hasło z losową solą. Zależnie od profilu możesz wymagać także pliku klucza lub określonej liczby udziałów. HKDF wyprowadza osobne klucze do różnych zadań.
 - **Szyfrowanie i integralność.** XChaCha20-Poly1305 szyfruje treść i pozwala wykryć zmiany chronionych danych. Podczas pełnej weryfikacji program sprawdza również drzewo skrótów BLAKE2b.
 - **Morph Memory Shield.** Podczas pracy program chroni klucze sesji i przechowuje w pamięci wybrane pola, m.in. loginy, hasła i notatki, w postaci zaszyfrowanej. Wyświetlanie, edycja i kopiowanie wymagają chwilowego odszyfrowania wartości. Hasło skopiowane do schowka lub dokument wyeksportowany z sejfu wymaga osobnej ochrony.
-- **Ochrona przed przechwytywaniem ekranu.** Na Androidzie aplikacja korzysta z mechanizmu `FLAG_SECURE`. W systemie Windows możesz włączyć ochronę okien. Funkcje te ograniczają widoczność poufnych danych na zrzutach ekranu i nagraniach. Ich skuteczność zależy od systemu i narzędzia do przechwytywania obrazu.
+- **Ochrona okien w Windows.** W konfiguracji możesz włączyć ochronę przed zrzutami i nagrywaniem ekranu. Jej skuteczność zależy od systemu i narzędzia do przechwytywania obrazu.
+
+### Zrzuty ekranu w Androidzie R1
+
+Wybierz **Konfiguracja → Prywatność i schowek → Zrzuty ekranu**, ustaw tryb i zapisz zmiany.
+
+- **Blokuj zawsze** — domyślnie aplikacja używa mechanizmu Androida `FLAG_SECURE`, aby ograniczyć zrzuty i nagrywanie ekranu.
+- **Zezwalaj w tej sesji** — możesz zrobić zrzut, a blokada wróci po zablokowaniu aplikacji, przejściu do innej aplikacji lub wyłączeniu ekranu.
+- **Zezwalaj na stałe** — zgoda pozostaje aktywna również po ponownym uruchomieniu aplikacji. Aby przywrócić ochronę, wybierz **Blokuj zawsze** i zapisz zmiany.
+
+**Oba tryby zezwalające umożliwiają także nagrywanie widocznych haseł, kodów i dokumentów.** Do prezentacji programu używaj fikcyjnych danych.
 
 ### Jak działa schemat podziału sekretu Adiego Shamira?
 

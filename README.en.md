@@ -15,6 +15,8 @@
 - **Windows x64 (R1)** — install .NET Desktop Runtime 10 x64, extract the entire folder and run the EXE. [Windows setup guide](Docs/Windows-4.5.2-EN.txt)
 - **Android 11 or later (R1)** — open the APK on an arm64-v8a or x86_64 device. Select **README** in the app for instructions.
 
+[New in Android R1 – three screenshot modes](#screenshots-on-android-r1)
+
 **Back up your DAT file before updating.** Compare the package checksum with the value listed for that filename.
 
 <!-- download-counts -->
@@ -38,7 +40,17 @@ GitHub counts downloads of release assets. Figures refresh hourly.
 - **Database access.** Argon2id processes your password with a random salt. Depending on the protection profile, you can also require a key file or a minimum number of shares. HKDF derives separate keys for different tasks.
 - **Encryption and integrity.** XChaCha20-Poly1305 encrypts the contents and detects changes to protected data. Full verification also checks a BLAKE2b hash tree.
 - **Morph Memory Shield.** Locktopus protects session keys and keeps selected fields, including usernames, passwords and notes, encrypted in memory. Displaying, editing or copying a value requires briefly decrypting it. Passwords on the clipboard and exported documents need separate protection.
-- **Screen capture protection.** On Android, the app uses `FLAG_SECURE`. On Windows, you can enable window protection. These features help keep sensitive information out of screenshots and screen recordings. Their effectiveness depends on the operating system and the capture tool.
+- **Window protection on Windows.** You can enable protection against screenshots and screen recording in Settings. Its effectiveness depends on the operating system and capture tool.
+
+### Screenshots on Android R1
+
+Go to **Settings → Privacy and clipboard → Screenshots**, choose a mode and save your changes.
+
+- **Always block** — the default setting uses Android’s `FLAG_SECURE` to restrict screenshots and screen recording.
+- **Allow for this session** — you can take screenshots until you lock the app, switch to another app or turn off the screen. Protection then resumes automatically.
+- **Always allow** — permission stays active even after you restart the app. To restore protection, select **Always block** and save your changes.
+
+**Both options that allow screenshots also allow recording visible passwords, codes and documents.** Use fictional data for demonstrations.
 
 ### How does Adi Shamir’s secret sharing scheme work?
 
