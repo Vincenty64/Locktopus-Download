@@ -48,6 +48,8 @@ In this **two-of-three** example, Locktopus creates three share files. Any two c
 
 **A graphical example.** Imagine hiding the number **7**. Draw a straight line that crosses the vertical axis at 7. Choose its slope at random. Suppose it rises by 4 for each step to the right. The three shares correspond to points **A (1, 11)**, **B (2, 15)** and **C (3, 19)**.
 
+![The solid line through A, B and C crosses the vertical axis at 7. The dashed line also passes through A but crosses the axis at 9.](Docs/Shamir.svg)
+
 - **You have only A.** A line starting at 9 and rising by 2 also passes through (1, 11). The point alone cannot tell you whether the hidden number is 7, 9 or another value.
 - **You have A and C.** The line rises by 8 over two steps, or 4 per step. Move one step back from A to the vertical axis and you get **11 − 4 = 7**. You can do this without B. Any other pair determines the same line.
 

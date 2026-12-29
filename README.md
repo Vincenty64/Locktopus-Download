@@ -48,6 +48,8 @@ W przykładzie **„2 z 3”** Locktopus tworzy trzy pliki udziałów. Dowolne d
 
 **Przykład na wykresie.** Wyobraź sobie, że chcemy ukryć liczbę **7**. Rysujemy prostą, która przecina pionową oś na wysokości 7. Jej nachylenie wybieramy losowo. Załóżmy, że za każdy krok w prawo prosta wznosi się o 4. Trzy udziały odpowiadają wtedy punktom **A (1, 11)**, **B (2, 15)** i **C (3, 19)**.
 
+![Prosta ciągła przechodzi przez A, B i C i przecina oś pionową na wysokości 7. Przerywana przechodzi przez A, ale przecina oś na wysokości 9.](Docs/Shamir.svg)
+
 - **Masz tylko A.** Przez punkt (1, 11) przechodzi również prosta, która zaczyna się na wysokości 9 i wznosi się o 2. Sam punkt nie pozwala ustalić, czy ukrytą liczbą jest 7, 9 czy inna wartość.
 - **Masz A i C.** Na dwóch krokach wysokość zmienia się o 8, czyli o 4 na krok. Cofasz się z A o jeden krok do osi pionowej i otrzymujesz **11 − 4 = 7**. Punkt B jest zbędny. Każda inna para wyznaczy tę samą prostą.
 
