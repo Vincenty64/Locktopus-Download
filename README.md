@@ -257,9 +257,9 @@ Znajdziesz w nim również opis ochrony pamięci i ekranu, wskazówki do sprawdz
 
 ## Opis techniczny / Technical guide
 
-**Wydanie 4.5.2 · Windows x64 R1 i Android · 12 stron**
+**Wydanie 4.5.2 R1 · Windows x64 i Android · 25 stron**
 
-Jak program zapisuje hasło do konta i czym różni się ono od hasła do bazy? Przewodnik pokazuje drogę wpisu od formularza do pliku DAT. Zawiera też ćwiczenie, które pozwala sprawdzić zapis i odzyskiwanie na fikcyjnych danych.
+Anna tworzy bazę na laptopie i otwiera ją na telefonie. Jak program sprawdza hasło do DAT, skoro nie zapisuje jego treści? Na tym przykładzie krok po kroku poznasz rolę soli, Argon2id i klucza głównego. Dowiesz się też, czym różni się zmiana hasła od pełnej wymiany kluczy i jak przećwiczyć odzyskiwanie dostępu na fikcyjnych danych.
 
 [**Pobierz PDF po polsku**](https://github.com/Vincenty64/Locktopus-Download/raw/main/Docs/Locktopus-Morph-X-4.5.2-PL.pdf) · [Download the English PDF](https://github.com/Vincenty64/Locktopus-Download/raw/main/Docs/Locktopus-Morph-X-4.5.2-EN.pdf)
 

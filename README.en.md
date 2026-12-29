@@ -255,9 +255,9 @@ It also covers memory and screen protection, testing a backup on a second device
 
 ## Technical guide
 
-**Release 4.5.2 · Windows x64 R1 and Android · 12 pages**
+**Release 4.5.2 R1 · Windows x64 and Android · 25 pages**
 
-How does Locktopus store an account password, and how does that differ from the password you use to unlock the database? Follow an entry from the form into a DAT file, then try the backup and recovery exercise with fictional data.
+Anna creates a database on her laptop and opens it on her phone. How does the app check her DAT password without storing its text? Follow the process step by step to see how the salt, Argon2id and the master key work together. Learn how a password change differs from full key rotation and practise recovery with fictional data.
 
 [**Download the English PDF**](https://github.com/Vincenty64/Locktopus-Download/raw/main/Docs/Locktopus-Morph-X-4.5.2-EN.pdf) · [Pobierz PDF po polsku](https://github.com/Vincenty64/Locktopus-Download/raw/main/Docs/Locktopus-Morph-X-4.5.2-PL.pdf)
 
