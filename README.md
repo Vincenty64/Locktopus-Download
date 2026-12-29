@@ -12,9 +12,9 @@
 
 [![Pobierz Locktopus (Windows x64 · ZIP)](Docs/Windows-PL.svg)](https://github.com/Vincenty64/Locktopus-Download/releases/download/v4.5.2-R1-download/Locktopus-Morph-X-4.5.2-R1-Windows-x64.zip) [![Pobierz Locktopus (Android 11+ · APK)](Docs/Android-PL.svg)](https://github.com/Vincenty64/Locktopus-Download/releases/download/v4.5.2-R1-download/Locktopus-Morph-X-4.5.2-R1-Android.apk)
 
-**Wersja 4.5.2** · [Wydanie na GitHubie](https://github.com/Vincenty64/Locktopus-Download/releases/latest) · [Sumy kontrolne SHA-256](SHA256.txt)
+**Wersja 4.5.2** · [Wydanie R1 na GitHubie](https://github.com/Vincenty64/Locktopus-Download/releases/latest) · [Sumy kontrolne SHA-256](SHA256.txt)
 
-- **Windows x64 (R1)** — zainstaluj .NET Desktop Runtime 10 x64, rozpakuj cały folder i uruchom plik EXE. [Instrukcja Windows](Instrukcja-Windows.txt)
+- **Windows x64 (R1)** — jeśli brakuje środowiska .NET Desktop Runtime 10 x64, zainstaluj je. Rozpakuj całą zawartość archiwum ZIP do jednego folderu i uruchom z niego plik EXE. [Instrukcja Windows](Instrukcja-Windows.txt)
 - **Android 11 lub nowszy (R1)** — otwórz plik APK na urządzeniu arm64-v8a lub x86_64. Instrukcję znajdziesz w aplikacji pod nazwą **README**.
 
 [Nowość w Androidzie R1 – trzy tryby zrzutów ekranu](#zrzuty-ekranu-w-androidzie-r1)
@@ -24,13 +24,13 @@
 <!-- download-counts -->
 **Pobrania tego wydania** · Android APK **6** · Windows ZIP **2** · Słowniki ZIP **1**
 
-GitHub zlicza pobrania załączników. Wyniki odświeżamy co godzinę.
+GitHub zlicza pobrania załączników tego wydania. Aktualizacja jest zaplanowana co godzinę i może się opóźnić.
 <!-- download-counts -->
 
 ## Najważniejsze funkcje
 
 - 🔒 **Sejf** — przechowuj skany umów, zdjęcia i inne dokumenty w zaszyfrowanym pliku.
-- 🔑 **Baza haseł** — grupuj konta, dodawaj adresy stron, własne pola i załączniki. W historii wpisu sprawdzisz wcześniejsze wartości pól.
+- 🔑 **Baza haseł** — grupuj konta, dodawaj adresy stron, własne pola i załączniki. Jeśli historia jest włączona, możesz sprawdzić wcześniejsze wartości pól.
 - 🎲 [**Generatory**](#generator-haseł-i-morphtrainer) — twórz hasła i frazy ze słów, łącz sylaby w MorphSyllable lub układaj krótkie historie w MorphPhrase.
 - ⏱ **Kody TOTP** — generuj czasowe kody logowania. Jeśli zapiszesz sekret TOTP i hasło do konta razem, otwarcie bazy daje dostęp do obu.
 - 📂 **Import KDBX** — przenieś wpisy z bazy KeePassXC lub KeePassDX. Zachowaj oryginał do czasu sprawdzenia wpisów i załączników.
@@ -90,7 +90,7 @@ W przykładzie **„2 z 3”** Locktopus tworzy trzy pliki udziałów. Dowolne d
 - **Masz A i E.** Obie parabole przechodzą przez te punkty. Jedna wskazuje sekret **20**, druga **15**. To tylko dwie z wielu możliwości.
 - **Dodajesz C.** Przy *x = 3* punkt C ma wartość **2**. Przerywana krzywa ma tam wartość **6**, więc odpada. Przez A, C i E przechodzi tylko jedna parabola. Odczytujesz sekret **20**. Dowolna inna trójka spośród pięciu udziałów daje ten sam wynik.
 
-**O maksymalnym stopniu wielomianu decyduje próg.** Jeśli do otwarcia potrzeba *k* udziałów, stopień wynosi co najwyżej *k − 1*. Zwiększenie liczby wydanych udziałów z 5 do 10 przy zachowaniu progu 3 daje więcej punktów na tej samej krzywej.
+**O maksymalnym stopniu wielomianu decyduje próg.** Jeśli do otwarcia potrzeba *k* udziałów, stopień wynosi co najwyżej *k − 1*. W obu wariantach, „3 z 5” i „3 z 10”, wystarczą trzy udziały z jednego zestawu. Przy tworzeniu nowego zestawu program losuje współczynniki od nowa. Nie łącz udziałów z różnych zestawów.
 
 | Wymagane udziały | Maksymalny stopień |
 |---|---:|
@@ -122,7 +122,7 @@ Wyobraź sobie, że ktoś skopiował Twój plik DAT i poznał hasło. Jeśli prz
 
 **Jak korzystać z ustawienia „2 z 3”?**
 
-1. **Tworzenie.** Wybierz ochronę udziałami, ustaw liczbę udziałów na 3, a próg na 2. Program generuje losowy klucz dodatkowy, niezależny od hasła, i dzieli go na trzy udziały. Każdy zapisuje w osobnym pliku. Hasło i zawartość sejfu pozostają w całości.
+1. **Tworzenie.** Wybierz ochronę udziałami, ustaw liczbę udziałów na 3, a próg na 2. Program generuje losowy klucz dodatkowy, niezależny od hasła, i dzieli go na trzy udziały. Każdy udział zapisuje w osobnym pliku. Podział dotyczy wyłącznie dodatkowego klucza.
 2. **Rozmieszczenie.** Pierwszy udział możesz przechowywać na laptopie, drugi na pendrivie noszonym osobno, a trzeci na zapasowym nośniku w bezpiecznym miejscu. Po kradzieży samego laptopa osoba mająca dostęp do jego plików dysponuje tylko jednym udziałem.
 3. **Otwieranie.** Wskaż plik DAT, wpisz hasło i dodaj dwa różne pliki `.share` z tego samego zestawu. Na co dzień możesz używać pierwszego i drugiego. Jeśli zgubisz pendrive, użyj pierwszego i trzeciego. Program odtwarza dodatkowy klucz i używa go razem z hasłem do odblokowania danych.
 
@@ -144,9 +144,12 @@ Może zawierać nazwy i lokalizacje plików, tytuły wpisów oraz nazwy zmienion
 
 W zabezpieczeniach otwartego sejfu lub bazy wybierz **MorphRecovery**. Zapisz karty w PDF lub je wydrukuj, dokończ aktywację i przeprowadź próbę odzyskiwania bez zmiany hasła.
 
-W trybie **Standard** do odzyskania dostępu wystarczy plik DAT i jedna kompletna karta. Jeśli chcesz rozdzielić odpowiedzialność między kilka osób lub zabezpieczyć się na wypadek utraty jednej z kart, wybierz **Shamir**. Dla sejfu i umieszczonej w nim bazy przygotuj oddzielne zestawy.
+MorphRecovery tworzy losowy sekret odzyskiwania, niezależny od hasła. Dla sejfu i umieszczonej w nim bazy przygotuj oddzielne zestawy kart.
 
-MorphRecovery tworzy losowy sekret odzyskiwania, niezależny od Twojego hasła. Każda karta zawiera jeden **udział**. Próg określa, ile różnych udziałów z tego samego zestawu program musi połączyć, aby odtworzyć sekret.
+- **Standard** — jedna karta zawiera cały sekret. Do odzyskania dostępu wystarczą ta karta i odpowiadający jej plik DAT, nawet jeśli przy zwykłym otwieraniu używasz hasła i kilku udziałów.
+- **Shamir** — każda karta zawiera jeden udział w sekrecie odzyskiwania. Jeśli już otwierasz plik za pomocą udziałów, program przyjmuje tę samą liczbę kart i ten sam próg. W pozostałych przypadkach wybierasz je samodzielnie.
+
+Jeśli chcesz zachować dostęp po utracie jednej karty, wybierz próg niższy od liczby kart. Przy ustawieniu „3 z 3” potrzebujesz wszystkich trzech.
 
 **Przykład „2 z 3”.** Jedną kartę trzymasz w domowym sejfie, drugą w skrytce bankowej, a trzecią powierzasz zaufanej osobie. Jeśli zgubisz pierwszą kartę, dwie pozostałe nadal wystarczą. Zadziała każda para. Dwie kopie tej samej karty liczą się jako jeden udział.
 

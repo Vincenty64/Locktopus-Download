@@ -12,9 +12,9 @@
 
 [![Download Locktopus (Windows x64 · ZIP)](Docs/Windows-EN.svg)](https://github.com/Vincenty64/Locktopus-Download/releases/download/v4.5.2-R1-download/Locktopus-Morph-X-4.5.2-R1-Windows-x64.zip) [![Download Locktopus (Android 11+ · APK)](Docs/Android-EN.svg)](https://github.com/Vincenty64/Locktopus-Download/releases/download/v4.5.2-R1-download/Locktopus-Morph-X-4.5.2-R1-Android.apk)
 
-**Version 4.5.2** · [GitHub release](https://github.com/Vincenty64/Locktopus-Download/releases/latest) · [SHA-256 checksums](SHA256.txt)
+**Version 4.5.2** · [R1 release on GitHub](https://github.com/Vincenty64/Locktopus-Download/releases/latest) · [SHA-256 checksums](SHA256.txt)
 
-- **Windows x64 (R1)** — install .NET Desktop Runtime 10 x64, extract the entire folder and run the EXE. [Windows setup guide](Docs/Windows-4.5.2-EN.txt)
+- **Windows x64 (R1)** — install .NET Desktop Runtime 10 x64 if needed. Extract the entire ZIP archive into one folder and run the EXE from that folder. [Windows setup guide](Docs/Windows-4.5.2-EN.txt)
 - **Android 11 or later (R1)** — open the APK on an arm64-v8a or x86_64 device. Select **README** in the app for instructions.
 
 [New in Android R1 – three screenshot modes](#screenshots-on-android-r1)
@@ -24,13 +24,13 @@
 <!-- download-counts -->
 **Downloads for this release** · Android APK **6** · Windows ZIP **2** · Dictionaries ZIP **1**
 
-GitHub counts downloads of release assets. Figures refresh hourly.
+GitHub counts downloads of assets for this release. Updates are scheduled hourly and may be delayed.
 <!-- download-counts -->
 
 ## Key features
 
 - 🔒 **Vault** — store scanned contracts, photos and other documents in an encrypted file.
-- 🔑 **Password database** — organise accounts into groups, add URLs, custom fields and attachments, and review earlier field values in the entry history.
+- 🔑 **Password database** — organise accounts into groups, add URLs, custom fields and attachments, and review earlier field values when entry history is enabled.
 - 🎲 [**Generators**](#password-generator-and-morphtrainer) — generate passwords and passphrases, combine syllables with MorphSyllable or create short stories with MorphPhrase.
 - ⏱ **TOTP codes** — generate time-based login codes. Storing the TOTP secret alongside the password gives anyone with access to the unlocked database both factors.
 - 📂 **KDBX import** — import entries from KeePassXC or KeePassDX. Keep the original until you have checked the entries and attachments.
@@ -90,7 +90,7 @@ In this **two-of-three** example, Locktopus creates three share files. Any two c
 - **You have A and E.** Both parabolas pass through these points. One gives the secret **20**, the other **15**. These are just two of many possibilities.
 - **You add C.** At *x = 3*, point C has a value of **2**. The dashed curve gives **6** there, ruling it out. Only one parabola passes through A, C and E. The secret is **20**. Any other three of the five shares give the same result.
 
-**The threshold determines the maximum degree of the polynomial.** If unlocking requires *k* shares, the degree is at most *k − 1*. Increasing the total from 5 to 10 while keeping the threshold at 3 gives you more points on the same curve.
+**The threshold determines the maximum degree of the polynomial.** If unlocking requires *k* shares, the degree is at most *k − 1*. Both three-of-five and three-of-ten require three distinct shares from one set. The app draws fresh coefficients for each new set. Keep shares from different sets separate.
 
 | Shares required | Maximum degree |
 |---|---:|
@@ -122,7 +122,7 @@ Imagine someone copies your DAT file and learns your password. If you choose **P
 
 **How do you use a two-of-three setup?**
 
-1. **Create the shares.** Select share protection, set the total to 3 and the threshold to 2. The app generates a random additional key independent of your password, splits that key into three shares and saves each in a separate file. Your password and vault contents remain intact.
+1. **Create the shares.** Select share protection, set the total to 3 and the threshold to 2. The app generates a random additional key independent of your password, splits that key into three shares and saves each in a separate file. Only the additional key is split.
 2. **Store them separately.** Keep the first share on your laptop, the second on a USB drive you carry separately and the third on a spare drive in a safe place. Someone who steals only the laptop and gains access to its files has just one share.
 3. **Open the file.** Select the DAT file, enter your password and add two distinct `.share` files from the same set. Use the first and second for everyday access. If you lose the USB drive, use the first and third. The app reconstructs the additional key and uses it together with your password to unlock the data.
 
@@ -144,9 +144,12 @@ It may include filenames, file locations, entry titles and the names of changed 
 
 Open the security settings of an unlocked vault or database and select **MorphRecovery**. Save the cards as a PDF or print them, complete activation and test recovery without changing your password.
 
-In **Standard** mode, you can recover access with the DAT file and one complete card. Choose **Shamir** to share responsibility among several people or to allow for the loss of a card. Prepare separate sets for the vault and the database inside it.
+MorphRecovery generates a random recovery secret independent of your password. Prepare separate sets of cards for the vault and the database inside it.
 
-MorphRecovery generates a random recovery secret independent of your password. Each card holds one **share**. The threshold is the number of distinct shares from the same set that the app needs to reconstruct the secret.
+- **Standard** — one card holds the entire secret. That card and the matching DAT file are enough to recover access, even if you normally use a password and several shares.
+- **Shamir** — each card holds one share of the recovery secret. If you already use shares to open the file, the app uses the same total and threshold for the cards. Otherwise, you choose both values.
+
+To keep recovery available after losing one card, choose a threshold below the total number of cards. A three-of-three setup requires all three.
 
 **A two-of-three example.** Keep one card in a home safe, store another in a bank deposit box and give the third to someone you trust. If you lose the first card, the other two still work. Any pair will do. Two copies of the same card count as one share.
 
