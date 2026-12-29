@@ -2,7 +2,7 @@
 
 🇵🇱 **Polski** · 🇬🇧 [English](README.en.md)
 
-[**Pobierz**](#pobieranie) · [Ochrona](#ochrona-danych) · [Funkcje](#najważniejsze-funkcje) · [Bezpieczeństwo PDF](#architektura-bezpieczeństwa) · [Opis techniczny](#opis-techniczny--technical-guide) · [Słowniki](#słowniki)
+[**Pobierz**](#pobieranie) · [Ochrona](#ochrona-danych) · [Funkcje](#najważniejsze-funkcje) · [Bezpieczeństwo PDF](#model-bezpieczeństwa-zakres-ochrony-i-dobre-praktyki) · [Opis techniczny](#opis-techniczny--technical-guide) · [Słowniki](#słowniki)
 
 **Locktopus Morph X** łączy szyfrowany sejf na dokumenty z menedżerem haseł dla Windows i Androida. To Ty wybierasz, gdzie przechowujesz plik DAT, jak go odblokowujesz i gdzie trzymasz kopię zapasową.
 
@@ -245,13 +245,15 @@ Rozwiń wybrany temat, aby sprawdzić, które ustawienia warto dobrać do swoich
 
 </details>
 
-## Architektura bezpieczeństwa
+<a id="architektura-bezpieczeństwa"></a>
 
-**Locktopus Morph X 4.5.2 R1 · Windows x64 i Android · 25 stron**
+## Model bezpieczeństwa, zakres ochrony i dobre praktyki
 
-Co może odczytać osoba, która skopiuje Twój plik DAT? Co zmienia się po otwarciu sejfu? Opracowanie pokazuje, jak program wykorzystuje hasło do odblokowania kluczy, porównuje profile Argon2id i wyjaśnia różnicę między udziałami Shamira a kartami MorphRecovery.
+**Locktopus Morph X 4.5.2 R1 · Windows x64 i Android · 15 stron**
 
-Znajdziesz w nim również opis ochrony pamięci i ekranu, wskazówki do sprawdzenia kopii na drugim urządzeniu oraz plan działania po utracie telefonu. Dokument opisuje mechanizmy i ich ograniczenia na podstawie kodu R1. Nie stanowi niezależnego audytu bezpieczeństwa.
+Co zrobić po utracie telefonu, ujawnieniu karty MorphRecovery lub konflikcie kopii DAT? Poradnik pomaga ocenić, co ktoś mógł odczytać i które dane dostępu warto zmienić w pierwszej kolejności.
+
+Znajdziesz w nim dwa przykłady rozmieszczenia udziałów Shamira, próbę odzyskania dostępu bez głównego urządzenia i listę kontrolną. Poradnik opisuje granice ochrony w wersji R1. Nie stanowi niezależnego audytu bezpieczeństwa.
 
 [**Pobierz PDF po polsku**](https://github.com/Vincenty64/Locktopus-Download/raw/main/Docs/Locktopus-Security-4.5.2-R1-PL.pdf) · [Download the English PDF](https://github.com/Vincenty64/Locktopus-Download/raw/main/Docs/Locktopus-Security-4.5.2-R1-EN.pdf)
 

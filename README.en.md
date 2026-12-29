@@ -2,7 +2,7 @@
 
 🇵🇱 [Polski](README.md) · 🇬🇧 **English**
 
-[**Download**](#download) · [Security](#data-protection) · [Features](#key-features) · [Security PDF](#security-whitepaper) · [Technical guide](#technical-guide) · [Dictionaries](#dictionaries)
+[**Download**](#download) · [Security](#data-protection) · [Features](#key-features) · [Security PDF](#security-model-scope-of-protection-and-good-practices) · [Technical guide](#technical-guide) · [Dictionaries](#dictionaries)
 
 **Locktopus Morph X** combines an encrypted document vault with a password manager for Windows and Android. You choose where to store your DAT file, how to unlock it and where to keep your backup.
 
@@ -243,13 +243,15 @@ Expand a topic to find settings that suit your devices and the way you work.
 
 </details>
 
-## Security whitepaper
+<a id="security-whitepaper"></a>
 
-**Locktopus Morph X 4.5.2 R1 · Windows x64 and Android · 25 pages**
+## Security model, scope of protection and good practices
 
-What can someone read if they copy your DAT file? What changes when you unlock the vault? This paper traces the path from your password to the data keys, compares Argon2id profiles and explains how Shamir shares differ from MorphRecovery cards.
+**Locktopus Morph X 4.5.2 R1 · Windows x64 and Android · 15 pages**
 
-It also covers memory and screen protection, testing a backup on a second device and responding to a lost phone. The paper describes the design and its limits based on the R1 source code. It does not constitute an independent security audit.
+What should you do if you lose a phone, expose a MorphRecovery card or find conflicting DAT copies? This guide helps you assess what someone could have read and which credentials to change first.
+
+It includes two ways to distribute Shamir shares, a recovery exercise without your main device and a review checklist. The guide explains the limits of protection in R1. It is not an independent security audit.
 
 [**Download the English PDF**](https://github.com/Vincenty64/Locktopus-Download/raw/main/Docs/Locktopus-Security-4.5.2-R1-EN.pdf) · [Pobierz PDF po polsku](https://github.com/Vincenty64/Locktopus-Download/raw/main/Docs/Locktopus-Security-4.5.2-R1-PL.pdf)
 
