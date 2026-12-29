@@ -46,6 +46,7 @@ Opening **Home.dat** gives you access to your documents. The embedded database s
 - **Database access.** Argon2id processes your password with a random salt. Depending on the protection profile, you can also require a key file or a minimum number of shares. HKDF derives separate keys for different tasks.
 - **Encryption and integrity.** XChaCha20-Poly1305 encrypts the contents and detects changes to protected data. Full verification also checks a BLAKE2b hash tree.
 - **While unlocked.** Locktopus protects selected fields and keys in memory and clears working buffers after use. Passwords on the clipboard and exported documents need separate protection.
+- **Screen capture protection.** On Android, the app uses `FLAG_SECURE`. On Windows, you can enable window protection. These features help keep sensitive information out of screenshots and screen recordings. Their effectiveness depends on the operating system and the capture tool.
 
 ### Recovering access
 

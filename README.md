@@ -46,6 +46,7 @@ Po otwarciu sejfu **Dom.dat** masz dostęp do dokumentów. Baza wewnętrzna pozo
 - **Dostęp do bazy.** Argon2id przetwarza hasło z losową solą. Zależnie od profilu możesz wymagać także pliku klucza lub określonej liczby udziałów. HKDF wyprowadza osobne klucze do różnych zadań.
 - **Szyfrowanie i integralność.** XChaCha20-Poly1305 szyfruje treść i pozwala wykryć zmiany chronionych danych. Podczas pełnej weryfikacji program sprawdza również drzewo skrótów BLAKE2b.
 - **Otwarta sesja.** Program chroni wybrane pola i klucze w pamięci, a po użyciu czyści bufory robocze. Hasło skopiowane do schowka lub dokument wyeksportowany z sejfu wymaga osobnej ochrony.
+- **Ochrona przed przechwytywaniem ekranu.** Na Androidzie aplikacja korzysta z mechanizmu `FLAG_SECURE`. W systemie Windows możesz włączyć ochronę okien. Funkcje te ograniczają widoczność poufnych danych na zrzutach ekranu i nagraniach. Ich skuteczność zależy od systemu i narzędzia do przechwytywania obrazu.
 
 ### Odzyskiwanie dostępu
 
