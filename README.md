@@ -42,6 +42,26 @@ GitHub zlicza pobrania załączników. Wyniki odświeżamy co godzinę.
 
 ### Jak działa schemat podziału sekretu Adiego Shamira?
 
+W trybie **„2 z 3”** Locktopus tworzy trzy pliki udziałów. Dowolne dwa pozwalają odtworzyć cały dodatkowy klucz. Jak to możliwe? Każdy udział zawiera wynik obliczeń dla **każdego bajtu klucza**. Dopiero zestawienie dwóch różnych wyników pozwala oddzielić wartość klucza od losowej wartości użytej przy tworzeniu udziałów.
+
+**Przykład na wykresie.** Wyobraź sobie, że chcemy ukryć liczbę **7**. Rysujemy prostą, która przecina pionową oś na wysokości 7. Jej nachylenie wybieramy losowo. Załóżmy, że za każdy krok w prawo prosta wznosi się o 4. Trzy udziały odpowiadają wtedy punktom **A (1, 11)**, **B (2, 15)** i **C (3, 19)**.
+
+- **Masz tylko A.** Przez punkt (1, 11) przechodzi również prosta, która zaczyna się na wysokości 9 i wznosi się o 2. Sam punkt nie pozwala ustalić, czy ukrytą liczbą jest 7, 9 czy inna wartość.
+- **Masz A i C.** Na dwóch krokach wysokość zmienia się o 8, czyli o 4 na krok. Cofasz się z A o jeden krok do osi pionowej i otrzymujesz **11 − 4 = 7**. Punkt B jest zbędny. Każda inna para wyznaczy tę samą prostą.
+
+<details>
+<summary>Jak Locktopus wykonuje te obliczenia dla 64 bajtów klucza?</summary>
+
+Wykres ilustruje zasadę. Program liczy w ciele skończonym **GF(256)**, czyli zbiorze 256 wartości, które można zapisać w jednym bajcie. Dodawanie odpowiada tu operacji XOR, a mnożenie ma reguły zdefiniowane dla tego ciała.
+
+Przy progu 2 program dla każdego bajtu klucza *s* losuje niezależny współczynnik *a*. Dla udziału o numerze *x* oblicza wartość `f(x) = s + a·x`. W pliku `.share` zapisuje między innymi numer udziału, identyfikator zestawu, próg i 64 obliczone wartości. Dla pojedynczego udziału każdy z 256 możliwych bajtów *s* pasuje do wyniku przy odpowiednim, jednakowo prawdopodobnym współczynniku *a*.
+
+Przy otwieraniu program stosuje **interpolację Lagrange’a**. Z podanych udziałów oblicza dla każdego bajtu wartość `f(0)`. Ponieważ przy zerze składnik `a·x` znika, pozostaje dokładnie *s*. W ten sposób program odtwarza 64 bajty dodatkowego klucza. Do otwarcia pliku nadal potrzebujesz hasła.
+
+Przy progu „3 z 5” program losuje dwa współczynniki na bajt i używa wzoru `f(x) = s + a·x + b·x²`. Teraz do jednoznacznego wyznaczenia wartości w zerze potrzebne są trzy różne udziały. Liczba pięć określa, ile udziałów program utworzy.
+
+</details>
+
 **Hasło i udziały przy otwieraniu sejfu lub bazy haseł**
 
 Wyobraź sobie, że ktoś skopiował Twój plik DAT i poznał hasło. Jeśli przy tworzeniu pliku wybierzesz **Hasło i udziały Shamira**, do zwykłego otwarcia będzie jeszcze potrzebna określona liczba plików `.share`. To Ty ustalasz, ile ich powstanie i ile z nich trzeba będzie przedstawić razem.
@@ -53,13 +73,6 @@ Wyobraź sobie, że ktoś skopiował Twój plik DAT i poznał hasło. Jeśli prz
 3. **Otwieranie.** Wskaż plik DAT, wpisz hasło i dodaj dwa różne pliki `.share` z tego samego zestawu. Na co dzień możesz używać pierwszego i drugiego. Jeśli zgubisz pendrive, użyj pierwszego i trzeciego. Program odtwarza dodatkowy klucz i używa go razem z hasłem do odblokowania danych.
 
 **Wspólny dostęp do rodzinnego archiwum.** Możesz też przekazać po jednym udziale trzem osobom. Aby otworzyć archiwum, trzeba zebrać udziały dowolnych dwóch osób i podać hasło. Program sprawdza pliki, więc osoba, która zachowa kopie dwóch różnych udziałów i zna hasło, będzie mogła później otworzyć archiwum samodzielnie.
-
-<details>
-<summary>Dlaczego wystarczą dowolne dwa udziały z trzech?</summary>
-
-Zasadę można sobie wyobrazić na wykresie. Dwa różne punkty wyznaczają jedną prostą. Sekret odpowiada wartości tej prostej dla *x = 0*. Przez jeden punkt można poprowadzić wiele prostych, więc pojedynczy udział nie zdradza wartości sekretu. Dla wyższych progów program używa wielomianów wyższego stopnia.
-
-</details>
 
 ### Kalibracja Argon2id na urządzeniu
 

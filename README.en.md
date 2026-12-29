@@ -42,6 +42,26 @@ GitHub counts downloads of release assets. Figures refresh hourly.
 
 ### How does Adi Shamir’s secret sharing scheme work?
 
+In a **two-of-three** setup, Locktopus creates three share files. Any two can reconstruct the entire additional key. How is that possible? Each share contains a calculated value for **every byte of the key**. Combining two distinct results lets the app separate the key byte from the randomness introduced when creating the shares.
+
+**A graphical example.** Imagine hiding the number **7**. Draw a straight line that crosses the vertical axis at 7. Choose its slope at random. Suppose it rises by 4 for each step to the right. The three shares correspond to points **A (1, 11)**, **B (2, 15)** and **C (3, 19)**.
+
+- **You have only A.** A line starting at 9 and rising by 2 also passes through (1, 11). The point alone cannot tell you whether the hidden number is 7, 9 or another value.
+- **You have A and C.** The line rises by 8 over two steps, or 4 per step. Move one step back from A to the vertical axis and you get **11 − 4 = 7**. You can do this without B. Any other pair determines the same line.
+
+<details>
+<summary>How does Locktopus calculate the 64 bytes of the key?</summary>
+
+The graph illustrates the principle. The app works in the finite field **GF(256)**, a set of 256 values that each fit in one byte. Addition corresponds to XOR, and multiplication follows the rules of this field.
+
+For a threshold of two, the app independently draws a random coefficient *a* for each key byte *s*. For share number *x*, it calculates `f(x) = s + a·x`. Each `.share` file includes the share number, set identifier, threshold and 64 calculated values. Given a single share, each of the 256 possible values of *s* fits the result for an equally likely choice of *a*.
+
+When opening the file, the app uses **Lagrange interpolation** to calculate `f(0)` for each byte from the supplied shares. At zero, the term `a·x` disappears, leaving exactly *s*. This reconstructs all 64 bytes of the additional key. You still need the password to open the file.
+
+For a three-of-five setup, the app draws two random coefficients per byte and uses `f(x) = s + a·x + b·x²`. Three distinct shares now determine the value at zero. Five is the total number of shares created.
+
+</details>
+
 **Using a password and shares to open a vault or password database**
 
 Imagine someone copies your DAT file and learns your password. If you choose **Password and Shamir shares** when creating the file, the normal unlock process also requires a minimum number of `.share` files. You choose how many shares to create and how many must be presented together.
@@ -53,13 +73,6 @@ Imagine someone copies your DAT file and learns your password. If you choose **P
 3. **Open the file.** Select the DAT file, enter your password and add two distinct `.share` files from the same set. Use the first and second for everyday access. If you lose the USB drive, use the first and third. The app reconstructs the additional key and uses it together with your password to unlock the data.
 
 **Sharing a family archive.** You could also give one share to each of three people. Opening the archive requires any two of their shares and the password. The app checks files, so anyone who keeps copies of two distinct shares and knows the password can open the archive alone later.
-
-<details>
-<summary>Why do any two of the three shares work?</summary>
-
-Imagine plotting two distinct points on a graph. They determine a single straight line. The secret corresponds to the value of that line at *x = 0*. Many lines can pass through one point, so one share alone reveals nothing about the secret. For higher thresholds, the app uses higher-degree polynomials.
-
-</details>
 
 ### Calibrating Argon2id on your device
 
