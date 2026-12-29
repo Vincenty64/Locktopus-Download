@@ -8,7 +8,7 @@
 
 ## Download
 
-[![Download Windows (x64 · ZIP)](Docs/Windows-EN.svg)](https://github.com/Vincenty64/Locktopus-Download/releases/download/v4.5.2-R1-download/Locktopus-Morph-X-4.5.2-R1-Windows-x64.zip) [![Download Android (11+ · APK)](Docs/Android-EN.svg)](https://github.com/Vincenty64/Locktopus-Download/releases/download/v4.5.2-R1-download/Locktopus-Morph-X-4.5.2-R1-Android.apk)
+[![Download Locktopus (Windows x64 · ZIP)](Docs/Windows-EN.svg)](https://github.com/Vincenty64/Locktopus-Download/releases/download/v4.5.2-R1-download/Locktopus-Morph-X-4.5.2-R1-Windows-x64.zip) [![Download Locktopus (Android 11+ · APK)](Docs/Android-EN.svg)](https://github.com/Vincenty64/Locktopus-Download/releases/download/v4.5.2-R1-download/Locktopus-Morph-X-4.5.2-R1-Android.apk)
 
 **Version 4.5.2** · [GitHub release](https://github.com/Vincenty64/Locktopus-Download/releases/latest) · [SHA-256 checksums](SHA256.txt)
 
