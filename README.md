@@ -26,6 +26,18 @@ GitHub zlicza pobrania załączników. Wyniki odświeżamy co godzinę.
 | Windows x64 | [Pobierz ZIP](https://github.com/Vincenty64/Locktopus-Download/releases/download/v4.5.2-download/Locktopus-Morph-X-4.5.2-R1-Windows-x64.zip) | Zainstaluj .NET Desktop Runtime 10 x64, rozpakuj cały folder i uruchom plik EXE. |
 | Android 11 lub nowszy | [Pobierz APK](https://github.com/Vincenty64/Locktopus-Download/releases/download/v4.5.2-download/Locktopus-Morph-X-4.5.2-Android.apk) | Otwórz APK na urządzeniu arm64-v8a lub x86_64. |
 
+## Opis techniczny / Technical guide
+
+**Locktopus Morph X 4.5.2 · Windows x64 R1 i Android · 12 stron / pages**
+
+[**Pobierz PDF po polsku**](https://github.com/Vincenty64/Locktopus-Download/raw/main/Docs/Locktopus-Morph-X-4.5.2-PL.pdf)
+
+Co dzieje się z hasłem podczas tworzenia bazy? Na przykładzie konta pocztowego wyjaśniamy, jak program chroni wpisy w pliku DAT, jak współpracują Argon2id, HKDF i XChaCha20-Poly1305 oraz co można odzyskać za pomocą kart. Na końcu znajdziesz instrukcję sprawdzenia zapisu i odzyskiwania danych w próbnej bazie.
+
+[**Download the English PDF**](https://github.com/Vincenty64/Locktopus-Download/raw/main/Docs/Locktopus-Morph-X-4.5.2-EN.pdf)
+
+What happens to your password when you create a database? Follow an email account entry into a DAT file to see how Argon2id, HKDF and XChaCha20-Poly1305 work together and what recovery cards can restore. The guide ends with a practical exercise for testing saves and recovery in a sample database.
+
 ## Słowniki
 
 Załączone słowniki możesz wykorzystać od razu lub potraktować jako **wzory do tworzenia własnych słowników**. Skopiuj plik TXT odpowiedni dla wybranego generatora, dodaj własne słowa lub sylaby i zapisz plik w kodowaniu UTF-8. Zachowaj układ wpisów z przykładu, w tym nazwy kategorii i średniki w plikach MorphPhrase.
