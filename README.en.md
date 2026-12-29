@@ -20,7 +20,7 @@
 **Back up your DAT file before updating.** Compare the package checksum with the value listed for that filename.
 
 <!-- download-counts -->
-**Downloads for this release** · Android APK **0** · Windows ZIP **0** · Dictionaries ZIP **0**
+**Downloads for this release** · Android APK **3** · Windows ZIP **2** · Dictionaries ZIP **1**
 
 GitHub counts downloads of release assets. Figures refresh hourly.
 <!-- download-counts -->

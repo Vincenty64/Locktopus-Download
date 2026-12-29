@@ -20,7 +20,7 @@
 **Przed aktualizacją wykonaj kopię pliku DAT.** Porównaj sumę kontrolną pakietu z wartością podaną dla jego nazwy.
 
 <!-- download-counts -->
-**Pobrania tego wydania** · Android APK **0** · Windows ZIP **0** · Słowniki ZIP **0**
+**Pobrania tego wydania** · Android APK **3** · Windows ZIP **2** · Słowniki ZIP **1**
 
 GitHub zlicza pobrania załączników. Wyniki odświeżamy co godzinę.
 <!-- download-counts -->
