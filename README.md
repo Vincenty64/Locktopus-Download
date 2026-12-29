@@ -1,19 +1,21 @@
-# Locktopus Morph X 4.5.2
+![Locktopus Morph X — Personal Cryptographic Data Protection System](Docs/Locktopus.svg)
 
-**Locktopus Morph X — Personal Cryptographic Data Protection System · Windows x64 and Android**
+**Polski** · [English](README.en.md)　 |　 [Pobierz](#pobieranie) · [Ochrona](#ochrona-danych) · [Dokumentacja](#opis-techniczny--technical-guide) · [Słowniki](#słowniki)
 
-## Do czego służy Locktopus Morph X?
+**Locktopus Morph X** łączy szyfrowany sejf na dokumenty z menedżerem haseł dla Windows i Androida. To Ty wybierasz, gdzie przechowujesz plik DAT, jak go odblokowujesz i gdzie trzymasz kopię zapasową.
 
-Locktopus Morph X pozwala szyfrować prywatne pliki i przechowywać dane logowania na komputerze lub telefonie.
+Możesz zacząć od samej bazy haseł. Jeśli chcesz mieć skany dokumentów i dane logowania w jednym pliku, umieść bazę w sejfie i zabezpiecz ją osobnym hasłem.
 
-- **Sejf** chroni dokumenty, zdjęcia i inne pliki. Możesz w nim przechowywać na przykład skany umów i dokumentów osobistych.
-- **Baza haseł** przechowuje loginy, hasła i kody do kont. Wbudowany generator pomaga tworzyć hasła i frazy.
+## Pobieranie
 
-Możesz korzystać z obu funkcji osobno lub umieścić bazę haseł w sejfie i zabezpieczyć ją drugim hasłem.
+**Wersja 4.5.2** · [Wydanie na GitHubie](https://github.com/Vincenty64/Locktopus-Download/releases/latest) · [Sumy kontrolne SHA-256](SHA256.txt)
 
-Autor programu – Witold Parafiniuk
+| Platforma | Pakiet | Jak zacząć |
+|---|---|---|
+| Windows x64 | [**Pobierz ZIP**](https://github.com/Vincenty64/Locktopus-Download/releases/download/v4.5.2-download/Locktopus-Morph-X-4.5.2-R1-Windows-x64.zip) | Zainstaluj .NET Desktop Runtime 10 x64. Rozpakuj cały folder i uruchom plik EXE. |
+| Android 11 lub nowszy | [**Pobierz APK**](https://github.com/Vincenty64/Locktopus-Download/releases/download/v4.5.2-download/Locktopus-Morph-X-4.5.2-Android.apk) | Otwórz APK na urządzeniu arm64-v8a lub x86_64. |
 
-## Pobieranie i instalacja
+Przed aktualizacją wykonaj kopię pliku DAT. Porównaj sumę pobranego pakietu z wartością dla jego nazwy. [Instrukcja Windows](Instrukcja-Windows.txt) zawiera opis pierwszego uruchomienia. Na Androidzie wybierz **README** w aplikacji.
 
 <!-- download-counts -->
 **Pobrania tego wydania** · Android APK **0** · Windows ZIP **0** · Słowniki ZIP **0**
@@ -21,30 +23,50 @@ Autor programu – Witold Parafiniuk
 GitHub zlicza pobrania załączników. Wyniki odświeżamy co godzinę.
 <!-- download-counts -->
 
-| System | Pobierz | Instalacja |
-|---|---|---|
-| Windows x64 | [Pobierz ZIP](https://github.com/Vincenty64/Locktopus-Download/releases/download/v4.5.2-download/Locktopus-Morph-X-4.5.2-R1-Windows-x64.zip) | Zainstaluj .NET Desktop Runtime 10 x64, rozpakuj cały folder i uruchom plik EXE. |
-| Android 11 lub nowszy | [Pobierz APK](https://github.com/Vincenty64/Locktopus-Download/releases/download/v4.5.2-download/Locktopus-Morph-X-4.5.2-Android.apk) | Otwórz APK na urządzeniu arm64-v8a lub x86_64. |
+## Co możesz przechowywać?
+
+| Funkcja | Przykład zastosowania |
+|---|---|
+| 🔒 **Sejf** | Przechowuj skany umów, zdjęcia i inne dokumenty w zaszyfrowanym pliku. |
+| 🔑 **Baza haseł** | Grupuj konta, dodawaj adresy stron, własne pola i załączniki. W historii wpisu sprawdzisz wcześniejsze wartości pól. |
+| 🎲 **Generatory** | Twórz hasła i frazy ze słów, łącz sylaby w MorphSyllable lub układaj krótkie historie w MorphPhrase. |
+| ⏱ **Kody TOTP** | Generuj czasowe kody logowania. Jeśli zapiszesz sekret TOTP i hasło do konta razem, otwarcie bazy daje dostęp do obu. |
+| 📂 **Import KDBX** | Przenieś wpisy z bazy KeePassXC lub KeePassDX. Zachowaj oryginał do czasu sprawdzenia wpisów i załączników. |
+
+## Jak działa baza w sejfie?
+
+![Przykład dwóch warstw ochrony. Pierwsze hasło otwiera sejf Dom.dat z dokumentami, drugie otwiera umieszczoną w nim bazę haseł.](Docs/Vault-PL.svg)
+
+Po otwarciu sejfu **Dom.dat** masz dostęp do dokumentów. Baza wewnętrzna pozostaje zablokowana do chwili, gdy odblokujesz ją osobno. Jeśli dodasz do sejfu istniejącą bazę, powstanie jej kopia. Edycja tej kopii zmienia plik sejfu, a oryginał zachowuje wcześniejszą zawartość.
+
+**Praca na dwóch urządzeniach.** Przenieś aktualny plik DAT na drugie urządzenie i zapewnij sobie dostęp do wymaganych kluczy. Sama instalacja aplikacji nie przenosi danych. Przed kolejną edycją sprawdź, czy otwierasz ostatnio zapisaną kopię.
+
+## Ochrona danych
+
+- **Dostęp do bazy.** Argon2id przetwarza hasło z losową solą. Zależnie od profilu możesz wymagać także pliku klucza lub określonej liczby udziałów. HKDF wyprowadza osobne klucze do różnych zadań.
+- **Szyfrowanie i integralność.** XChaCha20-Poly1305 szyfruje treść i pozwala wykryć zmiany chronionych danych. Podczas pełnej weryfikacji program sprawdza również drzewo skrótów BLAKE2b.
+- **Otwarta sesja.** Program chroni wybrane pola i klucze w pamięci, a po użyciu czyści bufory robocze. Hasło skopiowane do schowka lub dokument wyeksportowany z sejfu wymaga osobnej ochrony.
+
+### Odzyskiwanie dostępu
+
+Włącz odzyskiwanie dla konkretnego pliku i sprawdź karty, zanim będą potrzebne. Możesz użyć karty Standard lub zestawu kart w schemacie Shamira. Przy ustawieniu „2 z 3” wystarczą dwie różne karty z tego samego zestawu. Dla sejfu i bazy wewnętrznej przygotuj oddzielne zestawy.
+
+> [!IMPORTANT]
+> Po aktywacji kart wykonaj nową kopię DAT. Karty pozwalają odzyskać dostęp do zachowanego pliku. Nie odtworzą utraconych dokumentów. Program nie oferuje centralnego resetu hasła.
 
 ## Opis techniczny / Technical guide
 
-**Locktopus Morph X 4.5.2 · Windows x64 R1 i Android · 12 stron / pages**
+**Wydanie 4.5.2 · Windows x64 R1 i Android · 12 stron**
 
-[**Pobierz PDF po polsku**](https://github.com/Vincenty64/Locktopus-Download/raw/main/Docs/Locktopus-Morph-X-4.5.2-PL.pdf)
+Jak program zapisuje hasło do konta i czym różni się ono od hasła do bazy? Przewodnik pokazuje drogę wpisu od formularza do pliku DAT. Zawiera też ćwiczenie, które pozwala sprawdzić zapis i odzyskiwanie na fikcyjnych danych.
 
-Co dzieje się z hasłem podczas tworzenia bazy? Na przykładzie konta pocztowego wyjaśniamy, jak program chroni wpisy w pliku DAT, jak współpracują Argon2id, HKDF i XChaCha20-Poly1305 oraz co można odzyskać za pomocą kart. Na końcu znajdziesz instrukcję sprawdzenia zapisu i odzyskiwania danych w próbnej bazie.
-
-[**Download the English PDF**](https://github.com/Vincenty64/Locktopus-Download/raw/main/Docs/Locktopus-Morph-X-4.5.2-EN.pdf)
-
-What happens to your password when you create a database? Follow an email account entry into a DAT file to see how Argon2id, HKDF and XChaCha20-Poly1305 work together and what recovery cards can restore. The guide ends with a practical exercise for testing saves and recovery in a sample database.
+[**Pobierz PDF po polsku**](https://github.com/Vincenty64/Locktopus-Download/raw/main/Docs/Locktopus-Morph-X-4.5.2-PL.pdf) · [Download the English PDF](https://github.com/Vincenty64/Locktopus-Download/raw/main/Docs/Locktopus-Morph-X-4.5.2-EN.pdf)
 
 ## Słowniki
 
-Załączone słowniki możesz wykorzystać od razu lub potraktować jako **wzory do tworzenia własnych słowników**. Skopiuj plik TXT odpowiedni dla wybranego generatora, dodaj własne słowa lub sylaby i zapisz plik w kodowaniu UTF-8. Zachowaj układ wpisów z przykładu, w tym nazwy kategorii i średniki w plikach MorphPhrase.
+[**Pobierz sześć słowników (ZIP)**](https://github.com/Vincenty64/Locktopus-Download/releases/download/v4.5.2-download/Locktopus-Slowniki.zip) · [Sumy kontrolne słowników](Slowniki/SHA256.txt)
 
-[Pobierz wszystkie słowniki (ZIP)](https://github.com/Vincenty64/Locktopus-Download/releases/download/v4.5.2-download/Locktopus-Slowniki.zip) · [Sumy SHA-256](https://github.com/Vincenty64/Locktopus-Download/raw/main/Slowniki/SHA256.txt)
-
-Rozpakuj ZIP i wybierz w aplikacji plik TXT odpowiedni dla generatora. Możesz też pobrać pojedynczy plik z tabeli.
+Po rozpakowaniu wybierz w aplikacji plik TXT odpowiedni dla generatora. Słowniki możesz też potraktować jako **wzory do tworzenia własnych**. Skopiuj przykład, dodaj słowa lub sylaby i zapisz plik w UTF-8. W MorphPhrase zachowaj nazwy kategorii i średniki, na przykład `kto;latarnik`.
 
 | Generator | Polski | Angielski |
 |---|---|---|
@@ -52,8 +74,6 @@ Rozpakuj ZIP i wybierz w aplikacji plik TXT odpowiedni dla generatora. Możesz t
 | MorphSyllable – sylaby | [PL · 500](https://github.com/Vincenty64/Locktopus-Download/raw/main/Slowniki/MorphSyllable-PL-500.txt) | [EN · 500](https://github.com/Vincenty64/Locktopus-Download/raw/main/Slowniki/MorphSyllable-EN-500.txt) |
 | Zwykłe frazy | [Phrase_pl.txt](https://github.com/Vincenty64/Locktopus-Download/raw/main/Slowniki/Phrase_pl.txt) | [Phrase_en.txt](https://github.com/Vincenty64/Locktopus-Download/raw/main/Slowniki/Phrase_en.txt) |
 
-Przed aktualizacją wykonaj kopię zapasową danych i porównaj SHA-256 pobranego pliku z [sumami kontrolnymi](SHA256.txt).
+## Autor i licencja
 
-[Instrukcja Windows](Instrukcja-Windows.txt) • Na Androidzie otwórz README w aplikacji.
-
-Program jest bezpłatny do prywatnego, niekomercyjnego użytku domowego. Użytek zarobkowy, firmowy lub zawodowy wymaga zgody autora.
+Autorem programu i właścicielem praw do niego jest **Witold Parafiniuk**. Program jest bezpłatny do prywatnego, niekomercyjnego użytku domowego. Użytek zarobkowy, firmowy lub zawodowy wymaga zgody autora. Składniki innych autorów podlegają własnym licencjom.

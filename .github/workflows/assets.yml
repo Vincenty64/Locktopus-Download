@@ -40,8 +40,8 @@ jobs:
           done
           gh api "repos/$GITHUB_REPOSITORY/releases/tags/$tag" > "$RUNNER_TEMP/release.json"
           python3 .github/counts.py "${files[@]}"
-          if ! git diff --quiet -- README.md; then
-            git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m 'Aktualizuj liczniki pobrań' -- README.md
+          if ! git diff --quiet -- README.md README.en.md; then
+            git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m 'Aktualizuj liczniki pobrań' -- README.md README.en.md
             git push origin HEAD:main
           fi
           if [[ -f "$RUNNER_TEMP/notes.md" ]]; then

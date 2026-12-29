@@ -19,7 +19,7 @@ for path, label in zip(files, ["Android APK", "Windows ZIP", "Słowniki ZIP"], s
 marker = "<!-- download-counts -->"
 block = marker + "\n**Pobrania tego wydania** · " + " · ".join(rows) + "\n\nGitHub zlicza pobrania załączników. Wyniki odświeżamy co godzinę.\n" + marker
 
-def update(text):
+def update(text, block=block):
     for path in files:
         pattern = r'\(https://github\.com/Vincenty64/Locktopus-Download/(?:raw|releases/download)/[^)\s]+/' + re.escape(path.name) + r'\)'
         text = re.sub(pattern, "(" + assets[path.name]["browser_download_url"] + ")", text)
@@ -30,6 +30,9 @@ def update(text):
 
 readme = Path("README.md")
 readme.write_text(update(readme.read_text()))
+english = Path("README.en.md")
+en_block = marker + "\n**Downloads for this release** · " + " · ".join(rows).replace("Słowniki ZIP", "Dictionaries ZIP") + "\n\nGitHub counts downloads of release assets. Figures refresh hourly.\n" + marker
+english.write_text(update(english.read_text(), en_block))
 notes = update(release["body"])
 if notes.strip() != release["body"].strip():
     (temp / "notes.md").write_text(notes)
