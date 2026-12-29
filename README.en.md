@@ -65,10 +65,32 @@ In this **two-of-three** example, Locktopus creates three share files. Any two c
 - **You have only A.** A line starting at 9 and rising by 2 also passes through (1, 11). The point alone cannot tell you whether the hidden number is 7, 9 or another value.
 - **You have A and C.** The line rises by 8 over two steps, or 4 per step. Move one step back from A to the vertical axis and you get **11 − 4 = 7**. You can do this without B. Any other pair determines the same line.
 
+#### When does a parabola come into play?
+
+**In this three-of-five example**, each of the five shares corresponds to a point on a parabola. As with the straight line, the secret is the value where the curve crosses the vertical axis at *x = 0*.
+
+![Both parabolas pass through A and E. The solid curve crosses the vertical axis at 20 and the dashed curve at 15. Only the solid curve passes through C.](Docs/Shamir-3-of-5.svg)
+
+- **You have A and E.** Both parabolas pass through these points. One gives the secret **20**, the other **15**. These are just two of many possibilities.
+- **You add C.** At *x = 3*, point C has a value of **2**. The dashed curve gives **6** there, ruling it out. Only one parabola passes through A, C and E. The secret is **20**. Any other three of the five shares give the same result.
+
+**The threshold determines the maximum degree of the polynomial.** If unlocking requires *k* shares, the degree is at most *k − 1*. Increasing the total from 5 to 10 while keeping the threshold at 3 gives you more points on the same curve.
+
+| Shares required | Maximum degree |
+|---|---:|
+| 2 of 3 | 1 (line) |
+| 3 of 5 | 2 (parabola) |
+| 4 of 7 | 3 |
+| 5 of 10 | 4 |
+| 100 of 255 | 99 |
+| 255 of 255 | 254 |
+
+Both graphs illustrate the principle using real numbers. Locktopus works with bytes in the finite field **GF(256)**.
+
 <details>
 <summary>How does Locktopus calculate the 64 bytes of the key?</summary>
 
-The graph illustrates the principle. The app works in the finite field **GF(256)**, a set of 256 values that each fit in one byte. Addition corresponds to XOR, and multiplication follows the rules of this field.
+Each of the 256 elements of **GF(256)** fits in one byte. Addition corresponds to XOR, and multiplication follows the rules of this field.
 
 For a threshold of two, the app independently draws a random coefficient *a* for each key byte *s*. For share number *x*, it calculates `f(x) = s + a·x`. Each `.share` file includes the share number, set identifier, threshold and 64 calculated values. Given a single share, each of the 256 possible values of *s* fits the result for an equally likely choice of *a*.
 

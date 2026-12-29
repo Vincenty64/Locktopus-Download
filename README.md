@@ -65,10 +65,32 @@ W przykładzie **„2 z 3”** Locktopus tworzy trzy pliki udziałów. Dowolne d
 - **Masz tylko A.** Przez punkt (1, 11) przechodzi również prosta, która zaczyna się na wysokości 9 i wznosi się o 2. Sam punkt nie pozwala ustalić, czy ukrytą liczbą jest 7, 9 czy inna wartość.
 - **Masz A i C.** Na dwóch krokach wysokość zmienia się o 8, czyli o 4 na krok. Cofasz się z A o jeden krok do osi pionowej i otrzymujesz **11 − 4 = 7**. Punkt B jest zbędny. Każda inna para wyznaczy tę samą prostą.
 
+#### Kiedy pojawia się parabola?
+
+**W przykładzie „3 z 5”** każdy z pięciu udziałów odpowiada punktowi na paraboli. Sekret odczytujemy tak samo jak przy prostej — na osi pionowej, przy *x = 0*.
+
+![Dwie parabole przechodzą przez A i E. Ciągła przecina oś pionową na wysokości 20, a przerywana na wysokości 15. Tylko ciągła przechodzi przez C.](Docs/Shamir-3-of-5.svg)
+
+- **Masz A i E.** Obie parabole przechodzą przez te punkty. Jedna wskazuje sekret **20**, druga **15**. To tylko dwie z wielu możliwości.
+- **Dodajesz C.** Przy *x = 3* punkt C ma wartość **2**. Przerywana krzywa ma tam wartość **6**, więc odpada. Przez A, C i E przechodzi tylko jedna parabola. Odczytujesz sekret **20**. Dowolna inna trójka spośród pięciu udziałów daje ten sam wynik.
+
+**O maksymalnym stopniu wielomianu decyduje próg.** Jeśli do otwarcia potrzeba *k* udziałów, stopień wynosi co najwyżej *k − 1*. Zwiększenie liczby wydanych udziałów z 5 do 10 przy zachowaniu progu 3 daje więcej punktów na tej samej krzywej.
+
+| Wymagane udziały | Maksymalny stopień |
+|---|---:|
+| 2 z 3 | 1 (prosta) |
+| 3 z 5 | 2 (parabola) |
+| 4 z 7 | 3 |
+| 5 z 10 | 4 |
+| 100 z 255 | 99 |
+| 255 z 255 | 254 |
+
+Oba wykresy ilustrują zasadę na liczbach rzeczywistych. Locktopus wykonuje obliczenia na bajtach w ciele skończonym **GF(256)**.
+
 <details>
 <summary>Jak Locktopus wykonuje te obliczenia dla 64 bajtów klucza?</summary>
 
-Wykres ilustruje zasadę. Program liczy w ciele skończonym **GF(256)**, czyli zbiorze 256 wartości, które można zapisać w jednym bajcie. Dodawanie odpowiada tu operacji XOR, a mnożenie ma reguły zdefiniowane dla tego ciała.
+Każdy z 256 elementów ciała **GF(256)** można zapisać w jednym bajcie. Dodawanie odpowiada tu operacji XOR, a mnożenie ma reguły zdefiniowane dla tego ciała.
 
 Przy progu 2 program dla każdego bajtu klucza *s* losuje niezależny współczynnik *a*. Dla udziału o numerze *x* oblicza wartość `f(x) = s + a·x`. W pliku `.share` zapisuje między innymi numer udziału, identyfikator zestawu, próg i 64 obliczone wartości. Dla pojedynczego udziału każdy z 256 możliwych bajtów *s* pasuje do wyniku przy odpowiednim, jednakowo prawdopodobnym współczynniku *a*.
 
