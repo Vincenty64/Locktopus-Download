@@ -6,6 +6,8 @@
 
 **Locktopus Morph X** combines an encrypted document vault with a password manager for Windows and Android. You choose where to store your DAT file, how to unlock it and where to keep your backup.
 
+**Locktopus works offline.** It requires no Locktopus account and does not send your passwords, keys or documents over the internet on its own. [How does Locktopus protect your privacy?](#privacy-and-offline-use)
+
 ## Download
 
 [![Download Locktopus (Windows x64 · ZIP)](Docs/Windows-EN.svg)](https://github.com/Vincenty64/Locktopus-Download/releases/download/v4.5.2-R1-download/Locktopus-Morph-X-4.5.2-R1-Windows-x64.zip) [![Download Locktopus (Android 11+ · APK)](Docs/Android-EN.svg)](https://github.com/Vincenty64/Locktopus-Download/releases/download/v4.5.2-R1-download/Locktopus-Morph-X-4.5.2-R1-Android.apk)
@@ -32,6 +34,20 @@ GitHub counts downloads of release assets. Figures refresh hourly.
 - 🎲 [**Generators**](#password-generator-and-morphtrainer) — generate passwords and passphrases, combine syllables with MorphSyllable or create short stories with MorphPhrase.
 - ⏱ **TOTP codes** — generate time-based login codes. Storing the TOTP secret alongside the password gives anyone with access to the unlocked database both factors.
 - 📂 **KDBX import** — import entries from KeePassXC or KeePassDX. Keep the original until you have checked the entries and attachments.
+
+## Privacy and offline use
+
+**Encryption and decryption take place on your device.** With a local DAT file, you can open your vault, edit entries, generate passwords and TOTP codes, and regain access using previously prepared MorphRecovery cards without an internet connection.
+
+Locktopus Morph X 4.5.2 R1 does not send usage statistics or event log contents to the developer. If you enable logging, the app stores the encrypted log locally. The Android package does not request the `INTERNET` permission for direct internet access.
+
+**When can data leave your device?**
+
+- **Cloud storage.** If you save your DAT file or a backup in a synced folder, the sync service may automatically upload the encrypted file. The provider may see its name, size and modification time.
+- **Website addresses in entries.** When you choose to open a website, Locktopus passes the address to your browser or another app that handles the link. That app connects to the website.
+- **Exports and clipboard.** A document exported from your vault or a password copied to the clipboard may reach other devices if you enable folder or clipboard sync.
+
+To keep your data local, check your sync and system backup settings. Store the DAT file outside synced folders and keep a backup on removable storage. Store keys and recovery cards separately.
 
 ## Data protection
 

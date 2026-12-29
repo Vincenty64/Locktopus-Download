@@ -6,6 +6,8 @@
 
 **Locktopus Morph X** łączy szyfrowany sejf na dokumenty z menedżerem haseł dla Windows i Androida. To Ty wybierasz, gdzie przechowujesz plik DAT, jak go odblokowujesz i gdzie trzymasz kopię zapasową.
 
+**Locktopus działa offline.** Nie wymaga konta w usłudze Locktopus i sam nie wysyła Twoich haseł, kluczy ani dokumentów przez internet. [Jak działa ochrona prywatności?](#prywatność-i-praca-offline)
+
 ## Pobieranie
 
 [![Pobierz Locktopus (Windows x64 · ZIP)](Docs/Windows-PL.svg)](https://github.com/Vincenty64/Locktopus-Download/releases/download/v4.5.2-R1-download/Locktopus-Morph-X-4.5.2-R1-Windows-x64.zip) [![Pobierz Locktopus (Android 11+ · APK)](Docs/Android-PL.svg)](https://github.com/Vincenty64/Locktopus-Download/releases/download/v4.5.2-R1-download/Locktopus-Morph-X-4.5.2-R1-Android.apk)
@@ -32,6 +34,20 @@ GitHub zlicza pobrania załączników. Wyniki odświeżamy co godzinę.
 - 🎲 [**Generatory**](#generator-haseł-i-morphtrainer) — twórz hasła i frazy ze słów, łącz sylaby w MorphSyllable lub układaj krótkie historie w MorphPhrase.
 - ⏱ **Kody TOTP** — generuj czasowe kody logowania. Jeśli zapiszesz sekret TOTP i hasło do konta razem, otwarcie bazy daje dostęp do obu.
 - 📂 **Import KDBX** — przenieś wpisy z bazy KeePassXC lub KeePassDX. Zachowaj oryginał do czasu sprawdzenia wpisów i załączników.
+
+## Prywatność i praca offline
+
+**Szyfrowanie i odszyfrowywanie odbywa się na Twoim urządzeniu.** Gdy pracujesz na lokalnym pliku DAT, możesz bez połączenia z internetem otworzyć sejf, edytować wpisy, generować hasła i kody TOTP oraz odzyskać dostęp przy użyciu wcześniej przygotowanych kart MorphRecovery.
+
+Locktopus Morph X 4.5.2 R1 nie przesyła autorowi statystyk użytkowania ani zawartości dziennika zdarzeń. Jeśli włączysz dziennik, aplikacja zapisuje go lokalnie w postaci zaszyfrowanej. Pakiet na Androida nie żąda uprawnienia do bezpośredniego dostępu do internetu (`INTERNET`).
+
+**Kiedy dane mogą opuścić urządzenie?**
+
+- **Folder synchronizowany z chmurą.** Jeśli zapiszesz w nim plik DAT lub jego kopię, usługa synchronizacji może automatycznie przesłać zaszyfrowany plik. Dostawca może widzieć jego nazwę, rozmiar i czas modyfikacji.
+- **Adres strony zapisany we wpisie.** Gdy wybierzesz otwarcie strony, Locktopus przekazuje adres przeglądarce lub innej aplikacji obsługującej link. To ona nawiązuje połączenie z witryną.
+- **Eksport i schowek.** Dokument wyeksportowany z sejfu lub hasło skopiowane do schowka mogą trafić do innych urządzeń, jeśli włączysz synchronizację folderu lub schowka.
+
+Jeśli chcesz przechowywać dane wyłącznie lokalnie, sprawdź ustawienia synchronizacji i kopii systemowych. Zapisuj DAT poza synchronizowanymi folderami, a kopię zapasową trzymaj na odłączanym nośniku. Klucze i karty odzyskiwania przechowuj oddzielnie.
 
 ## Ochrona danych
 
