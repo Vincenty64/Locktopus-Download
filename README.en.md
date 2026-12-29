@@ -42,7 +42,9 @@ GitHub counts downloads of release assets. Figures refresh hourly.
 
 ### How does Adi Shamir’s secret sharing scheme work?
 
-In a **two-of-three** setup, Locktopus creates three share files. Any two can reconstruct the entire additional key. How is that possible? Each share contains a calculated value for **every byte of the key**. Combining two distinct results lets the app separate the key byte from the randomness introduced when creating the shares.
+> **You can create between 2 and 255 Shamir shares.** In Settings, you also choose the threshold, the minimum number of distinct shares required alongside your password to open the file. You can require anything from two shares to the entire set. With 10 shares, for example, you could choose 3 of 10, 7 of 10 or 10 of 10.
+
+In this **two-of-three** example, Locktopus creates three share files. Any two can reconstruct the entire additional key. How is that possible? Each share contains a calculated value for **every byte of the key**. Combining two distinct results lets the app separate the key byte from the randomness introduced when creating the shares.
 
 **A graphical example.** Imagine hiding the number **7**. Draw a straight line that crosses the vertical axis at 7. Choose its slope at random. Suppose it rises by 4 for each step to the right. The three shares correspond to points **A (1, 11)**, **B (2, 15)** and **C (3, 19)**.
 

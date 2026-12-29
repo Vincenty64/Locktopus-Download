@@ -42,7 +42,9 @@ GitHub zlicza pobrania załączników. Wyniki odświeżamy co godzinę.
 
 ### Jak działa schemat podziału sekretu Adiego Shamira?
 
-W trybie **„2 z 3”** Locktopus tworzy trzy pliki udziałów. Dowolne dwa pozwalają odtworzyć cały dodatkowy klucz. Jak to możliwe? Każdy udział zawiera wynik obliczeń dla **każdego bajtu klucza**. Dopiero zestawienie dwóch różnych wyników pozwala oddzielić wartość klucza od losowej wartości użytej przy tworzeniu udziałów.
+> **Możesz utworzyć od 2 do 255 udziałów Shamira.** W konfiguracji wybierasz również próg, czyli minimalną liczbę różnych udziałów potrzebnych wraz z hasłem do otwarcia pliku. Możesz wymagać od dwóch udziałów aż po cały zestaw. Przy 10 udziałach możesz na przykład wybrać „3 z 10”, „7 z 10” lub „10 z 10”.
+
+W przykładzie **„2 z 3”** Locktopus tworzy trzy pliki udziałów. Dowolne dwa pozwalają odtworzyć cały dodatkowy klucz. Jak to możliwe? Każdy udział zawiera wynik obliczeń dla **każdego bajtu klucza**. Dopiero zestawienie dwóch różnych wyników pozwala oddzielić wartość klucza od losowej wartości użytej przy tworzeniu udziałów.
 
 **Przykład na wykresie.** Wyobraź sobie, że chcemy ukryć liczbę **7**. Rysujemy prostą, która przecina pionową oś na wysokości 7. Jej nachylenie wybieramy losowo. Załóżmy, że za każdy krok w prawo prosta wznosi się o 4. Trzy udziały odpowiadają wtedy punktom **A (1, 11)**, **B (2, 15)** i **C (3, 19)**.
 
