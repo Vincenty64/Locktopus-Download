@@ -24,7 +24,7 @@
 <!-- download-counts -->
 **Pobrania tego wydania** · Android APK **6** · Windows ZIP **2** · Słowniki ZIP **1**
 
-GitHub zlicza pobrania załączników tego wydania. Aktualizacja jest zaplanowana co godzinę i może się opóźnić.
+GitHub zlicza pobrania załączników tego wydania. Licznik odświeża się mniej więcej co godzinę.
 <!-- download-counts -->
 
 ## Najważniejsze funkcje

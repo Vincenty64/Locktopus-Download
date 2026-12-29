@@ -24,7 +24,7 @@
 <!-- download-counts -->
 **Downloads for this release** · Android APK **6** · Windows ZIP **2** · Dictionaries ZIP **1**
 
-GitHub counts downloads of assets for this release. Updates are scheduled hourly and may be delayed.
+GitHub counts downloads of assets for this release. The download counter refreshes about once an hour.
 <!-- download-counts -->
 
 ## Key features
