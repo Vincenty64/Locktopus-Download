@@ -1,11 +1,16 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="960" height="258" viewBox="0 0 960 258" font-family="DejaVu Sans,sans-serif">
-<rect width="960" height="258" rx="18" fill="#10273c"/>
-<rect x="26" y="24" width="908" height="210" rx="15" fill="#1b3853" stroke="#7195b4" stroke-width="2"/><rect x="461" y="45" width="448" height="168" rx="12" fill="#113740" stroke="#66dfca" stroke-width="2"/><g transform="translate(62 49)" fill="none" stroke="#80e7d4" stroke-width="3"><rect x="0" y="10" width="22" height="18" rx="3"/><path d="M5 10V7a6 6 0 0 1 12 0v3"/></g><text x="99" y="73" font-size="21" fill="#80e7d4" font-weight="400">First password</text>
-<text x="62" y="121" font-size="30" fill="white" font-weight="700">Vault</text>
-<text x="62" y="158" font-size="22" fill="#d7e5ef" font-weight="400">Documents and photos</text>
-<g transform="translate(492 63)" fill="none" stroke="#80e7d4" stroke-width="3"><rect x="0" y="10" width="22" height="18" rx="3"/><path d="M5 10V7a6 6 0 0 1 12 0v3"/></g><text x="529" y="87" font-size="21" fill="#80e7d4" font-weight="400">Second password</text>
-<text x="492" y="135" font-size="30" fill="white" font-weight="700">Embedded database</text>
-<text x="492" y="172" font-size="22" fill="#d7e5ef" font-weight="400">Logins and passwords</text>
-<text x="63" y="202" font-size="19" fill="#9cc1da" font-weight="400">Home.dat</text>
-
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="250" viewBox="0 0 440 250" font-family="DejaVu Sans,sans-serif">
+  <rect width="440" height="250" rx="16" fill="#10273c"/>
+  <rect x="30" y="115" width="393" height="118" rx="12" fill="#113740" stroke="#66dfca" stroke-width="2"/>
+  <g fill="#80e7d4" font-size="18">
+    <text x="22" y="31">01  /  First password</text>
+    <text x="51" y="146">02  /  Second password</text>
+  </g>
+  <g fill="white" font-size="24" font-weight="bold">
+    <text x="22" y="64">Vault · Dom.dat</text>
+    <text x="51" y="180">Embedded database</text>
+  </g>
+  <g fill="#d7e5ef" font-size="20">
+    <text x="22" y="94">Documents and photos</text>
+    <text x="51" y="211">Usernames and passwords</text>
+  </g>
 </svg>

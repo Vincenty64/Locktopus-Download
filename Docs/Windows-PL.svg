@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="246" height="66" viewBox="0 0 246 66" font-family="DejaVu Sans,sans-serif">
+  <rect x="1" y="1" width="244" height="64" rx="11" fill="#1356a4" stroke="#83bdd6"/>
+  <path d="M29 19v20m-8-8 8 8 8-8M17 41v6h24v-6" fill="none" stroke="white" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="54" y="29" fill="white" font-size="16" font-weight="bold">Pobierz Windows</text>
+  <text x="55" y="50" fill="#e1f6ff" font-size="14">x64   ·   ZIP</text>
+</svg>
