@@ -1,6 +1,6 @@
 ![Locktopus Morph X — Personal Cryptographic Data Protection System](Docs/Locktopus.svg)
 
-[Polski](README.md) · **English**　 |　 [Download](#download) · [Security](#data-protection) · [Technical guide](#technical-guide) · [Dictionaries](#dictionaries)
+[Polski](README.md) · **English**　 |　 [Download](#download) · [Generator](#password-generator-and-morphtrainer) · [Security](#data-protection) · [Technical guide](#technical-guide) · [Dictionaries](#dictionaries)
 
 **Locktopus Morph X** combines an encrypted document vault with a password manager for Windows and Android. You choose where to store your DAT file, how to unlock it and where to keep your backup.
 
@@ -33,6 +33,14 @@ GitHub counts downloads of release assets. Figures refresh hourly.
 | ⏱ **TOTP codes** | Generate time-based login codes. Storing the TOTP secret alongside the password gives anyone with access to the unlocked database both factors. |
 | 📂 **KDBX import** | Import entries from KeePassXC or KeePassDX. Keep the original until you have checked the entries and attachments. |
 
+## Password generator and MorphTrainer
+
+For a password you usually paste into a sign-in form, generate a random string of **16 to 64 characters**. If you often type it by hand, try a passphrase of **4 to 50 words**. Both modes use a cryptographic random number generator.
+
+**MorphSyllable** combines syllables into pronounceable words. **MorphPhrase** builds short stories. Choose a language and style, set the sentence and word counts, select a separator and optionally add digits or a special character. The estimate in bits reflects how the generator selected the result and helps you compare settings.
+
+**MorphTrainer** helps you memorise a password. Review the full password, practise recalling it in sections and then type it from memory. Preserve capitalisation and actual spaces, but leave out any extra spacing the trainer uses to make the text easier to read.
+
 ## How an embedded database works
 
 ![Two layers of protection. One password opens Home.dat and its documents. A second password unlocks the database inside.](Docs/Vault-EN.svg)
@@ -43,14 +51,24 @@ Opening **Home.dat** gives you access to your documents. The embedded database s
 
 ## Data protection
 
+### Calibrating Argon2id on your device
+
+In **Settings**, run a timing test with sample data. Locktopus uses the measured time and your target duration to suggest a number of Argon2id passes. You decide whether to apply the result. If you use both a computer and a phone, test your settings on the less powerful device too. Changing the profile in Settings leaves existing files unchanged.
+
+### File and session protection
+
 - **Database access.** Argon2id processes your password with a random salt. Depending on the protection profile, you can also require a key file or a minimum number of shares. HKDF derives separate keys for different tasks.
 - **Encryption and integrity.** XChaCha20-Poly1305 encrypts the contents and detects changes to protected data. Full verification also checks a BLAKE2b hash tree.
-- **While unlocked.** Locktopus protects selected fields and keys in memory and clears working buffers after use. Passwords on the clipboard and exported documents need separate protection.
+- **Morph Memory Shield.** Locktopus protects session keys and keeps selected fields, including usernames, passwords and notes, encrypted in memory. Displaying, editing or copying a value requires briefly decrypting it. Passwords on the clipboard and exported documents need separate protection.
 - **Screen capture protection.** On Android, the app uses `FLAG_SECURE`. On Windows, you can enable window protection. These features help keep sensitive information out of screenshots and screen recordings. Their effectiveness depends on the operating system and the capture tool.
 
-### Recovering access
+### Event log
 
-Enable recovery for the file and test your cards before you need them. Choose a Standard card or a set of cards using Shamir’s secret sharing. With a two-of-three threshold, any two distinct cards from the same set suffice. Prepare separate sets for the vault and the embedded database.
+Enable logging to see when an entry was added, edited or moved to the recycle bin. The encrypted local log retains up to **250 recent events**. It may include filenames, file locations, entry titles and the names of changed fields. Keep passwords and other secrets out of these names and titles.
+
+### MorphRecovery — recovering access
+
+Open the security settings of an unlocked vault or database and select **MorphRecovery**. Save the cards as a PDF or print them, complete activation and test recovery without changing your password. Choose a Standard card or a set of cards using Shamir’s secret sharing. With a two-of-three threshold, any two distinct cards from the same set suffice. Prepare separate sets for the vault and the embedded database.
 
 > [!IMPORTANT]
 > Make a fresh DAT backup after activating recovery. Cards can restore access to a file you still have. They cannot recreate lost documents. There is no central password reset.

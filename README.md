@@ -1,6 +1,6 @@
 ![Locktopus Morph X — Personal Cryptographic Data Protection System](Docs/Locktopus.svg)
 
-**Polski** · [English](README.en.md)　 |　 [Pobierz](#pobieranie) · [Ochrona](#ochrona-danych) · [Dokumentacja](#opis-techniczny--technical-guide) · [Słowniki](#słowniki)
+**Polski** · [English](README.en.md)　 |　 [Pobierz](#pobieranie) · [Generator](#generator-haseł-i-morphtrainer) · [Ochrona](#ochrona-danych) · [Dokumentacja](#opis-techniczny--technical-guide) · [Słowniki](#słowniki)
 
 **Locktopus Morph X** łączy szyfrowany sejf na dokumenty z menedżerem haseł dla Windows i Androida. To Ty wybierasz, gdzie przechowujesz plik DAT, jak go odblokowujesz i gdzie trzymasz kopię zapasową.
 
@@ -33,6 +33,14 @@ GitHub zlicza pobrania załączników. Wyniki odświeżamy co godzinę.
 | ⏱ **Kody TOTP** | Generuj czasowe kody logowania. Jeśli zapiszesz sekret TOTP i hasło do konta razem, otwarcie bazy daje dostęp do obu. |
 | 📂 **Import KDBX** | Przenieś wpisy z bazy KeePassXC lub KeePassDX. Zachowaj oryginał do czasu sprawdzenia wpisów i załączników. |
 
+## Generator haseł i MorphTrainer
+
+Jeśli zwykle kopiujesz hasło do formularza logowania, możesz wylosować ciąg **od 16 do 64 znaków**. Gdy często wpisujesz hasło ręcznie, wybierz frazę złożoną z **4–50 słów**. W obu trybach program korzysta z kryptograficznego generatora liczb losowych.
+
+**MorphSyllable** łączy sylaby w wymawialne słowa. **MorphPhrase** buduje krótkie historie. Możesz wybrać język i styl, ustawić liczbę zdań i słów, zmienić separator oraz dodać cyfry lub znak specjalny. Przy wyniku zobaczysz ocenę w bitach, która zależy od sposobu losowania. Pozwala ona porównać ustawienia generatora.
+
+**MorphTrainer** pomaga zapamiętać wybrane hasło. Najpierw oglądasz je w całości, potem ćwiczysz odtwarzanie kolejnych fragmentów, a na końcu wpisujesz cały tekst z pamięci. Zachowaj wielkość liter i rzeczywiste spacje. Odstępy dodane przez trenera dla czytelności pomiń.
+
 ## Jak działa baza w sejfie?
 
 ![Przykład dwóch warstw ochrony. Pierwsze hasło otwiera sejf Dom.dat z dokumentami, drugie otwiera umieszczoną w nim bazę haseł.](Docs/Vault-PL.svg)
@@ -43,14 +51,24 @@ Po otwarciu sejfu **Dom.dat** masz dostęp do dokumentów. Baza wewnętrzna pozo
 
 ## Ochrona danych
 
+### Kalibracja Argon2id na urządzeniu
+
+W **Konfiguracji** możesz zmierzyć czas obliczeń na danych próbnych. Na podstawie pomiaru i wybranego czasu docelowego program proponuje liczbę przebiegów Argon2id. Ty decydujesz, czy zastosować wynik. Jeśli korzystasz z komputera i telefonu, sprawdź ustawienia także na słabszym urządzeniu. Zmiana profilu w konfiguracji nie zmienia parametrów wcześniej zapisanych plików.
+
+### Ochrona pliku i otwartej sesji
+
 - **Dostęp do bazy.** Argon2id przetwarza hasło z losową solą. Zależnie od profilu możesz wymagać także pliku klucza lub określonej liczby udziałów. HKDF wyprowadza osobne klucze do różnych zadań.
 - **Szyfrowanie i integralność.** XChaCha20-Poly1305 szyfruje treść i pozwala wykryć zmiany chronionych danych. Podczas pełnej weryfikacji program sprawdza również drzewo skrótów BLAKE2b.
-- **Otwarta sesja.** Program chroni wybrane pola i klucze w pamięci, a po użyciu czyści bufory robocze. Hasło skopiowane do schowka lub dokument wyeksportowany z sejfu wymaga osobnej ochrony.
+- **Morph Memory Shield.** Podczas pracy program chroni klucze sesji i przechowuje w pamięci wybrane pola, m.in. loginy, hasła i notatki, w postaci zaszyfrowanej. Wyświetlanie, edycja i kopiowanie wymagają chwilowego odszyfrowania wartości. Hasło skopiowane do schowka lub dokument wyeksportowany z sejfu wymaga osobnej ochrony.
 - **Ochrona przed przechwytywaniem ekranu.** Na Androidzie aplikacja korzysta z mechanizmu `FLAG_SECURE`. W systemie Windows możesz włączyć ochronę okien. Funkcje te ograniczają widoczność poufnych danych na zrzutach ekranu i nagraniach. Ich skuteczność zależy od systemu i narzędzia do przechwytywania obrazu.
 
-### Odzyskiwanie dostępu
+### Dziennik zdarzeń
 
-Włącz odzyskiwanie dla konkretnego pliku i sprawdź karty, zanim będą potrzebne. Możesz użyć karty Standard lub zestawu kart w schemacie Shamira. Przy ustawieniu „2 z 3” wystarczą dwie różne karty z tego samego zestawu. Dla sejfu i bazy wewnętrznej przygotuj oddzielne zestawy.
+Po włączeniu rejestrowania możesz sprawdzić, kiedy dodano wpis, zmieniono jego pola lub przeniesiono go do kosza. Szyfrowany dziennik lokalny przechowuje do **250 ostatnich zdarzeń**. Może zawierać nazwy i lokalizacje plików, tytuły wpisów oraz nazwy zmienionych pól. Unikaj umieszczania haseł i innych sekretów w tych nazwach.
+
+### MorphRecovery — odzyskiwanie dostępu
+
+W zabezpieczeniach otwartego sejfu lub bazy wybierz **MorphRecovery**. Zapisz karty w PDF lub je wydrukuj, dokończ aktywację i przeprowadź próbę odzyskiwania bez zmiany hasła. Możesz użyć karty Standard lub zestawu kart w schemacie Shamira. Przy ustawieniu „2 z 3” wystarczą dwie różne karty z tego samego zestawu. Dla sejfu i bazy wewnętrznej przygotuj oddzielne zestawy.
 
 > [!IMPORTANT]
 > Po aktywacji kart wykonaj nową kopię DAT. Karty pozwalają odzyskać dostęp do zachowanego pliku. Nie odtworzą utraconych dokumentów. Program nie oferuje centralnego resetu hasła.
