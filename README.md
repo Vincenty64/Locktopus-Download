@@ -56,7 +56,19 @@ Może zawierać nazwy i lokalizacje plików, tytuły wpisów oraz nazwy zmienion
 
 W zabezpieczeniach otwartego sejfu lub bazy wybierz **MorphRecovery**. Zapisz karty w PDF lub je wydrukuj, dokończ aktywację i przeprowadź próbę odzyskiwania bez zmiany hasła.
 
-Możesz użyć karty Standard lub zestawu kart w schemacie Shamira. Przy ustawieniu „2 z 3” wystarczą dwie różne karty z tego samego zestawu. Dla sejfu i bazy wewnętrznej przygotuj oddzielne zestawy.
+W trybie **Standard** do odzyskania dostępu wystarczy plik DAT i jedna kompletna karta. Jeśli chcesz rozdzielić odpowiedzialność między kilka osób lub zabezpieczyć się na wypadek utraty jednej z kart, wybierz **Shamir**. Dla sejfu i umieszczonej w nim bazy przygotuj oddzielne zestawy.
+
+#### Jak działa schemat podziału sekretu Adiego Shamira?
+
+MorphRecovery tworzy losowy sekret odzyskiwania, niezależny od Twojego hasła. Każda karta zawiera jeden **udział**. Próg określa, ile różnych udziałów z tego samego zestawu program musi połączyć, aby odtworzyć sekret.
+
+**Przykład „2 z 3”.** Jedną kartę trzymasz w domowym sejfie, drugą w skrytce bankowej, a trzecią powierzasz zaufanej osobie. Jeśli zgubisz pierwszą kartę, dwie pozostałe nadal wystarczą. Zadziała każda para. Dwie kopie tej samej karty liczą się jako jeden udział.
+
+Zasadę można sobie wyobrazić na wykresie. Dwa różne punkty wyznaczają jedną prostą. Sekret odpowiada wartości tej prostej dla *x = 0*. Przez jeden punkt można poprowadzić wiele prostych, więc pojedynczy udział nie zdradza wartości sekretu. Dla wyższych progów program używa wielomianów wyższego stopnia.
+
+**Jak przechowywać karty?** Każdy, kto ma plik DAT i wymaganą liczbę kart, może ustawić nowe hasło bez znajomości poprzedniego. Przechowuj karty oddzielnie. Jeśli jeden PDF zawiera cały zestaw, osoba z dostępem do niego ma już wszystkie udziały.
+
+Przy zwykłym otwieraniu pliku udziały wymagane przez profil ochrony są dodatkowym zabezpieczeniem obok hasła. Karty MorphRecovery tworzą osobny zestaw przeznaczony do odzyskiwania dostępu.
 
 > [!IMPORTANT]
 > Po aktywacji kart wykonaj nową kopię DAT. Karty pozwalają odzyskać dostęp do zachowanego pliku. Nie odtworzą utraconych dokumentów. Program nie oferuje centralnego resetu hasła.

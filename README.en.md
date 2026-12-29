@@ -56,7 +56,19 @@ It may include filenames, file locations, entry titles and the names of changed 
 
 Open the security settings of an unlocked vault or database and select **MorphRecovery**. Save the cards as a PDF or print them, complete activation and test recovery without changing your password.
 
-Choose a Standard card or a set of cards using Shamir’s secret sharing. With a two-of-three threshold, any two distinct cards from the same set suffice. Prepare separate sets for the vault and the embedded database.
+In **Standard** mode, you can recover access with the DAT file and one complete card. Choose **Shamir** to share responsibility among several people or to allow for the loss of a card. Prepare separate sets for the vault and the database inside it.
+
+#### How does Adi Shamir’s secret sharing scheme work?
+
+MorphRecovery generates a random recovery secret independent of your password. Each card holds one **share**. The threshold is the number of distinct shares from the same set that the app needs to reconstruct the secret.
+
+**A two-of-three example.** Keep one card in a home safe, store another in a bank deposit box and give the third to someone you trust. If you lose the first card, the other two still work. Any pair will do. Two copies of the same card count as one share.
+
+Imagine plotting two distinct points on a graph. They determine a single straight line. The secret corresponds to the value of that line at *x = 0*. Many lines can pass through one point, so one share alone reveals nothing about the secret. For higher thresholds, the app uses higher-degree polynomials.
+
+**How should you store the cards?** Anyone with the DAT file and enough cards can set a new password without knowing the old one. Store the cards separately. If a single PDF contains the entire set, anyone with access to that PDF already has all the shares.
+
+When you open a file normally, any shares required by your protection profile serve as an additional safeguard alongside your password. MorphRecovery cards form a separate set used for recovery.
 
 > [!IMPORTANT]
 > Make a fresh DAT backup after activating recovery. Cards can restore access to a file you still have. They cannot recreate lost documents. There is no central password reset.
