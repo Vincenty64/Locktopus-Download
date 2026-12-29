@@ -40,6 +40,27 @@ GitHub counts downloads of release assets. Figures refresh hourly.
 - **Morph Memory Shield.** Locktopus protects session keys and keeps selected fields, including usernames, passwords and notes, encrypted in memory. Displaying, editing or copying a value requires briefly decrypting it. Passwords on the clipboard and exported documents need separate protection.
 - **Screen capture protection.** On Android, the app uses `FLAG_SECURE`. On Windows, you can enable window protection. These features help keep sensitive information out of screenshots and screen recordings. Their effectiveness depends on the operating system and the capture tool.
 
+### How does Adi Shamir’s secret sharing scheme work?
+
+**Using a password and shares to open a vault or password database**
+
+Imagine someone copies your DAT file and learns your password. If you choose **Password and Shamir shares** when creating the file, the normal unlock process also requires a minimum number of `.share` files. You choose how many shares to create and how many must be presented together.
+
+**How do you use a two-of-three setup?**
+
+1. **Create the shares.** Select share protection, set the total to 3 and the threshold to 2. The app generates a random additional key independent of your password, splits that key into three shares and saves each in a separate file. Your password and vault contents remain intact.
+2. **Store them separately.** Keep the first share on your laptop, the second on a USB drive you carry separately and the third on a spare drive in a safe place. Someone who steals only the laptop and gains access to its files has just one share.
+3. **Open the file.** Select the DAT file, enter your password and add two distinct `.share` files from the same set. Use the first and second for everyday access. If you lose the USB drive, use the first and third. The app reconstructs the additional key and uses it together with your password to unlock the data.
+
+**Sharing a family archive.** You could also give one share to each of three people. Opening the archive requires any two of their shares and the password. The app checks files, so anyone who keeps copies of two distinct shares and knows the password can open the archive alone later.
+
+<details>
+<summary>Why do any two of the three shares work?</summary>
+
+Imagine plotting two distinct points on a graph. They determine a single straight line. The secret corresponds to the value of that line at *x = 0*. Many lines can pass through one point, so one share alone reveals nothing about the secret. For higher thresholds, the app uses higher-degree polynomials.
+
+</details>
+
 ### Calibrating Argon2id on your device
 
 In **Settings**, run a timing test with sample data. Locktopus uses the measured time and your target duration to suggest a number of Argon2id passes. You decide whether to apply the result.
@@ -58,13 +79,9 @@ Open the security settings of an unlocked vault or database and select **MorphRe
 
 In **Standard** mode, you can recover access with the DAT file and one complete card. Choose **Shamir** to share responsibility among several people or to allow for the loss of a card. Prepare separate sets for the vault and the database inside it.
 
-#### How does Adi Shamir’s secret sharing scheme work?
-
 MorphRecovery generates a random recovery secret independent of your password. Each card holds one **share**. The threshold is the number of distinct shares from the same set that the app needs to reconstruct the secret.
 
 **A two-of-three example.** Keep one card in a home safe, store another in a bank deposit box and give the third to someone you trust. If you lose the first card, the other two still work. Any pair will do. Two copies of the same card count as one share.
-
-Imagine plotting two distinct points on a graph. They determine a single straight line. The secret corresponds to the value of that line at *x = 0*. Many lines can pass through one point, so one share alone reveals nothing about the secret. For higher thresholds, the app uses higher-degree polynomials.
 
 **How should you store the cards?** Anyone with the DAT file and enough cards can set a new password without knowing the old one. Store the cards separately. If a single PDF contains the entire set, anyone with access to that PDF already has all the shares.
 

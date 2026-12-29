@@ -40,6 +40,27 @@ GitHub zlicza pobrania załączników. Wyniki odświeżamy co godzinę.
 - **Morph Memory Shield.** Podczas pracy program chroni klucze sesji i przechowuje w pamięci wybrane pola, m.in. loginy, hasła i notatki, w postaci zaszyfrowanej. Wyświetlanie, edycja i kopiowanie wymagają chwilowego odszyfrowania wartości. Hasło skopiowane do schowka lub dokument wyeksportowany z sejfu wymaga osobnej ochrony.
 - **Ochrona przed przechwytywaniem ekranu.** Na Androidzie aplikacja korzysta z mechanizmu `FLAG_SECURE`. W systemie Windows możesz włączyć ochronę okien. Funkcje te ograniczają widoczność poufnych danych na zrzutach ekranu i nagraniach. Ich skuteczność zależy od systemu i narzędzia do przechwytywania obrazu.
 
+### Jak działa schemat podziału sekretu Adiego Shamira?
+
+**Hasło i udziały przy otwieraniu sejfu lub bazy haseł**
+
+Wyobraź sobie, że ktoś skopiował Twój plik DAT i poznał hasło. Jeśli przy tworzeniu pliku wybierzesz **Hasło i udziały Shamira**, do zwykłego otwarcia będzie jeszcze potrzebna określona liczba plików `.share`. To Ty ustalasz, ile ich powstanie i ile z nich trzeba będzie przedstawić razem.
+
+**Jak korzystać z ustawienia „2 z 3”?**
+
+1. **Tworzenie.** Wybierz ochronę udziałami, ustaw liczbę udziałów na 3, a próg na 2. Program generuje losowy klucz dodatkowy, niezależny od hasła, i dzieli go na trzy udziały. Każdy zapisuje w osobnym pliku. Hasło i zawartość sejfu pozostają w całości.
+2. **Rozmieszczenie.** Pierwszy udział możesz przechowywać na laptopie, drugi na pendrivie noszonym osobno, a trzeci na zapasowym nośniku w bezpiecznym miejscu. Po kradzieży samego laptopa osoba mająca dostęp do jego plików dysponuje tylko jednym udziałem.
+3. **Otwieranie.** Wskaż plik DAT, wpisz hasło i dodaj dwa różne pliki `.share` z tego samego zestawu. Na co dzień możesz używać pierwszego i drugiego. Jeśli zgubisz pendrive, użyj pierwszego i trzeciego. Program odtwarza dodatkowy klucz i używa go razem z hasłem do odblokowania danych.
+
+**Wspólny dostęp do rodzinnego archiwum.** Możesz też przekazać po jednym udziale trzem osobom. Aby otworzyć archiwum, trzeba zebrać udziały dowolnych dwóch osób i podać hasło. Program sprawdza pliki, więc osoba, która zachowa kopie dwóch różnych udziałów i zna hasło, będzie mogła później otworzyć archiwum samodzielnie.
+
+<details>
+<summary>Dlaczego wystarczą dowolne dwa udziały z trzech?</summary>
+
+Zasadę można sobie wyobrazić na wykresie. Dwa różne punkty wyznaczają jedną prostą. Sekret odpowiada wartości tej prostej dla *x = 0*. Przez jeden punkt można poprowadzić wiele prostych, więc pojedynczy udział nie zdradza wartości sekretu. Dla wyższych progów program używa wielomianów wyższego stopnia.
+
+</details>
+
 ### Kalibracja Argon2id na urządzeniu
 
 W **Konfiguracji** możesz zmierzyć czas obliczeń na danych próbnych. Na podstawie pomiaru i wybranego czasu docelowego program proponuje liczbę przebiegów Argon2id. Ty decydujesz, czy zastosować wynik.
@@ -58,13 +79,9 @@ W zabezpieczeniach otwartego sejfu lub bazy wybierz **MorphRecovery**. Zapisz ka
 
 W trybie **Standard** do odzyskania dostępu wystarczy plik DAT i jedna kompletna karta. Jeśli chcesz rozdzielić odpowiedzialność między kilka osób lub zabezpieczyć się na wypadek utraty jednej z kart, wybierz **Shamir**. Dla sejfu i umieszczonej w nim bazy przygotuj oddzielne zestawy.
 
-#### Jak działa schemat podziału sekretu Adiego Shamira?
-
 MorphRecovery tworzy losowy sekret odzyskiwania, niezależny od Twojego hasła. Każda karta zawiera jeden **udział**. Próg określa, ile różnych udziałów z tego samego zestawu program musi połączyć, aby odtworzyć sekret.
 
 **Przykład „2 z 3”.** Jedną kartę trzymasz w domowym sejfie, drugą w skrytce bankowej, a trzecią powierzasz zaufanej osobie. Jeśli zgubisz pierwszą kartę, dwie pozostałe nadal wystarczą. Zadziała każda para. Dwie kopie tej samej karty liczą się jako jeden udział.
-
-Zasadę można sobie wyobrazić na wykresie. Dwa różne punkty wyznaczają jedną prostą. Sekret odpowiada wartości tej prostej dla *x = 0*. Przez jeden punkt można poprowadzić wiele prostych, więc pojedynczy udział nie zdradza wartości sekretu. Dla wyższych progów program używa wielomianów wyższego stopnia.
 
 **Jak przechowywać karty?** Każdy, kto ma plik DAT i wymaganą liczbę kart, może ustawić nowe hasło bez znajomości poprzedniego. Przechowuj karty oddzielnie. Jeśli jeden PDF zawiera cały zestaw, osoba z dostępem do niego ma już wszystkie udziały.
 
