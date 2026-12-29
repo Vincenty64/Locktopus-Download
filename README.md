@@ -1,12 +1,25 @@
 # Locktopus Morph X 4.5.2
 
+**Locktopus Morph X — Personal Cryptographic Data Protection System · Windows x64 and Android**
+
+## Do czego służy Locktopus Morph X?
+
+Locktopus Morph X pozwala szyfrować prywatne pliki i przechowywać dane logowania na komputerze lub telefonie.
+
+- **Sejf** chroni dokumenty, zdjęcia i inne pliki. Możesz w nim przechowywać na przykład skany umów i dokumentów osobistych.
+- **Baza haseł** przechowuje loginy, hasła i kody do kont. Wbudowany generator pomaga tworzyć hasła i frazy.
+
+Możesz korzystać z obu funkcji osobno lub umieścić bazę haseł w sejfie i zabezpieczyć ją drugim hasłem.
+
+Autor programu – Witold Parafiniuk
+
+## Pobieranie i instalacja
+
 <!-- download-counts -->
 **Pobrania tego wydania** · Android APK **0** · Windows ZIP **0** · Słowniki ZIP **0**
 
 GitHub zlicza pobrania załączników. Wyniki odświeżamy co godzinę.
 <!-- download-counts -->
-
-Ochrona dokumentów i haseł • Autor programu – Witold Parafiniuk
 
 | System | Pobierz | Instalacja |
 |---|---|---|
