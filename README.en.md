@@ -8,17 +8,17 @@
 
 ## Download
 
-[![Download Windows (x64 · ZIP)](Docs/Windows-EN.svg)](https://github.com/Vincenty64/Locktopus-Download/releases/download/v4.5.2-download/Locktopus-Morph-X-4.5.2-R1-Windows-x64.zip) [![Download Android (11+ · APK)](Docs/Android-EN.svg)](https://github.com/Vincenty64/Locktopus-Download/releases/download/v4.5.2-download/Locktopus-Morph-X-4.5.2-Android.apk)
+[![Download Windows (x64 · ZIP)](Docs/Windows-EN.svg)](https://github.com/Vincenty64/Locktopus-Download/releases/download/v4.5.2-R1-download/Locktopus-Morph-X-4.5.2-R1-Windows-x64.zip) [![Download Android (11+ · APK)](Docs/Android-EN.svg)](https://github.com/Vincenty64/Locktopus-Download/releases/download/v4.5.2-R1-download/Locktopus-Morph-X-4.5.2-R1-Android.apk)
 
 **Version 4.5.2** · [GitHub release](https://github.com/Vincenty64/Locktopus-Download/releases/latest) · [SHA-256 checksums](SHA256.txt)
 
 - **Windows x64 (R1)** — install .NET Desktop Runtime 10 x64, extract the entire folder and run the EXE. [Windows setup guide](Docs/Windows-4.5.2-EN.txt)
-- **Android 11 or later** — open the APK on an arm64-v8a or x86_64 device. Select **README** in the app for instructions.
+- **Android 11 or later (R1)** — open the APK on an arm64-v8a or x86_64 device. Select **README** in the app for instructions.
 
 **Back up your DAT file before updating.** Compare the package checksum with the value listed for that filename.
 
 <!-- download-counts -->
-**Downloads for this release** · Android APK **1** · Windows ZIP **1** · Dictionaries ZIP **0**
+**Downloads for this release** · Android APK **0** · Windows ZIP **0** · Dictionaries ZIP **0**
 
 GitHub counts downloads of release assets. Figures refresh hourly.
 <!-- download-counts -->
@@ -200,7 +200,7 @@ How does Locktopus store an account password, and how does that differ from the 
 
 ## Dictionaries
 
-[**Download all six dictionaries (ZIP)**](https://github.com/Vincenty64/Locktopus-Download/releases/download/v4.5.2-download/Locktopus-Slowniki.zip) · [Dictionary checksums](Slowniki/SHA256.txt)
+[**Download all six dictionaries (ZIP)**](https://github.com/Vincenty64/Locktopus-Download/releases/download/v4.5.2-R1-download/Locktopus-Slowniki.zip) · [Dictionary checksums](Slowniki/SHA256.txt)
 
 Extract the archive and select the TXT file for your generator in the app. You can also **build your own dictionary** by copying an example, adding words or syllables and saving it as UTF-8. For MorphPhrase, preserve the category names and semicolons used in the sample, such as `kto;baker`.
 

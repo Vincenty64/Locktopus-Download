@@ -8,17 +8,17 @@
 
 ## Pobieranie
 
-[![Pobierz Windows (x64 · ZIP)](Docs/Windows-PL.svg)](https://github.com/Vincenty64/Locktopus-Download/releases/download/v4.5.2-download/Locktopus-Morph-X-4.5.2-R1-Windows-x64.zip) [![Pobierz Android (11+ · APK)](Docs/Android-PL.svg)](https://github.com/Vincenty64/Locktopus-Download/releases/download/v4.5.2-download/Locktopus-Morph-X-4.5.2-Android.apk)
+[![Pobierz Windows (x64 · ZIP)](Docs/Windows-PL.svg)](https://github.com/Vincenty64/Locktopus-Download/releases/download/v4.5.2-R1-download/Locktopus-Morph-X-4.5.2-R1-Windows-x64.zip) [![Pobierz Android (11+ · APK)](Docs/Android-PL.svg)](https://github.com/Vincenty64/Locktopus-Download/releases/download/v4.5.2-R1-download/Locktopus-Morph-X-4.5.2-R1-Android.apk)
 
 **Wersja 4.5.2** · [Wydanie na GitHubie](https://github.com/Vincenty64/Locktopus-Download/releases/latest) · [Sumy kontrolne SHA-256](SHA256.txt)
 
 - **Windows x64 (R1)** — zainstaluj .NET Desktop Runtime 10 x64, rozpakuj cały folder i uruchom plik EXE. [Instrukcja Windows](Instrukcja-Windows.txt)
-- **Android 11 lub nowszy** — otwórz plik APK na urządzeniu arm64-v8a lub x86_64. Instrukcję znajdziesz w aplikacji pod nazwą **README**.
+- **Android 11 lub nowszy (R1)** — otwórz plik APK na urządzeniu arm64-v8a lub x86_64. Instrukcję znajdziesz w aplikacji pod nazwą **README**.
 
 **Przed aktualizacją wykonaj kopię pliku DAT.** Porównaj sumę kontrolną pakietu z wartością podaną dla jego nazwy.
 
 <!-- download-counts -->
-**Pobrania tego wydania** · Android APK **1** · Windows ZIP **1** · Słowniki ZIP **0**
+**Pobrania tego wydania** · Android APK **0** · Windows ZIP **0** · Słowniki ZIP **0**
 
 GitHub zlicza pobrania załączników. Wyniki odświeżamy co godzinę.
 <!-- download-counts -->
@@ -202,7 +202,7 @@ Jak program zapisuje hasło do konta i czym różni się ono od hasła do bazy? 
 
 ## Słowniki
 
-[**Pobierz sześć słowników (ZIP)**](https://github.com/Vincenty64/Locktopus-Download/releases/download/v4.5.2-download/Locktopus-Slowniki.zip) · [Sumy kontrolne słowników](Slowniki/SHA256.txt)
+[**Pobierz sześć słowników (ZIP)**](https://github.com/Vincenty64/Locktopus-Download/releases/download/v4.5.2-R1-download/Locktopus-Slowniki.zip) · [Sumy kontrolne słowników](Slowniki/SHA256.txt)
 
 Po rozpakowaniu wybierz w aplikacji plik TXT odpowiedni dla generatora. Słowniki możesz też potraktować jako **wzory do tworzenia własnych**. Skopiuj przykład, dodaj słowa lub sylaby i zapisz plik w UTF-8. W MorphPhrase zachowaj nazwy kategorii i średniki, na przykład `kto;latarnik`.
 

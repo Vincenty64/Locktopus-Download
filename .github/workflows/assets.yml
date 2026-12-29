@@ -22,7 +22,7 @@ jobs:
         run: |
           set -euo pipefail
           tag=$(gh release view --json tagName --jq .tagName)
-          [[ $tag =~ ^v([0-9]+\.[0-9]+\.[0-9]+)-download$ ]]
+          [[ $tag =~ ^v([0-9]+\.[0-9]+\.[0-9]+)(-R[0-9]+)?-download$ ]]
           v=${BASH_REMATCH[1]}
           sha256sum -c SHA256.txt
           (cd Slowniki && sha256sum -c SHA256.txt)
