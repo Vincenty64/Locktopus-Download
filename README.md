@@ -2,7 +2,7 @@
 
 🇵🇱 **Polski** · 🇬🇧 [English](README.en.md)
 
-[**Pobierz**](#pobieranie) · [Ochrona](#ochrona-danych) · [Funkcje](#najważniejsze-funkcje) · [PDF](#opis-techniczny--technical-guide) · [Słowniki](#słowniki)
+[**Pobierz**](#pobieranie) · [Ochrona](#ochrona-danych) · [Funkcje](#najważniejsze-funkcje) · [Bezpieczeństwo PDF](#architektura-bezpieczeństwa) · [Opis techniczny](#opis-techniczny--technical-guide) · [Słowniki](#słowniki)
 
 **Locktopus Morph X** łączy szyfrowany sejf na dokumenty z menedżerem haseł dla Windows i Androida. To Ty wybierasz, gdzie przechowujesz plik DAT, jak go odblokowujesz i gdzie trzymasz kopię zapasową.
 
@@ -225,6 +225,16 @@ Rozwiń wybrany temat, aby sprawdzić, które ustawienia warto dobrać do swoich
 **Eksport KDBX.** Aby przenieść dane do KeePassXC lub KeePassDX, wyeksportuj bazę do KDBX. Eksport obejmuje aktywne wpisy, grupy i pola własne. Historia, kosz, tagi Morph, ulubione i terminy pozostają w źródłowej bazie DAT. Przed przekazaniem pliku sprawdź również notatki i pola własne.
 
 </details>
+
+## Architektura bezpieczeństwa
+
+**Locktopus Morph X 4.5.2 R1 · Windows x64 i Android · 25 stron**
+
+Co może odczytać osoba, która skopiuje Twój plik DAT? Co zmienia się po otwarciu sejfu? Opracowanie pokazuje, jak program wykorzystuje hasło do odblokowania kluczy, porównuje profile Argon2id i wyjaśnia różnicę między udziałami Shamira a kartami MorphRecovery.
+
+Znajdziesz w nim również opis ochrony pamięci i ekranu, wskazówki do sprawdzenia kopii na drugim urządzeniu oraz plan działania po utracie telefonu. Dokument opisuje mechanizmy i ich ograniczenia na podstawie kodu R1. Nie stanowi niezależnego audytu bezpieczeństwa.
+
+[**Pobierz PDF po polsku**](https://github.com/Vincenty64/Locktopus-Download/raw/main/Docs/Locktopus-Security-4.5.2-R1-PL.pdf) · [Download the English PDF](https://github.com/Vincenty64/Locktopus-Download/raw/main/Docs/Locktopus-Security-4.5.2-R1-EN.pdf)
 
 ## Opis techniczny / Technical guide
 
