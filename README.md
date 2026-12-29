@@ -28,6 +28,8 @@ GitHub zlicza pobrania załączników. Wyniki odświeżamy co godzinę.
 
 ## Słowniki
 
+Załączone słowniki możesz wykorzystać od razu lub potraktować jako **wzory do tworzenia własnych słowników**. Skopiuj plik TXT odpowiedni dla wybranego generatora, dodaj własne słowa lub sylaby i zapisz plik w kodowaniu UTF-8. Zachowaj układ wpisów z przykładu, w tym nazwy kategorii i średniki w plikach MorphPhrase.
+
 [Pobierz wszystkie słowniki (ZIP)](https://github.com/Vincenty64/Locktopus-Download/releases/download/v4.5.2-download/Locktopus-Slowniki.zip) · [Sumy SHA-256](https://github.com/Vincenty64/Locktopus-Download/raw/main/Slowniki/SHA256.txt)
 
 Rozpakuj ZIP i wybierz w aplikacji plik TXT odpowiedni dla generatora. Możesz też pobrać pojedynczy plik z tabeli.
