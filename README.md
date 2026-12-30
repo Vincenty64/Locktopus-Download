@@ -242,7 +242,7 @@ Rozwiń wybrany temat, aby sprawdzić, które ustawienia warto dobrać do swoich
 
 **Zapis przyrostowy.** Program może ponownie wykorzystać niezmienione zaszyfrowane fragmenty DAT. Pełna wymiana kluczy wymaga zapisania całości. Dostawca chmury może przesłać cały plik nawet po drobnej zmianie.
 
-**Weryfikacja pakietu Windows.** Wybierz **Konfiguracja → System → Sprawdź pakiet ZIP**. Porównaj wynik z [sumą kontrolną](SHA256.txt) dla całego pobranego archiwum. Plik EXE ma inną sumę.
+**Weryfikacja pakietu Windows.** Wklej [sumę kontrolną](SHA256.txt) całego ZIP w **Konfiguracja → System → Sprawdź pakiet ZIP**. Wskaż archiwum, a program porówna sumy. Plik EXE ma inną sumę.
 
 </details>
 

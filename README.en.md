@@ -240,7 +240,7 @@ Expand a topic to find settings that suit your devices and the way you work.
 
 **Incremental saves.** Locktopus can reuse unchanged encrypted fragments of a DAT file. Full key rotation requires rewriting the entire file. A cloud provider may upload the whole file even after a small edit.
 
-**Windows package verification.** In **Settings → System**, select the ZIP package check. Compare the result with the [checksum](SHA256.txt) for the entire downloaded archive. The EXE has a different checksum.
+**Windows package verification.** Paste the [checksum](SHA256.txt) for the entire ZIP into **Settings → System → Verify ZIP package**. Select the archive to compare checksums automatically. The EXE has a different checksum.
 
 </details>
 
