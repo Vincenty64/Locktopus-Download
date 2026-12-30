@@ -24,11 +24,11 @@ Jeśli masz już zaufaną instalację Locktopusa, wybierz **Bezpieczeństwo → 
 Otwórz PowerShell w folderze z pobranym plikiem. Wykonaj polecenie dla swojego pliku. Jeśli przeglądarka zmieniła jego nazwę, popraw ją w poleceniu.
 
 ```powershell
-(Get-FileHash -LiteralPath '.\Locktopus-Morph-X-4.6.0-R1-Windows-x64.zip' -Algorithm SHA256).Hash
+(Get-FileHash -LiteralPath '.\Locktopus-Morph-X-4.7.0-R1-Windows-x64.zip' -Algorithm SHA256).Hash
 ```
 
 ```powershell
-(Get-FileHash -LiteralPath '.\Locktopus-Morph-X-4.6.0-R1-Android.apk' -Algorithm SHA256).Hash
+(Get-FileHash -LiteralPath '.\Locktopus-Morph-X-4.7.0-R1-Android.apk' -Algorithm SHA256).Hash
 ```
 
 Porównaj wszystkie 64 znaki wyniku z sumą z listy. Wielkość liter nie ma znaczenia.

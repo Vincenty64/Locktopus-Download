@@ -14,17 +14,17 @@ GitHub counts downloads of assets for this release. The download counter refresh
 
 **Locktopus works without an internet connection.** [Offline use](#privacy-and-offline-use)
 
-## New in 4.6.0 R1
+## New in 4.7.0 R1
 
-**MorphSignature** lets you sign vaults, password databases and backups and verify their signatures. Locktopus also warns you about reused passwords and TOTP secrets when you save an entry.
+**MorphSignature** can bind a trusted key to a vault or database and sign changes automatically. You can also leave checking off. If a signature cannot be confirmed, previously activated MorphRecovery cards let you recover the data into a separate file.
 
-[Explore the changes and learn how to use MorphSignature](Docs/Whats-new-4.6.0-R1-EN.md)
+[Explore the changes and learn how to use MorphSignature](Docs/Whats-new-4.7.0-R1-EN.md)
 
 ## Download
 
-[![Download Locktopus (Windows x64 · ZIP)](Docs/Windows-EN.svg)](https://github.com/Vincenty64/Locktopus-Download/releases/download/v4.6.0-R1-download/Locktopus-Morph-X-4.6.0-R1-Windows-x64.zip) [![Download Locktopus (Android 11+ · APK)](Docs/Android-EN.svg)](https://github.com/Vincenty64/Locktopus-Download/releases/download/v4.6.0-R1-download/Locktopus-Morph-X-4.6.0-R1-Android.apk)
+[![Download Locktopus (Windows x64 · ZIP)](Docs/Windows-EN.svg)](https://github.com/Vincenty64/Locktopus-Download/releases/download/v4.7.0-R1-download/Locktopus-Morph-X-4.7.0-R1-Windows-x64.zip) [![Download Locktopus (Android 11+ · APK)](Docs/Android-EN.svg)](https://github.com/Vincenty64/Locktopus-Download/releases/download/v4.7.0-R1-download/Locktopus-Morph-X-4.7.0-R1-Android.apk)
 
-**Version 4.6.0** · [R1 release on GitHub](https://github.com/Vincenty64/Locktopus-Download/releases/latest)
+**Version 4.7.0** · [R1 release on GitHub](https://github.com/Vincenty64/Locktopus-Download/releases/latest)
 
 Windows x64 requires .NET Desktop Runtime 10. Android requires version 11 or later. Back up your DAT files before updating.
 
@@ -68,19 +68,19 @@ Adjust protection profiles, size masking and session settings. Manage backups, e
 
 ## Security model, scope of protection and good practices
 
-This 17-page guide explains how to respond to a lost phone, exposed recovery card or conflicting copies of a DAT file.
+This 18-page guide explains how to respond to a lost phone, exposed recovery card or conflicting copies of a DAT file.
 
-[**Download the English PDF**](https://github.com/Vincenty64/Locktopus-Download/raw/main/Docs/Locktopus-Security-4.6.0-R1-EN.pdf) · [Pobierz PDF po polsku](https://github.com/Vincenty64/Locktopus-Download/raw/main/Docs/Locktopus-Security-4.6.0-R1-PL.pdf)
+[**Download the English PDF**](https://github.com/Vincenty64/Locktopus-Download/raw/main/Docs/Locktopus-Security-4.7.0-R1-EN.pdf) · [Pobierz PDF po polsku](https://github.com/Vincenty64/Locktopus-Download/raw/main/Docs/Locktopus-Security-4.7.0-R1-PL.pdf)
 
 ## Technical guide
 
-Follow a database from creation on a laptop to unlocking on a phone. The 27-page guide explains Argon2id, encryption and digital signatures.
+Follow a database from creation on a laptop to unlocking on a phone. The 28-page guide explains Argon2id, encryption and digital signatures.
 
-[**Download the English PDF**](https://github.com/Vincenty64/Locktopus-Download/raw/main/Docs/Locktopus-Morph-X-4.6.0-EN.pdf) · [Pobierz PDF po polsku](https://github.com/Vincenty64/Locktopus-Download/raw/main/Docs/Locktopus-Morph-X-4.6.0-PL.pdf)
+[**Download the English PDF**](https://github.com/Vincenty64/Locktopus-Download/raw/main/Docs/Locktopus-Morph-X-4.7.0-EN.pdf) · [Pobierz PDF po polsku](https://github.com/Vincenty64/Locktopus-Download/raw/main/Docs/Locktopus-Morph-X-4.7.0-PL.pdf)
 
 ## Dictionaries
 
-[**Download all six dictionaries (ZIP)**](https://github.com/Vincenty64/Locktopus-Download/releases/download/v4.6.0-R1-download/Locktopus-Slowniki.zip) · [Dictionary checksums](Slowniki/SHA256.txt)
+[**Download all six dictionaries (ZIP)**](https://github.com/Vincenty64/Locktopus-Download/releases/download/v4.7.0-R1-download/Locktopus-Slowniki.zip) · [Dictionary checksums](Slowniki/SHA256.txt)
 
 Use six Polish and English word lists for phrases, stories and syllables, or use them as templates for your own lists.
 

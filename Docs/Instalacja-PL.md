@@ -1,8 +1,8 @@
 # Pobieranie
 
-[![Pobierz Locktopus (Windows x64 · ZIP)](Windows-PL.svg)](https://github.com/Vincenty64/Locktopus-Download/releases/download/v4.6.0-R1-download/Locktopus-Morph-X-4.6.0-R1-Windows-x64.zip) [![Pobierz Locktopus (Android 11+ · APK)](Android-PL.svg)](https://github.com/Vincenty64/Locktopus-Download/releases/download/v4.6.0-R1-download/Locktopus-Morph-X-4.6.0-R1-Android.apk)
+[![Pobierz Locktopus (Windows x64 · ZIP)](Windows-PL.svg)](https://github.com/Vincenty64/Locktopus-Download/releases/download/v4.7.0-R1-download/Locktopus-Morph-X-4.7.0-R1-Windows-x64.zip) [![Pobierz Locktopus (Android 11+ · APK)](Android-PL.svg)](https://github.com/Vincenty64/Locktopus-Download/releases/download/v4.7.0-R1-download/Locktopus-Morph-X-4.7.0-R1-Android.apk)
 
-**Wersja 4.6.0** · [Wydanie R1 na GitHubie](https://github.com/Vincenty64/Locktopus-Download/releases/latest)
+**Wersja 4.7.0** · [Wydanie R1 na GitHubie](https://github.com/Vincenty64/Locktopus-Download/releases/latest)
 
 Przed instalacją możesz [sprawdzić pobrany ZIP lub APK i zweryfikować podpis wydawcy](Weryfikacja-pakietu-PL.md).
 

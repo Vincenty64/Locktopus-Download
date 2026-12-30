@@ -1,4 +1,4 @@
-Locktopus Morph X 4.6.0 R1
+Locktopus Morph X 4.7.0 R1
 
 Locktopus Morph X — Personal Cryptographic Data Protection System
 Jeśli chcesz chronić dokumenty, zdjęcia lub inne pliki, utwórz sejf. Jeśli chcesz mieć pod ręką loginy, hasła i kody do kont, utwórz bazę haseł. Możesz korzystać z każdego z tych rozwiązań osobno. Możesz też schować bazę wewnątrz sejfu i otwierać ją drugim hasłem.
@@ -44,7 +44,11 @@ Otwórz bazę, wybierz kategorię i dodaj wpis. Przy wpisywaniu hasła zobaczysz
 Jeżeli potrzebujesz miejsca na numer klienta lub dodatkowy kod, dodaj pole, nadaj mu nazwę i wpisz wartość. Opcja „Ukryj wartość” zasłania tekst na ekranie. Po zapisaniu wpisu wyszukaj go po nazwie lub loginie. Przed skopiowaniem danych upewnij się, że masz otwarte właściwe konto i właściwą stronę.
 
 MorphSignature
-W Konfiguracji → Podpisy cyfrowe wybierz algorytm i utwórz klucz. Zapisz plik .msk w bezpiecznym miejscu, a następnie otwórz go swoim hasłem. Program zapamięta odcisk klucza publicznego. W trybie podwójnym wymagane są oba podpisy. Po zapisaniu zmian w bazie lub sejfie wybierz Podpisz DAT. Zachowaj podpis obok pliku jako nazwa.dat.sig. Każda zmiana danych wymaga ponownego podpisania. Możesz osobno włączyć podpisywanie automatycznych kopii do czasu blokady.
+W Konfiguracji → Podpisy cyfrowe utwórz i nazwij klucz. Plik .msk służy do podpisywania. Otwórz go hasłem przed podpisaniem DAT. Do sprawdzenia podpisu nie potrzeba klucza prywatnego. Przed zaufaniem porównaj pełny odcisk klucza z właścicielem inną drogą. Cofnięcie zaufania działa na tym urządzeniu i pozostaje w mocy po ponownym otwarciu klucza.
+
+W Zabezpieczeniach otwartego sejfu lub bazy wybierz MorphSignature. Domyślnie kontrola jest wyłączona. W trybie opcjonalnym brak podpisu nie przeszkadza w otwarciu. Tryb wymagany włącz dopiero po podpisaniu DAT. Możesz wskazać konkretny zaufany klucz. Ustawienia dotyczą tego urządzenia i tej lokalizacji. Dla bazy w sejfie podpisujesz cały sejf.
+
+Przenoś razem nazwa.dat i nazwa.dat.sig. Po zmianie DAT podpisz go ponownie lub włącz podpisywanie po zapisie. W trybie wymaganym podpisywanie zmian jest obowiązkowe. Podpisywanie automatycznych kopii włączasz osobno. Do tych operacji potrzebny jest otwarty właściwy klucz. Przy braku potwierdzenia podpisu wcześniej aktywowane karty MorphRecovery pozwalają odzyskać dane do nowego pliku. Karty nie potwierdzają autora. Przed ustawieniem nowego podpisu sprawdź pochodzenie kopii.
 
 Do sprawdzenia podpisu wystarczy DAT i jego .sig. Nie udostępniaj pliku .msk. Odbiorcy przekaż wyłącznie .pub i niezależnie potwierdź jego odcisk SHA-256. Poprawny podpis nieznanym kluczem nie potwierdza tożsamości nadawcy. Jeśli podpis jest błędny, sprawdź źródło plików. Podpis wydania sprawdzisz wskazując SHA256.txt i SHA256.sig. Porównaj jeszcze sumę pobranego pakietu z podpisaną listą.
 
