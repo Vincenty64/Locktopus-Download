@@ -35,7 +35,18 @@ GitHub zlicza pobrania załączników tego wydania. Licznik odświeża się mnie
 2. Skopiuj **64 znaki** z początku tego wiersza, bez nazwy pliku. To oczekiwana suma kontrolna SHA-256.
 3. Wybierz jeden z poniższych sposobów.
 
-**Na komputerze z Windows możesz sprawdzić ZIP lub APK**
+**Windows · Sprawdź ZIP w Locktopusie**
+
+1. W zaufanej instalacji otwórz **Konfiguracja → System → Sprawdź pakiet ZIP**.
+2. Wklej 64 znaki z wiersza dotyczącego ZIP w pliku SHA256.txt.
+3. Kliknij **Wybierz ZIP i sprawdź** i wskaż pobrane archiwum przed rozpakowaniem. Locktopus sam obliczy sumę i porówna ją z wklejoną wartością.
+
+**Na telefonie z Androidem możesz sprawdzić APK**
+
+Jeśli masz już zaufaną instalację Locktopusa, wybierz **Bezpieczeństwo → Sprawdź pakiet APK**. Wklej sumę, naciśnij **Wskaż APK** i wybierz pobrany plik. Program sam porówna wartości. Przy pierwszej instalacji możesz sprawdzić APK na komputerze z Windows lub użyć zaufanego narzędzia do obliczania SHA-256 na telefonie.
+
+<details>
+<summary>Pierwsza instalacja bez Locktopusa? Sprawdź ZIP lub APK w PowerShell</summary>
 
 Otwórz PowerShell w folderze z pobranym plikiem. Wykonaj polecenie dla swojego pliku. Jeśli przeglądarka zmieniła jego nazwę, popraw ją w poleceniu.
 
@@ -49,9 +60,7 @@ Otwórz PowerShell w folderze z pobranym plikiem. Wykonaj polecenie dla swojego 
 
 Porównaj wszystkie 64 znaki wyniku z sumą z listy. Wielkość liter nie ma znaczenia.
 
-**Na telefonie z Androidem możesz sprawdzić APK**
-
-Jeśli masz już zaufaną instalację Locktopusa, wybierz **Bezpieczeństwo → Sprawdź pakiet APK**. Wklej sumę, naciśnij **Wskaż APK** i wybierz pobrany plik. Program sam porówna wartości. Przy pierwszej instalacji możesz sprawdzić APK na komputerze z Windows lub użyć zaufanego narzędzia do obliczania SHA-256 na telefonie.
+</details>
 
 - **Sumy są zgodne** — pobrany plik odpowiada pozycji na liście. Samo porównanie nie potwierdza, kto opublikował listę.
 - **Sumy się różnią** — nie instaluj pakietu. Sprawdź wersję i nazwę pliku, a następnie pobierz go ponownie ze [strony wydania](https://github.com/Vincenty64/Locktopus-Download/releases/latest).

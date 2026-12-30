@@ -35,7 +35,18 @@ GitHub counts downloads of assets for this release. The download counter refresh
 2. Copy the **64 characters** at the start of that line, without the file name. This is the expected SHA-256 checksum.
 3. Choose one method below.
 
-**On Windows, for a ZIP or APK**
+**Windows · Check a ZIP in Locktopus**
+
+1. In a trusted installation, open **Settings → System → Verify ZIP package**.
+2. Paste the 64 characters from the ZIP line in SHA256.txt.
+3. Click **Select ZIP and verify** and select the downloaded ZIP before extracting it. Locktopus compares the checksums automatically.
+
+**On Android, for an APK**
+
+In a trusted installation of Locktopus, open **Security → Verify APK package**. Paste the checksum, tap **Select APK** and choose the downloaded file. Locktopus compares the values for you. For a first installation, you can check the APK on Windows or use a trusted SHA-256 tool on your phone.
+
+<details>
+<summary>First installation without Locktopus? Check a ZIP or APK in PowerShell</summary>
 
 Open PowerShell in the folder containing the download. Run the command for your file. Adjust the name if your browser renamed it.
 
@@ -49,9 +60,7 @@ Open PowerShell in the folder containing the download. Run the command for your 
 
 Compare all 64 characters with the expected checksum. Uppercase and lowercase letters are equivalent.
 
-**On Android, for an APK**
-
-In a trusted installation of Locktopus, open **Security → Verify APK package**. Paste the checksum, tap **Select APK** and choose the downloaded file. Locktopus compares the values for you. For a first installation, you can check the APK on Windows or use a trusted SHA-256 tool on your phone.
+</details>
 
 - **Match** — the download matches the file described by the list. This alone does not establish who published the list.
 - **Mismatch** — do not install the package. Check the version and file name, then download it again from the [release page](https://github.com/Vincenty64/Locktopus-Download/releases/latest).
