@@ -1,0 +1,187 @@
+Locktopus Morph X 4.6.0 R1
+
+Locktopus Morph X — Personal Cryptographic Data Protection System
+Choose a vault for documents, photos and other files. Choose a password database for account names, passwords and sign-in codes. You can use either on its own or keep a database inside a vault and give it a separate password.
+
+A vault and a standalone database both use the .dat file extension. This guide calls that file a DAT file. It holds your data. Installing the app on another device does not transfer your files.
+
+Before you start on Windows
+Extract the entire ZIP into one folder and start Locktopus from there. The EXE needs the libraries beside it. If Windows asks for a runtime, install Microsoft .NET Desktop Runtime 10 for Windows x64.
+
+Expand Vaults or Password databases on the dashboard. If only one item is visible, expand the list inside that section too. Returning to the dashboard lets you switch between open files. Before leaving the computer, lock them or press Ctrl+Shift+L while Locktopus is active.
+
+Create your first vault or database
+1. In Settings, choose how you want to open the file. Select Standard to use a password alone. If the profile requires additional files, decide where to store them separately.
+
+2. On the dashboard, create a vault or a database in the corresponding section. Pick a name you will recognize. Anyone who can see the file can also see its name while it is locked.
+
+3. Choose a unique password at least 15 characters long. You can use the generator. Before confirming, make sure you can reproduce it or have a secure copy outside the new file. If prompted to save a key file or shares, keep those files too.
+
+4. Add one sample document or entry. Wait for the save to finish, lock the file and reopen it using the original credentials. Once you can see your test item, move the rest of your data and make a backup on a different device.
+
+Open an existing file or link it to the dashboard
+If you already have a DAT file, select it in the section matching its contents. Linking remembers its location. Editing a linked database writes changes to that location. Unlinking removes the shortcut but leaves the file on disk or in the cloud. Deleting the file can erase the data itself.
+
+If several files have the same name, check their locations before editing. After moving a file, point Locktopus to its new location. If a copy opens read-only, check which copy is selected for editing and whether you can write to its folder.
+
+Documents in a vault and unencrypted copies
+Unlock the vault, expand Documents and add files. Locktopus puts an encrypted copy in the vault. For example, if you add a scanned agreement from Downloads, the original is still in Downloads and can be opened without the vault password.
+
+Saving a decrypted document outside the vault creates another ordinary file. Changes you make to it in an editor do not flow back into the vault. Add the revised version and check it before removing the old one. The password database recycle bin does not recover deleted vault documents.
+
+When to keep a database inside a vault
+To carry documents and related passwords together, open the vault and find Password databases. Choose New database to start empty or Add database to place a copy of an existing DAT database inside.
+
+When adding a database, Locktopus asks for its credentials to check the file. You stay in the vault and the new copy remains locked. Open that copy from the list and unlock it to see the entries. Saving an internal database also updates its containing vault. The original outside the vault remains independent.
+
+Use different passwords for the vault and the database. If you want a way back in after losing either password, prepare separate recovery cards for the vault and for the database inside it.
+
+Save an account and find it later
+Open the database, select a category and add an entry. Password feedback appears as you type. When you save a new or changed password or TOTP secret, the app checks other active entries in this database for the same value. If warned, go back to editing or select “Save anyway”. Editing just a note skips this check.
+
+ Use a name that distinguishes the account, such as “Personal email”. The username is the name or email address you use to sign in. Save the correct website address so you can check it before pasting a password.
+
+For a customer number or an extra code, add a field, give it a name and enter its value. Hide value masks the text on screen. Save the entry and find it again by name or username. Before copying any details, check that you have the right account and website.
+
+MorphSignature
+In Settings → Digital signatures, choose an algorithm and create a signing key. Keep the .msk file safe and open it with your password. The app trusts the public key fingerprint. Dual signatures require both signatures to verify. After saving a database or vault, select Sign DAT. Save the signature alongside it as name.dat.sig. Sign again after each change. You can also enable automatic backup signing until lock.
+
+To verify a file, select the DAT and its .sig. Keep the .msk private. Share only the .pub file and confirm its SHA-256 fingerprint independently. A valid unknown signature does not establish who sent it. Investigate an invalid signature before using the data. To verify a release manifest, select SHA256.txt and SHA256.sig, then compare the downloaded package hash with the signed list.
+
+Organize entries on your computer
+Press Ctrl+F to search. Narrow the results with a query such as #home, login:anna or url:example.org. Click a column heading to change the sort order. Drag an entry onto a category to move it there.
+
+When a website password changes
+After changing a password on a website, update the corresponding entry and save it. Editing an entry in Locktopus does not change the password on the website. If you enter the wrong value, check the entry history. Restoring fields does not restore previous attachment contents.
+
+Look for deleted entries in the database recycle bin. Check for attachments you still need before emptying it. History limits apply to the entire database. Setting the limit to zero deletes history on save and stops keeping new versions. Older file backups may still contain previous passwords.
+
+One-time codes and the TOTP secret
+When you set up an authenticator app, the website displays a QR code or a long text key. Select TOTP in the entry editor and enter that key or load an image of the QR code. The short code that changes every few seconds does not belong in the secret field.
+
+Enter the current code from Locktopus on the website and check that it is accepted. If codes fail, check automatic time settings and the selected account. Store the recovery codes issued by the website separately.
+
+For routine sign-in, copy only the current code. Anyone who knows the secret can generate future codes. Storing both the secret and password in one database exposes both when that database is unlocked. Consider a separate authenticator device for critical accounts.
+
+Attach a file to an entry
+Find Attachments in the entry editor. To require a separate password, select that protection before choosing the file. Add the file, confirm the changes and save the entire entry. Reopen it and check that you can read the attachment. The original remains in its source folder.
+
+When you save a decrypted attachment outside the database, that copy no longer has the protection of the database. Keep any additional keys or shares created for the attachment separately. Do not put the only copy of the database key inside that database. Without the key you cannot reach the attachment.
+
+Use the generator and trainer
+Open the generator under Tools. A long random string is convenient for a password you usually copy. If you often type it, try a word phrase, a short MorphPhrase story or pronounceable words built by MorphSyllable. Changing settings can immediately generate a different result.
+
+In MorphTrainer, study the password and practise recalling the parts and then the whole text. Ignore spacing added only to group the text, but keep the actual spaces, capitalization and symbols. Use the eye icon to check your answer. Practising does not save the password to the account or file where you want to use it.
+
+The generator bit count reflects the range of possible outcomes and how likely a result is. Ratings for text you enter yourself are estimates. Shannon entropy in bits per character describes the distribution of characters. It cannot tell how quickly someone might guess a familiar saying.
+
+Prepare a dictionary for the generator
+For ordinary word phrases, prepare a UTF-8 text file with one word per line. You can combine several sources under Dictionaries. Exporting to TXT produces a readable file. To unlock a vault you need the exact password. The dictionary alone cannot reproduce a random draw.
+
+MorphSyllable accepts a TXT file up to 4 MiB. Put one syllable of 1 to 8 letters on each line. At least two distinct syllables must remain after filtering. In MorphSyllable or MorphPhrase, attaching your own file replaces the built-in dictionary for that generator session. Check the displayed filename. Detach the file or close the generator to return to the built-in dictionary.
+
+Prepare words for MorphPhrase stories
+Choose a story language, number of sentences and sentence length. To use your own words, make a UTF-8 TXT file up to 256 KiB. Each line contains a category name, a semicolon and a lowercase word. The generator needs an actor, an action and an object. Keep the category names shown below even for English stories.
+kto;watchmaker
+czyn;outbid
+co;collector
+
+Use a singular actor, a past-tense verb that takes an object, and a singular object. You can add descriptive words such as “jak;triumphantly” or “jaka;wealthy”. This example illustrates the syntax. For real passwords, provide many alternatives in each category. A short list produces very few possible passwords.
+
+Choose a protection profile
+Standard lets you open the file with a password alone. Advanced also requires a key file or shares. Maximum, Ultra and Extreme require a password and enough shares. These three profiles progressively increase the memory and time needed to open the file. Choose Custom to set the parameters yourself.
+
+Argon2id processes your password to derive key material for opening the file. More memory and passes increase the cost of each attempt, including your own. Use calibration in Settings and try a sample file on your least powerful device. Settings that work on a computer may exceed a phone’s resources.
+
+Locktopus reads the required parameters from each file. You do not need to copy the settings to another device. Selecting a different profile in Settings does not change the protection of an existing vault or database.
+
+Store your key file or Shamir shares
+If you selected a key file, normal unlocking requires both the DAT password and the correct key file. Keep a separate backup of that key. Protect key creates a copy guarded by an additional password. Test it by opening the DAT. The unprotected original still works, so account for all copies of it.
+
+With Shamir shares, choose how many files to create and how many must be presented. With a 2 of 3 threshold, enter the DAT password and supply any two distinct shares from the correct set. Two copies of the same share count as one. Store them separately so that losing one device does not lock you out. Keep the share password too if you set one.
+
+Checking one share does not prove that the vault will open. Test the required set with the correct DAT. Splitting again can leave the earlier set valid. If someone else may have obtained the old shares, perform a full key rotation.
+
+Prepare MorphRecovery cards before you lose access
+While you can still open the file, go to its security controls and choose MorphRecovery. A Standard card lets one person recover access. Choose Shamir cards to distribute recovery across several people or locations. For example, you can issue three cards and require any two different ones.
+
+Save the cards as a PDF or print them. Finish verification in the wizard and check that recovery is active for this file. Run the recovery test without changing your credentials. Test the actual documents you intend to keep. Make a fresh DAT backup after activation.
+
+Anyone with the correct DAT and enough cards can take control of it. Keep the PDF away from the DAT and store threshold cards separately. Check where downloads are saved and whether they sync to the cloud. Printers may retain copies of print jobs.
+
+If you forget your password
+When opening the correct file, choose Recover access. This option is available only if recovery is active for that file. Use the Standard card or the required number of distinct Shamir cards. Load a PDF or photo, scan the QR code, or type or paste only the block labelled as the recovery code. Leave out the instructions and card number.
+
+Recovery cards work differently from ordinary share files. The correct DAT file and enough recovery cards are sufficient. You do not need the old password, original key file or ordinary shares. Set up new credentials, test them and prepare fresh recovery cards.
+
+If the option is missing, check that the copy was saved after the cards were activated. Without a working access method there is no central password reset. A card contains no entries or documents and cannot recreate a missing DAT file.
+
+Set up Windows Hello
+Open the file using the original credentials, go to its security controls and enable Windows Hello. Lock the file and open it again using Windows Hello. For a database inside a vault, open the vault first. Set up access to the database separately.
+
+The link depends on your Windows account, computer and file location. Before moving a file, check the original credentials and disable the old link. You can set it up again after the move. Some computers support PIN confirmation for an action but cannot protect the key needed to unlock the file.
+
+Change a password or replace the encryption keys
+Make a backup first. Choose the desired profile in Settings, open the correct file for editing and go to its security controls. A regular access change lets you set new credentials while keeping the keys that encrypt the contents.
+
+If someone may have obtained the password and a copy of the file or key, select full key rotation. Locktopus will encrypt the contents again. This may need extra storage and time. Also use full rotation to apply new size masking or a new catalog limit to an existing file.
+
+Older copies still accept the credentials or cards that match those copies. Test the new credentials, set up any required local unlock options and recovery cards again, then create a fresh backup.
+
+Why the DAT size differs from the size of your data
+Size masking adds padding so it is harder to infer the amount of data from the file size. The file may grow in steps, for example 16 MiB at a time. Fixed capacity reserves the selected size immediately. Encryption and indexing take up some of that space. The file name, modification time and total size remain visible.
+
+Suppose you choose a fixed capacity of 100 MiB and a database catalog limit of 16 MiB. The file occupies about 100 MiB on disk. Entries, history, the recycle bin and attachment descriptions must still fit within 16 MiB. Attachment contents use separate space in the same file. Increasing DAT capacity does not automatically raise the catalog limit.
+
+The database catalog can be set to 1–128 MiB. Attachments, including those in the recycle bin, have a combined limit of 128 MiB. The individual file limit and available DAT space also apply. The password catalog limits do not apply to vault documents. An internal database including padding may occupy at most 256 MiB.
+
+Set up backups on Windows
+Open Settings, go to Access and privacy and find the backup and write verification section. Enable a backup before each change, select a folder, apply the changes and save your settings. To open the default location, paste the following path into the address bar in File Explorer.
+
+%LOCALAPPDATA%\Locktopus Morph X\Kopie
+
+Vaults and databases share this default folder regardless of the app version. To use it again, select Restore default, apply the change and save your settings. An internal database is included in the backup of the entire vault. Changing folders leaves earlier backups in their original location. If a required backup fails, check drive access and free space before saving again.
+
+Move files between devices and avoid conflicting changes
+Wait until saving finishes and lock the file. You can copy a closed DAT to another drive or cloud folder. If you use synchronization, wait for it to finish before opening the file on another device. Transfer your key file or required shares separately.
+
+The simplest approach is to edit only one copy. Suppose you change a password on your computer and add a note to an older copy on your phone. Both files may be valid while neither contains both changes. Keep both under separate names, inspect them and transfer missing information into the copy you choose to keep.
+
+A revision number helps distinguish successive saves. The integrity check in the security controls looks for damage. Passing it does not prove that a copy is the newest. If a save fails, keep any copy marked unconfirmed and check it before deleting anything.
+
+When a travel copy is enough
+If you only need a few accounts while travelling, select their entries and choose Travel copy. Create a separate DAT with its own credentials. It contains names, categories, usernames, passwords and website addresses. Test sign-in before leaving. If a service requires one-time codes, make separate arrangements to obtain them. A travel copy cannot replace a complete database backup.
+
+Import passwords from a KDBX file
+KDBX is a database format used by KeePassXC and KeePassDX, among others. Keep the original file. Open the destination database in Locktopus, select KDBX import and choose the source file. Enter the credentials for the KDBX rather than the destination DAT password.
+
+Review the summary before confirming. Update mode compares category, title and username. If several entries match the same combination, Locktopus skips the ambiguous update. Review skipped items. In update mode, an existing attachment is kept if the incoming file has the same name.
+
+After importing, check some entries, custom fields and attachments. You are now editing the DAT. Changes do not automatically flow back to the original KDBX.
+
+Export a database to another application
+KeePassXC and KeePassDX cannot open a Locktopus DAT directly. Open the database in Locktopus, export to KDBX and set a new password for the export. Decide whether to include TOTP secrets and attachments. The KDBX password alone gives access to included attachments. Their separate DAT protection does not carry over.
+
+The export includes active entries, groups and custom fields. History, deleted entries, Morph tags, favourites and expiry dates stay in the source database. Check notes and custom fields for information you do not want to share.
+
+The 32 MiB limit applies both to the KDBX file and to its decompressed contents. Even a small file can exceed the second limit. If the export is too large, try again without attachments and protect those files separately. Open the result in the destination application and compare its contents before retiring the original.
+
+What happens when you save or lock a file
+During a save, the app can reuse unchanged encrypted parts of the DAT and write only the changes. Some operations, including full key rotation, rewrite the entire file. Leave free space for a backup and temporary file. Your cloud provider may transfer the entire file even after a small edit.
+
+Check the background lock delay in Settings. The default of 180 seconds is three minutes. Zero locks immediately. If you need time to copy a password from another app, allow a suitable interval. When putting the device away, lock access yourself.
+
+Understand warnings and protect an open session
+If you see an exclamation mark next to the security controls, open them for that file and read the advice. If there is no recorded check for this revision, run a full integrity check. A missing result alone does not mean the file is damaged. If the check reports an error, keep the original and inspect an independent backup.
+
+XChaCha20-Poly1305 protects stored content and helps detect changes to protected data. When you display or copy a password, it is temporarily readable. Protecting fields in memory cannot stop someone looking at your screen. Paste only into the intended window. Keep secrets out of file, entry and field names, which may appear in the local log.
+
+Desktop privacy and checking the ZIP package
+In Access and privacy, choose how long passwords remain visible and how copying works. If you enable locking when a drive is disconnected, check that the correct key drive is monitored. Protection status also reports whether Windows could lock key buffers in memory. This does not mean every copy of text in memory is encrypted.
+
+To check the download, open System in Settings and select the ZIP package check. Use a trusted SHA-256 value for the entire downloaded ZIP. The EXE has a different hash. If the results differ, check that you have the right package and matching hash. Do not use an unverified copy.
+
+Author and licences
+Locktopus Morph X was written by Witold Parafiniuk. The program is free for private, non-commercial home use. You may install it on your own devices and make copies for personal use. Commercial, business or professional use requires the author’s permission.
+
+Witold Parafiniuk retains the rights to the program. Third-party libraries and other components remain subject to their own licences. Their licence texts and notices are included in the application package.

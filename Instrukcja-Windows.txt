@@ -1,4 +1,4 @@
-Locktopus Morph X 4.5.2
+Locktopus Morph X 4.6.0 R1
 
 Locktopus Morph X — Personal Cryptographic Data Protection System
 Jeśli chcesz chronić dokumenty, zdjęcia lub inne pliki, utwórz sejf. Jeśli chcesz mieć pod ręką loginy, hasła i kody do kont, utwórz bazę haseł. Możesz korzystać z każdego z tych rozwiązań osobno. Możesz też schować bazę wewnątrz sejfu i otwierać ją drugim hasłem.
@@ -37,9 +37,16 @@ Przy dodawaniu program prosi o dane dostępu, żeby sprawdzić wybraną bazę. P
 Do sejfu i bazy wybierz różne hasła. Jeśli chcesz odzyskać każdą z tych warstw w razie utraty hasła, przygotuj osobne karty odzyskiwania dla sejfu oraz dla znajdującej się w nim bazy.
 
 Jak zapisać login i później go odnaleźć
-Otwórz bazę, wybierz kategorię i dodaj wpis. W nazwie wpisz coś, co odróżnia konto od innych, na przykład „Poczta prywatna”. Login to nazwa użytkownika lub adres e-mail, którego używasz podczas logowania. W polu adresu strony zapisz właściwy adres serwisu, żeby móc go sprawdzić przed wklejeniem hasła.
+Otwórz bazę, wybierz kategorię i dodaj wpis. Przy wpisywaniu hasła zobaczysz ocenę jego jakości. Przy zapisie nowego lub zmienionego hasła albo sekretu TOTP program sprawdza, czy ta sama wartość występuje w innych aktywnych wpisach tej bazy. Jeśli zobaczysz ostrzeżenie, możesz wrócić do edycji lub wybrać „Zapisz mimo to”. Zmiana samej notatki nie uruchamia porównania.
+
+ W nazwie wpisz coś, co odróżnia konto od innych, na przykład „Poczta prywatna”. Login to nazwa użytkownika lub adres e-mail, którego używasz podczas logowania. W polu adresu strony zapisz właściwy adres serwisu, żeby móc go sprawdzić przed wklejeniem hasła.
 
 Jeżeli potrzebujesz miejsca na numer klienta lub dodatkowy kod, dodaj pole, nadaj mu nazwę i wpisz wartość. Opcja „Ukryj wartość” zasłania tekst na ekranie. Po zapisaniu wpisu wyszukaj go po nazwie lub loginie. Przed skopiowaniem danych upewnij się, że masz otwarte właściwe konto i właściwą stronę.
+
+MorphSignature
+W Konfiguracji → Podpisy cyfrowe wybierz algorytm i utwórz klucz. Zapisz plik .msk w bezpiecznym miejscu, a następnie otwórz go swoim hasłem. Program zapamięta odcisk klucza publicznego. W trybie podwójnym wymagane są oba podpisy. Po zapisaniu zmian w bazie lub sejfie wybierz Podpisz DAT. Zachowaj podpis obok pliku jako nazwa.dat.sig. Każda zmiana danych wymaga ponownego podpisania. Możesz osobno włączyć podpisywanie automatycznych kopii do czasu blokady.
+
+Do sprawdzenia podpisu wystarczy DAT i jego .sig. Nie udostępniaj pliku .msk. Odbiorcy przekaż wyłącznie .pub i niezależnie potwierdź jego odcisk SHA-256. Poprawny podpis nieznanym kluczem nie potwierdza tożsamości nadawcy. Jeśli podpis jest błędny, sprawdź źródło plików. Podpis wydania sprawdzisz wskazując SHA256.txt i SHA256.sig. Porównaj jeszcze sumę pobranego pakietu z podpisaną listą.
 
 Porządkowanie wpisów na komputerze
 Naciśnij Ctrl+F, aby przejść do wyszukiwania. Możesz zawęzić wyniki, wpisując na przykład #dom, login:anna albo url:example.org. Kliknięcie nagłówka kolumny zmienia kolejność wyników. Aby przenieść wpis, przeciągnij go na wybraną kategorię.

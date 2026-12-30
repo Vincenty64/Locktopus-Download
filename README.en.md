@@ -10,22 +10,31 @@
 
 ## Download
 
-[![Download Locktopus (Windows x64 · ZIP)](Docs/Windows-EN.svg)](https://github.com/Vincenty64/Locktopus-Download/releases/download/v4.5.2-R1-download/Locktopus-Morph-X-4.5.2-R1-Windows-x64.zip) [![Download Locktopus (Android 11+ · APK)](Docs/Android-EN.svg)](https://github.com/Vincenty64/Locktopus-Download/releases/download/v4.5.2-R1-download/Locktopus-Morph-X-4.5.2-R1-Android.apk)
+[![Download Locktopus (Windows x64 · ZIP)](Docs/Windows-EN.svg)](https://github.com/Vincenty64/Locktopus-Download/releases/download/v4.6.0-R1-download/Locktopus-Morph-X-4.6.0-R1-Windows-x64.zip) [![Download Locktopus (Android 11+ · APK)](Docs/Android-EN.svg)](https://github.com/Vincenty64/Locktopus-Download/releases/download/v4.6.0-R1-download/Locktopus-Morph-X-4.6.0-R1-Android.apk)
 
-**Version 4.5.2** · [R1 release on GitHub](https://github.com/Vincenty64/Locktopus-Download/releases/latest) · [SHA-256 checksums](SHA256.txt)
+**Version 4.6.0** · [R1 release on GitHub](https://github.com/Vincenty64/Locktopus-Download/releases/latest) · [SHA-256 checksums](SHA256.txt)
 
-- **Windows x64 (R1)** — install .NET Desktop Runtime 10 x64 if needed. Extract the entire ZIP archive into one folder and run the EXE from that folder. [Windows setup guide](Docs/Windows-4.5.2-EN.txt)
+- **Windows x64 (R1)** — install .NET Desktop Runtime 10 x64 if needed. Extract the entire ZIP archive into one folder and run the EXE from that folder. [Windows setup guide](Docs/Windows-4.6.0-EN.txt)
 - **Android 11 or later (R1)** — open the APK on an arm64-v8a or x86_64 device. Select **README** in the app for instructions.
-
-[New in Android R1 – three screenshot modes](#screenshots-on-android-r1)
 
 **Back up your DAT file before updating.** Compare the package checksum with the value listed for that filename.
 
-<!-- download-counts -->
-**Downloads for this release** · Android APK **7** · Windows ZIP **2** · Dictionaries ZIP **1**
+## New in 4.6.0 R1
 
-GitHub counts downloads of assets for this release. The download counter refreshes about once an hour.
-<!-- download-counts -->
+**MorphSignature** lets you sign a saved vault, password database or backup. Open **Settings → Digital signatures → MorphSignature**. Create a key, open the saved .msk file, then choose **Sign DAT**. Share the DAT with its .sig file. Keep the .msk private. Sign again after editing. You can enable automatic backup signing until the next lock.
+
+To check a file, choose **Check DAT** and select both files. Verify the sender’s public key fingerprint independently before trusting it. A valid signature may still belong to an older copy. To remove trust, select the fingerprint on Windows or tap **Remove trust** below it on Android.
+
+The entry editor warns about repeated passwords and TOTP secrets when saving. Both platforms use KeePassXC.Kdbx 0.5.3. Windows also uses libsodium 1.0.23.
+
+### Verify the download
+
+1. Download [SHA256.txt](SHA256.txt) and [SHA256.sig](SHA256.sig) from the same release. Use **Verify release** in a trusted installation to check both signatures, ML-DSA-44 and SLH-DSA-SHA2-128s.
+2. Compute the SHA-256 digest of your APK or ZIP. On Windows, run `Get-FileHash .\filename.zip -Algorithm SHA256` with the actual file name. Compare the full result with the matching line in the verified list. If it differs, do not install the package.
+
+[Publisher public key](Locktopus-PublicKey.txt) · SHA-256 fingerprint of the decoded key, to be confirmed through a separate trusted channel
+
+`1C62972B1A8C354469312A3BFD18F3AB33CC2E9F7369FFBAFE592074054CA05A`
 
 ## Key features
 
@@ -58,7 +67,7 @@ This feature supports `https://` and `http://` addresses. For unencrypted HTTP l
 - **Morph Memory Shield.** Locktopus protects session keys and keeps selected fields, including usernames, passwords and notes, encrypted in memory. Displaying, editing or copying a value requires briefly decrypting it. Passwords on the clipboard and exported documents need separate protection.
 - **Window protection on Windows.** You can enable protection against screenshots and screen recording in Settings. Its effectiveness depends on the operating system and capture tool.
 
-### Screenshots on Android R1
+### Screenshots on Android
 
 Go to **Settings → Privacy and clipboard → Screenshots**, choose a mode and save your changes.
 
@@ -193,25 +202,25 @@ Expand a topic to find settings that suit your devices and the way you work.
 
 ## Security model, scope of protection and good practices
 
-**Locktopus Morph X 4.5.2 R1 · Windows x64 and Android · 15 pages**
+**Locktopus Morph X 4.6.0 R1 · Windows x64 and Android · 17 pages**
 
 What should you do if you lose a phone, expose a MorphRecovery card or find conflicting DAT copies? This guide helps you assess what someone could have read and which credentials to change first.
 
 It includes two ways to distribute Shamir shares, a recovery exercise without your main device and a review checklist. The guide explains the limits of protection in R1. It is not an independent security audit.
 
-[**Download the English PDF**](https://github.com/Vincenty64/Locktopus-Download/raw/main/Docs/Locktopus-Security-4.5.2-R1-EN.pdf) · [Pobierz PDF po polsku](https://github.com/Vincenty64/Locktopus-Download/raw/main/Docs/Locktopus-Security-4.5.2-R1-PL.pdf)
+[**Download the English PDF**](https://github.com/Vincenty64/Locktopus-Download/raw/main/Docs/Locktopus-Security-4.6.0-R1-EN.pdf) · [Pobierz PDF po polsku](https://github.com/Vincenty64/Locktopus-Download/raw/main/Docs/Locktopus-Security-4.6.0-R1-PL.pdf)
 
 ## Technical guide
 
-**Release 4.5.2 R1 · Windows x64 and Android · 25 pages**
+**Release 4.6.0 R1 · Windows x64 and Android · 27 pages**
 
 Anna creates a database on her laptop and opens it on her phone. How does the app check her DAT password without storing its text? Follow the process step by step to see how the salt, Argon2id and the master key work together. Learn how a password change differs from full key rotation and practise recovery with fictional data.
 
-[**Download the English PDF**](https://github.com/Vincenty64/Locktopus-Download/raw/main/Docs/Locktopus-Morph-X-4.5.2-EN.pdf) · [Pobierz PDF po polsku](https://github.com/Vincenty64/Locktopus-Download/raw/main/Docs/Locktopus-Morph-X-4.5.2-PL.pdf)
+[**Download the English PDF**](https://github.com/Vincenty64/Locktopus-Download/raw/main/Docs/Locktopus-Morph-X-4.6.0-EN.pdf) · [Pobierz PDF po polsku](https://github.com/Vincenty64/Locktopus-Download/raw/main/Docs/Locktopus-Morph-X-4.6.0-PL.pdf)
 
 ## Dictionaries
 
-[**Download all six dictionaries (ZIP)**](https://github.com/Vincenty64/Locktopus-Download/releases/download/v4.5.2-R1-download/Locktopus-Slowniki.zip) · [Dictionary checksums](Slowniki/SHA256.txt)
+[**Download all six dictionaries (ZIP)**](https://github.com/Vincenty64/Locktopus-Download/releases/download/v4.6.0-R1-download/Locktopus-Slowniki.zip) · [Dictionary checksums](Slowniki/SHA256.txt)
 
 Extract the archive and select the TXT file for your generator in the app. You can also **build your own dictionary** by copying an example, adding words or syllables and saving it as UTF-8. For MorphPhrase, preserve the category names and semicolons used in the sample, such as `kto;baker`.
 

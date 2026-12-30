@@ -1,0 +1,6 @@
+SHA256.txt -text
+*.sig -text
+*.pdf -text
+*.apk -text
+*.zip -text
+Locktopus-PublicKey.txt -text
