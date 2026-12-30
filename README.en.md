@@ -16,11 +16,9 @@ GitHub counts downloads of assets for this release. The download counter refresh
 
 ## New in 4.6.0 R1
 
-**MorphSignature** lets you sign a saved vault, password database or backup. Open **Settings → Digital signatures → MorphSignature**. Create a key, open the saved .msk file, then choose **Sign DAT**. Share the DAT with its .sig file. Keep the .msk private. Sign again after editing. You can enable automatic backup signing until the next lock.
+**MorphSignature** lets you sign vaults, password databases and backups and verify their signatures. Locktopus also warns you about reused passwords and TOTP secrets when you save an entry.
 
-To check a file, choose **Check DAT** and select both files. Verify the sender’s public key fingerprint independently before trusting it. A valid signature may still belong to an older copy. To remove trust, select the fingerprint on Windows or tap **Remove trust** below it on Android.
-
-The entry editor warns about repeated passwords and TOTP secrets when saving. Both platforms use KeePassXC.Kdbx 0.5.3. Windows also uses libsodium 1.0.23.
+[Explore the changes and learn how to use MorphSignature](Docs/Whats-new-4.6.0-R1-EN.md)
 
 ## Download
 

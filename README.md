@@ -16,11 +16,9 @@ GitHub zlicza pobrania załączników tego wydania. Licznik odświeża się mnie
 
 ## Nowości w 4.6.0 R1
 
-**MorphSignature** pozwala podpisać zapisany sejf, bazę haseł lub kopię. Wybierz **Konfiguracja → Podpisy cyfrowe → MorphSignature**. Utwórz klucz, otwórz zapisany plik .msk i wybierz **Podpisz DAT**. Odbiorcy przekaż DAT razem z plikiem .sig. Zachowaj .msk wyłącznie dla siebie. Po zmianie DAT podpisz go ponownie. Podpisywanie automatycznych kopii możesz włączyć do najbliższej blokady.
+**MorphSignature** pozwala podpisywać sejfy, bazy haseł i kopie zapasowe oraz sprawdzać ich podpisy. Przy zapisie wpisu Locktopus ostrzega o powtórzonym haśle lub sekrecie TOTP.
 
-Aby zweryfikować plik, wybierz **Sprawdź DAT** i wskaż oba pliki. Przed dodaniem klucza do zaufanych potwierdź jego odcisk z nadawcą przez inny kanał. Poprawny podpis może dotyczyć starszej kopii. Aby cofnąć zaufanie, w Windows zaznacz odcisk na liście, a w Androidzie wybierz **Cofnij zaufanie** pod odciskiem.
-
-Przy zapisie wpisu program ostrzega o powtórzeniu hasła lub sekretu TOTP. Obie aplikacje korzystają z KeePassXC.Kdbx 0.5.3, a Windows także z libsodium 1.0.23.
+[Poznaj nowości i zobacz, jak korzystać z MorphSignature](Docs/Nowosci-4.6.0-R1-PL.md)
 
 ## Pobieranie
 
