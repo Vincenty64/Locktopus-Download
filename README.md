@@ -226,3 +226,5 @@ Po rozpakowaniu wybierz w aplikacji plik TXT odpowiedni dla generatora. Słownik
 Autorem programu i właścicielem praw do niego jest **Witold Parafiniuk**. Program jest bezpłatny do prywatnego, niekomercyjnego użytku domowego. Użytek zarobkowy, firmowy lub zawodowy wymaga zgody autora. Składniki innych autorów podlegają własnym licencjom.
 
 Kod źródłowy nie jest publiczny. Dostęp do wglądu można uzyskać od autora.
+
+Locktopus Morph X nie przeszedł niezależnego audytu bezpieczeństwa.
