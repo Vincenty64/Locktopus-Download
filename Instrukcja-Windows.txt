@@ -1,4 +1,4 @@
-Locktopus Morph X 4.7.0 R3
+Locktopus Morph X 4.7.0 R4
 
 Locktopus Morph X — Personal Cryptographic Data Protection System
 Jeśli chcesz chronić dokumenty, zdjęcia lub inne pliki, utwórz sejf. Jeśli chcesz mieć pod ręką loginy, hasła i kody do kont, utwórz bazę haseł. Możesz korzystać z każdego z tych rozwiązań osobno. Możesz też schować bazę wewnątrz sejfu i otwierać ją drugim hasłem.

@@ -14,17 +14,17 @@ GitHub counts downloads of assets for this release. The download counter refresh
 
 **Locktopus works without an internet connection.** [Offline use](#privacy-and-offline-use)
 
-## New in 4.7.0 R3
+## New in 4.7.0 R4
 
-Choose **Open read-only** to browse and copy data. The session also blocks changes to signature settings, biometrics and Windows Hello. The indicator on each tile shows the last known signature status.
+Revealed passwords use black letters, red digits and blue symbols. If you often type passwords by hand, you can exclude lookalike characters. Filtering also works with phrases, MorphPhrase, MorphSyllable and custom dictionaries.
 
-[Explore the changes and learn how to use MorphSignature](Docs/Whats-new-4.7.0-R3-EN.md)
+[How to set the filter and tell similar characters apart](Docs/Whats-new-4.7.0-R4-EN.md)
 
 ## Download
 
-[![Download Locktopus (Windows x64 · ZIP)](Docs/Windows-EN.svg)](https://github.com/Vincenty64/Locktopus-Download/releases/download/v4.7.0-R3-download/Locktopus-Morph-X-4.7.0-R3-Windows-x64.zip) [![Download Locktopus (Android 11+ · APK)](Docs/Android-EN.svg)](https://github.com/Vincenty64/Locktopus-Download/releases/download/v4.7.0-R3-download/Locktopus-Morph-X-4.7.0-R3-Android.apk)
+[![Download Locktopus (Windows x64 · ZIP)](Docs/Windows-EN.svg)](https://github.com/Vincenty64/Locktopus-Download/releases/download/v4.7.0-R4-download/Locktopus-Morph-X-4.7.0-R4-Windows-x64.zip) [![Download Locktopus (Android 11+ · APK)](Docs/Android-EN.svg)](https://github.com/Vincenty64/Locktopus-Download/releases/download/v4.7.0-R4-download/Locktopus-Morph-X-4.7.0-R4-Android.apk)
 
-**Version 4.7.0** · [R3 release on GitHub](https://github.com/Vincenty64/Locktopus-Download/releases/latest)
+**Version 4.7.0** · [R4 release on GitHub](https://github.com/Vincenty64/Locktopus-Download/releases/latest)
 
 Windows x64 requires .NET Desktop Runtime 10. Android requires version 11 or later. Back up your DAT files before updating.
 
@@ -76,7 +76,7 @@ Adjust protection profiles, size masking and session settings. Manage backups, e
 
 This 18-page guide explains how to respond to a lost phone, exposed recovery card or conflicting copies of a DAT file.
 
-[**Download the English PDF**](https://github.com/Vincenty64/Locktopus-Download/raw/main/Docs/Locktopus-Security-4.7.0-R3-EN.pdf) · [Pobierz PDF po polsku](https://github.com/Vincenty64/Locktopus-Download/raw/main/Docs/Locktopus-Security-4.7.0-R3-PL.pdf)
+[**Download the English PDF**](https://github.com/Vincenty64/Locktopus-Download/raw/main/Docs/Locktopus-Security-4.7.0-R4-EN.pdf) · [Pobierz PDF po polsku](https://github.com/Vincenty64/Locktopus-Download/raw/main/Docs/Locktopus-Security-4.7.0-R4-PL.pdf)
 
 ## Technical guide
 
@@ -86,7 +86,7 @@ Follow a database from creation on a laptop to unlocking on a phone. The 28-page
 
 ## Dictionaries
 
-[**Download all six dictionaries (ZIP)**](https://github.com/Vincenty64/Locktopus-Download/releases/download/v4.7.0-R3-download/Locktopus-Slowniki.zip) · [Dictionary checksums](Slowniki/SHA256.txt)
+[**Download all six dictionaries (ZIP)**](https://github.com/Vincenty64/Locktopus-Download/releases/download/v4.7.0-R4-download/Locktopus-Slowniki.zip) · [Dictionary checksums](Slowniki/SHA256.txt)
 
 Use six Polish and English word lists for phrases, stories and syllables, or use them as templates for your own lists.
 

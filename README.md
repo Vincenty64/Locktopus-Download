@@ -14,17 +14,17 @@ GitHub zlicza pobrania załączników tego wydania. Licznik odświeża się mnie
 
 **Locktopus nie wymaga połączenia z internetem.** [Praca offline](#prywatność-i-praca-offline)
 
-## Nowości w 4.7.0 R3
+## Nowości w 4.7.0 R4
 
-Po wybraniu **Otwórz tylko do odczytu** możesz przeglądać i kopiować dane. W tej sesji zablokowane są również zmiany ustawień podpisu, biometrii i Windows Hello. Kolor kontrolki na kafelku informuje o ostatnim wyniku sprawdzenia podpisu.
+W odsłoniętym haśle litery są czarne, cyfry czerwone, a symbole niebieskie. Jeśli często przepisujesz hasła, możesz wykluczyć podobne znaki. Filtr działa także we frazach, MorphPhrase i MorphSyllable oraz we własnych słownikach.
 
-[Poznaj nowości i zobacz, jak korzystać z MorphSignature](Docs/Nowosci-4.7.0-R3-PL.md)
+[Jak ustawić filtr i rozróżniać podobne znaki](Docs/Nowosci-4.7.0-R4-PL.md)
 
 ## Pobieranie
 
-[![Pobierz Locktopus (Windows x64 · ZIP)](Docs/Windows-PL.svg)](https://github.com/Vincenty64/Locktopus-Download/releases/download/v4.7.0-R3-download/Locktopus-Morph-X-4.7.0-R3-Windows-x64.zip) [![Pobierz Locktopus (Android 11+ · APK)](Docs/Android-PL.svg)](https://github.com/Vincenty64/Locktopus-Download/releases/download/v4.7.0-R3-download/Locktopus-Morph-X-4.7.0-R3-Android.apk)
+[![Pobierz Locktopus (Windows x64 · ZIP)](Docs/Windows-PL.svg)](https://github.com/Vincenty64/Locktopus-Download/releases/download/v4.7.0-R4-download/Locktopus-Morph-X-4.7.0-R4-Windows-x64.zip) [![Pobierz Locktopus (Android 11+ · APK)](Docs/Android-PL.svg)](https://github.com/Vincenty64/Locktopus-Download/releases/download/v4.7.0-R4-download/Locktopus-Morph-X-4.7.0-R4-Android.apk)
 
-**Wersja 4.7.0** · [Wydanie R3 na GitHubie](https://github.com/Vincenty64/Locktopus-Download/releases/latest)
+**Wersja 4.7.0** · [Wydanie R4 na GitHubie](https://github.com/Vincenty64/Locktopus-Download/releases/latest)
 
 Windows x64 wymaga środowiska .NET Desktop Runtime 10, a Android wersji 11 lub nowszej. Przed aktualizacją wykonaj kopię plików DAT.
 
@@ -76,7 +76,7 @@ Dostosuj profil ochrony, maskowanie rozmiaru i ustawienia sesji. Zarządzaj kopi
 
 Poradnik na 18 stronach wyjaśnia, jak postąpić po utracie telefonu, ujawnieniu karty odzyskiwania lub wykryciu konfliktu kopii DAT.
 
-[**Pobierz PDF po polsku**](https://github.com/Vincenty64/Locktopus-Download/raw/main/Docs/Locktopus-Security-4.7.0-R3-PL.pdf) · [Download the English PDF](https://github.com/Vincenty64/Locktopus-Download/raw/main/Docs/Locktopus-Security-4.7.0-R3-EN.pdf)
+[**Pobierz PDF po polsku**](https://github.com/Vincenty64/Locktopus-Download/raw/main/Docs/Locktopus-Security-4.7.0-R4-PL.pdf) · [Download the English PDF](https://github.com/Vincenty64/Locktopus-Download/raw/main/Docs/Locktopus-Security-4.7.0-R4-EN.pdf)
 
 ## Opis techniczny / Technical guide
 
@@ -86,7 +86,7 @@ Na przykładzie bazy utworzonej na laptopie i otwieranej na telefonie poznasz dz
 
 ## Słowniki
 
-[**Pobierz sześć słowników (ZIP)**](https://github.com/Vincenty64/Locktopus-Download/releases/download/v4.7.0-R3-download/Locktopus-Slowniki.zip) · [Sumy kontrolne słowników](Slowniki/SHA256.txt)
+[**Pobierz sześć słowników (ZIP)**](https://github.com/Vincenty64/Locktopus-Download/releases/download/v4.7.0-R4-download/Locktopus-Slowniki.zip) · [Sumy kontrolne słowników](Slowniki/SHA256.txt)
 
 Sześć polskich i angielskich słowników pozwala losować frazy, historie i sylaby. Możesz też wykorzystać je jako wzory własnych list.
 
