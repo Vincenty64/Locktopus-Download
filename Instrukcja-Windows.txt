@@ -1,4 +1,4 @@
-Locktopus Morph X 4.7.0 R1
+Locktopus Morph X 4.7.0 R3
 
 Locktopus Morph X — Personal Cryptographic Data Protection System
 Jeśli chcesz chronić dokumenty, zdjęcia lub inne pliki, utwórz sejf. Jeśli chcesz mieć pod ręką loginy, hasła i kody do kont, utwórz bazę haseł. Możesz korzystać z każdego z tych rozwiązań osobno. Możesz też schować bazę wewnątrz sejfu i otwierać ją drugim hasłem.
@@ -49,6 +49,10 @@ W Konfiguracji → Podpisy cyfrowe utwórz i nazwij klucz. Plik .msk służy do 
 W Zabezpieczeniach otwartego sejfu lub bazy wybierz MorphSignature. Domyślnie kontrola jest wyłączona. W trybie opcjonalnym brak podpisu nie przeszkadza w otwarciu. Tryb wymagany włącz dopiero po podpisaniu DAT. Możesz wskazać konkretny zaufany klucz. Ustawienia dotyczą tego urządzenia i tej lokalizacji. Dla bazy w sejfie podpisujesz cały sejf.
 
 Przenoś razem nazwa.dat i nazwa.dat.sig. Po zmianie DAT podpisz go ponownie lub włącz podpisywanie po zapisie. W trybie wymaganym podpisywanie zmian jest obowiązkowe. Podpisywanie automatycznych kopii włączasz osobno. Do tych operacji potrzebny jest otwarty właściwy klucz. Przy braku potwierdzenia podpisu wcześniej aktywowane karty MorphRecovery pozwalają odzyskać dane do nowego pliku. Karty nie potwierdzają autora. Przed ustawieniem nowego podpisu sprawdź pochodzenie kopii.
+
+Jeśli nie masz podpisu, ale znasz podstawowe poświadczenia, wybierz odzyskanie kopii po zalogowaniu. Użyj hasła i wymaganych składników dostępu. Po weryfikacji integralności ustaw nowe dane dostępu, wybierz nową nazwę i zdecyduj, czy podpisać kopię. Reguła dotyczy lokalizacji i tożsamości archiwum. Wcześniej zapisane reguły powiąż z archiwum, zapisując ponownie ustawienia.
+
+Kontrolka po prawej stronie kafelka pokazuje wynik kontroli podpisu. Zielona oznacza zgodny podpis zaufanym kluczem, pomarańczowa wymaga ponownego sprawdzenia lub potwierdzenia klucza. Czerwona sygnalizuje błędny podpis, niewłaściwy klucz, inne archiwum lub brak wymaganego podpisu. Szara oznacza brak kontroli w historii lub brak opcjonalnego podpisu. Gdy kontrola jest wyłączona, nie ma kontrolki. Stan na pulpicie opiera się na ostatniej kontroli i dostępnych metadanych. Przy otwieraniu podpis jest sprawdzany ponownie. Klucz prywatny .msk służy do podpisywania zmian lub kopii. Do czytania wystarczą poświadczenia dostępu do danych i spełnienie reguły podpisu.
 
 Do sprawdzenia podpisu wystarczy DAT i jego .sig. Nie udostępniaj pliku .msk. Odbiorcy przekaż wyłącznie .pub i niezależnie potwierdź jego odcisk SHA-256. Poprawny podpis nieznanym kluczem nie potwierdza tożsamości nadawcy. Jeśli podpis jest błędny, sprawdź źródło plików. Podpis wydania sprawdzisz wskazując SHA256.txt i SHA256.sig. Porównaj jeszcze sumę pobranego pakietu z podpisaną listą.
 
