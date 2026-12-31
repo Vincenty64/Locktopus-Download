@@ -10,7 +10,7 @@ First choose how to unlock your data. After regular sign-in, Locktopus checks th
 
 ### I only need to read the data
 
-If prompted for a private signing key, choose â€śOpen read-onlyâ€ť. You can search entries, copy data and verify the signature. To edit, lock the file, open it again and unlock the matching .msk key.
+If prompted for a private signing key, choose “Open read-only”. You can search entries, copy data and verify the signature. To edit, lock the file, open it again and unlock the matching .msk key.
 
 ### What does the indicator mean?
 

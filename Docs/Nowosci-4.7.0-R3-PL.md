@@ -6,39 +6,39 @@ Po wybraniu **Otwórz tylko do odczytu** możesz przeglądać i kopiować dane. 
 
 ## Otwieranie pliku w R3
 
-Najpierw wybierz metodÄ™ dostÄ™pu do danych. Po zwykĹ‚ym logowaniu aplikacja sprawdza podpis zgodnie z reguĹ‚Ä… ustawionÄ… dla tego pliku.
+Najpierw wybierz metodę dostępu do danych. Po zwykłym logowaniu aplikacja sprawdza podpis zgodnie z regułą ustawioną dla tego pliku.
 
-### ChcÄ™ tylko przeczytaÄ‡ dane
+### Chcę tylko przeczytać dane
 
-JeĹ›li program prosi o prywatny klucz podpisu, wybierz â€žOtwĂłrz tylko do odczytuâ€ť. MoĹĽesz wyszukiwaÄ‡ wpisy, kopiowaÄ‡ dane i sprawdziÄ‡ podpis. Aby edytowaÄ‡, zablokuj plik, otwĂłrz go ponownie i odblokuj wĹ‚aĹ›ciwy klucz .msk.
+Jeśli program prosi o prywatny klucz podpisu, wybierz „Otwórz tylko do odczytu”. Możesz wyszukiwać wpisy, kopiować dane i sprawdzić podpis. Aby edytować, zablokuj plik, otwórz go ponownie i odblokuj właściwy klucz .msk.
 
 ### Co oznacza kolor na kafelku?
 
-Zielona kontrolka oznacza zgodny podpis zaufanym kluczem. PomaraĹ„czowa wskazuje, ĹĽe trzeba powtĂłrzyÄ‡ kontrolÄ™ lub potwierdziÄ‡ klucz. Szara oznacza brak wyniku albo opcjonalnego podpisu. Przy wyĹ‚Ä…czonej kontroli wskaĹşnik znika.
+Zielona kontrolka oznacza zgodny podpis zaufanym kluczem. Pomarańczowa wskazuje, że trzeba powtórzyć kontrolę lub potwierdzić klucz. Szara oznacza brak wyniku albo opcjonalnego podpisu. Przy wyłączonej kontroli wskaźnik znika.
 
-### WidzÄ™ czerwonÄ… kontrolkÄ™
+### Widzę czerwoną kontrolkę
 
-SprawdĹş, czy DAT i podpis pochodzÄ… z tego samego zapisu. CzerwieĹ„ moĹĽe teĹĽ oznaczaÄ‡ inny klucz, inne archiwum lub brak wymaganego podpisu. Poczekaj na zakoĹ„czenie synchronizacji i ponownie sprawdĹş podpis.
+Sprawdź, czy DAT i podpis pochodzą z tego samego zapisu. Czerwień może też oznaczać inny klucz, inne archiwum lub brak wymaganego podpisu. Poczekaj na zakończenie synchronizacji i ponownie sprawdź podpis.
 
-**Kontrolka pokazuje ostatni znany stan. Zielony kolor nie potwierdza, ĹĽe masz najnowszÄ… kopiÄ™ ani ĹĽe klucz do edycji jest odblokowany.**
+**Kontrolka pokazuje ostatni znany stan. Zielony kolor nie potwierdza, że masz najnowszą kopię ani że klucz do edycji jest odblokowany.**
 
 ## Granice trybu tylko do odczytu
 
-HasĹ‚o lub biometria otwierajÄ… dane. Klucz publiczny sĹ‚uĹĽy do sprawdzania podpisu. Prywatny klucz .msk pozwala podpisywaÄ‡ zmiany.
+Hasło lub biometria otwierają dane. Klucz publiczny służy do sprawdzania podpisu. Prywatny klucz .msk pozwala podpisywać zmiany.
 
-### Co pozostaje dostÄ™pne?
+### Co pozostaje dostępne?
 
-Po otwarciu do odczytu moĹĽna czytaÄ‡ i kopiowaÄ‡ dane oraz sprawdzaÄ‡ integralnoĹ›Ä‡ i podpis. Taka sesja nie chroni przed skopiowaniem informacji przez osobÄ™, ktĂłra juĹĽ uzyskaĹ‚a dostÄ™p.
+Po otwarciu do odczytu można czytać i kopiować dane oraz sprawdzać integralność i podpis. Taka sesja nie chroni przed skopiowaniem informacji przez osobę, która już uzyskała dostęp.
 
 ### Co blokuje aplikacja?
 
-W tej sesji nie zmienisz wpisĂłw, dokumentĂłw, reguĹ‚y podpisu ani powiÄ…zania z biometriÄ… lub Windows Hello. Nie podpiszesz teĹĽ ponownie oryginaĹ‚u. Baza wewnÄ…trz sejfu dziedziczy ograniczenie sejfu.
+W tej sesji nie zmienisz wpisów, dokumentów, reguły podpisu ani powiązania z biometrią lub Windows Hello. Nie podpiszesz też ponownie oryginału. Baza wewnątrz sejfu dziedziczy ograniczenie sejfu.
 
-### Gdy brakuje klucza podpisujÄ…cego
+### Gdy brakuje klucza podpisującego
 
-JeĹ›li podpis jest wymagany, odczyt nadal wymaga prawidĹ‚owej weryfikacji. JeĹ›li wczeĹ›niej wĹ‚Ä…czono MorphRecovery, na ekranie logowania wybierz odzyskiwanie i uĹĽyj kart z plikiem DAT. Zapisz odzyskane dane osobno.
+Jeśli podpis jest wymagany, odczyt nadal wymaga prawidłowej weryfikacji. Jeśli wcześniej włączono MorphRecovery, na ekranie logowania wybierz odzyskiwanie i użyj kart z plikiem DAT. Zapisz odzyskane dane osobno.
 
-**Zachowaj oryginalny DAT i jego podpis. Karty nie odtwarzajÄ… klucza .msk. Przed podpisaniem odzyskanej kopii sprawdĹş jej zawartoĹ›Ä‡.**
+**Zachowaj oryginalny DAT i jego podpis. Karty nie odtwarzają klucza .msk. Przed podpisaniem odzyskanej kopii sprawdź jej zawartość.**
 
 ## Ustawienia podpisu
 
