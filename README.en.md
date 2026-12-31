@@ -8,7 +8,7 @@ GitHub counts downloads of assets for this release. The download counter refresh
 
 🇵🇱 [Polski](README.md) · 🇬🇧 **English**
 
-[**Download**](#download) · [Digital signatures](#morphsignature--digital-signatures) · [Security](#data-protection) · [Features](#key-features) · [Security PDF](#security-model-scope-of-protection-and-good-practices) · [Technical guide](#technical-guide) · [Dictionaries](#dictionaries)
+[**Download**](#download) · [Video](#locktopus-in-4-minutes) · [Digital signatures](#morphsignature--digital-signatures) · [Security](#data-protection) · [Features](#key-features) · [Security PDF](#security-model-scope-of-protection-and-good-practices) · [Technical guide](#technical-guide) · [Dictionaries](#dictionaries)
 
 **Locktopus Morph X** combines an encrypted document vault with a password manager for Windows and Android. You choose where to store your DAT file, how to unlock it and where to keep your backup.
 
@@ -19,6 +19,14 @@ GitHub counts downloads of assets for this release. The download counter refresh
 Revealed passwords use black letters, red digits and blue symbols. If you often type passwords by hand, you can exclude lookalike characters. Filtering also works with phrases, MorphPhrase, MorphSyllable and custom dictionaries.
 
 [How to set the filter and tell similar characters apart](Docs/Whats-new-4.7.0-R4-EN.md)
+
+## Locktopus in 4 minutes
+
+See how to create a vault, add documents and store a password database inside it. The video also covers the password generator, Shamir’s secret sharing, access recovery and digital signature verification.
+
+[<img src="Docs/Locktopus-Morph-X-PL.jpg" alt="Locktopus in 4 minutes" width="480">](https://github.com/Vincenty64/Locktopus-Download/releases/download/v4.7.0-R4-download/Locktopus-Morph-X-PL.mp4)
+
+[**Download the video in Polish**](https://github.com/Vincenty64/Locktopus-Download/releases/download/v4.7.0-R4-download/Locktopus-Morph-X-PL.mp4) · MP4 · Full HD · 04:00 · 22 MB
 
 ## Download
 

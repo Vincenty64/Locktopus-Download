@@ -8,7 +8,7 @@ GitHub zlicza pobrania załączników tego wydania. Licznik odświeża się mnie
 
 🇵🇱 **Polski** · 🇬🇧 [English](README.en.md)
 
-[**Pobierz**](#pobieranie) · [Podpisy cyfrowe](#morphsignature--podpisy-cyfrowe) · [Ochrona](#ochrona-danych) · [Funkcje](#najważniejsze-funkcje) · [Bezpieczeństwo PDF](#model-bezpieczeństwa-zakres-ochrony-i-dobre-praktyki) · [Opis techniczny](#opis-techniczny--technical-guide) · [Słowniki](#słowniki)
+[**Pobierz**](#pobieranie) · [Film](#locktopus-w-4-minuty) · [Podpisy cyfrowe](#morphsignature--podpisy-cyfrowe) · [Ochrona](#ochrona-danych) · [Funkcje](#najważniejsze-funkcje) · [Bezpieczeństwo PDF](#model-bezpieczeństwa-zakres-ochrony-i-dobre-praktyki) · [Opis techniczny](#opis-techniczny--technical-guide) · [Słowniki](#słowniki)
 
 **Locktopus Morph X** łączy szyfrowany sejf na dokumenty z menedżerem haseł dla Windows i Androida. To Ty wybierasz, gdzie przechowujesz plik DAT, jak go odblokowujesz i gdzie trzymasz kopię zapasową.
 
@@ -19,6 +19,14 @@ GitHub zlicza pobrania załączników tego wydania. Licznik odświeża się mnie
 W odsłoniętym haśle litery są czarne, cyfry czerwone, a symbole niebieskie. Jeśli często przepisujesz hasła, możesz wykluczyć podobne znaki. Filtr działa także we frazach, MorphPhrase i MorphSyllable oraz we własnych słownikach.
 
 [Jak ustawić filtr i rozróżniać podobne znaki](Docs/Nowosci-4.7.0-R4-PL.md)
+
+## Locktopus w 4 minuty
+
+Zobacz, jak utworzyć sejf, dodać dokumenty i umieścić w nim bazę haseł. Film pokazuje też generator haseł, podział klucza metodą Shamira, odzyskiwanie dostępu i sprawdzanie podpisów cyfrowych.
+
+[<img src="Docs/Locktopus-Morph-X-PL.jpg" alt="Locktopus w 4 minuty" width="480">](https://github.com/Vincenty64/Locktopus-Download/releases/download/v4.7.0-R4-download/Locktopus-Morph-X-PL.mp4)
+
+[**Pobierz film po polsku**](https://github.com/Vincenty64/Locktopus-Download/releases/download/v4.7.0-R4-download/Locktopus-Morph-X-PL.mp4) · MP4 · Full HD · 04:00 · 22 MB
 
 ## Pobieranie
 
