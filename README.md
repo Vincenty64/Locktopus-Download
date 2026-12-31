@@ -8,7 +8,7 @@ GitHub zlicza pobrania załączników tego wydania. Licznik odświeża się mnie
 
 🇵🇱 **Polski** · 🇬🇧 [English](README.en.md)
 
-[**Pobierz**](#pobieranie) · [Ochrona](#ochrona-danych) · [Funkcje](#najważniejsze-funkcje) · [Bezpieczeństwo PDF](#model-bezpieczeństwa-zakres-ochrony-i-dobre-praktyki) · [Opis techniczny](#opis-techniczny--technical-guide) · [Słowniki](#słowniki)
+[**Pobierz**](#pobieranie) · [Podpisy cyfrowe](#morphsignature--podpisy-cyfrowe) · [Ochrona](#ochrona-danych) · [Funkcje](#najważniejsze-funkcje) · [Bezpieczeństwo PDF](#model-bezpieczeństwa-zakres-ochrony-i-dobre-praktyki) · [Opis techniczny](#opis-techniczny--technical-guide) · [Słowniki](#słowniki)
 
 **Locktopus Morph X** łączy szyfrowany sejf na dokumenty z menedżerem haseł dla Windows i Androida. To Ty wybierasz, gdzie przechowujesz plik DAT, jak go odblokowujesz i gdzie trzymasz kopię zapasową.
 
@@ -47,6 +47,12 @@ Locktopus działa bez internetu. Zobacz, kiedy otwarcie strony lub dostęp do fo
 Wybierz sposób odblokowywania danych i przygotuj plan odzyskania dostępu. Karty odzyskiwania przechowuj oddzielnie od pliku DAT.
 
 [Konfiguracja dostępu, blokady i odzyskiwania](Docs/Ochrona-PL.md)
+
+## MorphSignature – podpisy cyfrowe
+
+Jak sprawdzić, czy sejf na telefonie jest dokładnie tym plikiem, który podpisano na komputerze? MorphSignature pozwala sprawdzić zgodność pliku DAT z podpisem i rozpoznać zaufany klucz. Możesz to robić ręcznie lub przy każdym otwarciu sejfu albo bazy.
+
+[**Instrukcja krok po kroku — tworzenie kluczy, podpisywanie, kontrolki i odzyskiwanie dostępu**](Docs/MorphSignature-PL.md)
 
 ## Jak działa baza w sejfie?
 

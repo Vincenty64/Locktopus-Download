@@ -8,7 +8,7 @@ GitHub counts downloads of assets for this release. The download counter refresh
 
 🇵🇱 [Polski](README.md) · 🇬🇧 **English**
 
-[**Download**](#download) · [Security](#data-protection) · [Features](#key-features) · [Security PDF](#security-model-scope-of-protection-and-good-practices) · [Technical guide](#technical-guide) · [Dictionaries](#dictionaries)
+[**Download**](#download) · [Digital signatures](#morphsignature--digital-signatures) · [Security](#data-protection) · [Features](#key-features) · [Security PDF](#security-model-scope-of-protection-and-good-practices) · [Technical guide](#technical-guide) · [Dictionaries](#dictionaries)
 
 **Locktopus Morph X** combines an encrypted document vault with a password manager for Windows and Android. You choose where to store your DAT file, how to unlock it and where to keep your backup.
 
@@ -47,6 +47,12 @@ Locktopus works offline. Learn when opening a website or using a cloud folder in
 Choose how to unlock your data and prepare a recovery plan. Store recovery cards separately from your DAT file.
 
 [Set up access, automatic locking and recovery](Docs/Protection-EN.md)
+
+## MorphSignature – digital signatures
+
+How can you tell whether the vault on your phone is the exact file you signed on your computer? MorphSignature checks the DAT against its signature and identifies trusted signing keys. Verify files manually or whenever you open a vault or database.
+
+[**Step-by-step guide to keys, signing, status indicators and recovery**](Docs/MorphSignature-EN.md)
 
 ## How an embedded database works
 
