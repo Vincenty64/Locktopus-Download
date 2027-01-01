@@ -10,6 +10,8 @@ GitHub counts downloads of assets for this release. The download counter refresh
 
 [**Download**](#download) · [Video](#locktopus-in-4-minutes) · [Digital signatures](#morphsignature--digital-signatures) · [Security](#data-protection) · [Features](#key-features) · [Security PDF](#security-model-scope-of-protection-and-good-practices) · [Technical guide](#technical-guide) · [Dictionaries](#dictionaries)
 
+[SBOM](Docs/SBOM-EN.md) · [Licences](Docs/Licence-EN.md) · [Verify release authenticity](Docs/Verify-download-EN.md) · [**Report a vulnerability**](SECURITY.md#report-a-vulnerability-privately) · [Changelog](CHANGELOG.md#changelog)
+
 **Locktopus Morph X** combines an encrypted document vault with a password manager for Windows and Android. You choose where to store your DAT file, how to unlock it and where to keep your backup.
 
 **Locktopus works without an internet connection.** [Offline use](#privacy-and-offline-use)

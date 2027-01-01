@@ -10,6 +10,8 @@ GitHub zlicza pobrania załączników tego wydania. Licznik odświeża się mnie
 
 [**Pobierz**](#pobieranie) · [Film](#locktopus-w-4-minuty) · [Podpisy cyfrowe](#morphsignature--podpisy-cyfrowe) · [Ochrona](#ochrona-danych) · [Funkcje](#najważniejsze-funkcje) · [Bezpieczeństwo PDF](#model-bezpieczeństwa-zakres-ochrony-i-dobre-praktyki) · [Opis techniczny](#opis-techniczny--technical-guide) · [Słowniki](#słowniki)
 
+[SBOM](Docs/SBOM-PL.md) · [Licencje](Docs/Licencja-PL.md) · [Weryfikacja autentyczności wydania](Docs/Weryfikacja-pakietu-PL.md) · [**Zgłaszanie podatności**](SECURITY.md) · [Historia zmian](CHANGELOG.md)
+
 **Locktopus Morph X** łączy szyfrowany sejf na dokumenty z menedżerem haseł dla Windows i Androida. To Ty wybierasz, gdzie przechowujesz plik DAT, jak go odblokowujesz i gdzie trzymasz kopię zapasową.
 
 **Locktopus nie wymaga połączenia z internetem.** [Praca offline](#prywatność-i-praca-offline)
