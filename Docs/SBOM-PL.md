@@ -17,6 +17,10 @@ Obie aplikacje korzystają z BouncyCastle.Cryptography, KeePassXC.Kdbx i ZXing.N
 - [Licencje i noty dostawców (TXT)](https://github.com/Vincenty64/Locktopus-Download/releases/download/v4.7.0-R5-download/THIRD-PARTY-NOTICES.txt) zawierają oryginalne teksty obu platform.
 - [Sumy SHA-256](https://github.com/Vincenty64/Locktopus-Download/releases/download/v4.7.0-R5-download/SHA256.txt) i [podpis manifestu](https://github.com/Vincenty64/Locktopus-Download/releases/download/v4.7.0-R5-download/SHA256.sig) obejmują obie aplikacje oraz cztery wymienione pliki dokumentacji. [Jak sprawdzić pobrane pliki](Weryfikacja-pakietu-PL.md).
 
-Wykaz nie potwierdza braku podatności. Nie udało się potwierdzić pełnego pochodzenia list słów i pierwowzorów ikon. Szczegóły znajdują się na stronie 4 PDF. Oddzielny pakiet dodatkowych słowników nie wchodzi w zakres wykazu.
+## Pochodzenie zasobów
+
+Wszystkie elementy graficzne i słowniki zostały przygotowane przez sztuczną inteligencję w ramach projektu Locktopus Morph X. Szczegóły znajdują się na stronie 4 PDF.
+
+Wykaz nie potwierdza braku podatności. Oddzielny pakiet dodatkowych słowników nie wchodzi w zakres wykazu.
 
 [Warunki korzystania z Locktopusa](Licencja-PL.md)

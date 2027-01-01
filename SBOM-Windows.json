@@ -1,10 +1,10 @@
 {
   "bomFormat": "CycloneDX",
   "specVersion": "1.6",
-  "version": 1,
+  "version": 2,
   "serialNumber": "urn:uuid:51e0c6fa-74d6-4a88-8fa5-b7719d74034e",
   "metadata": {
-    "timestamp": "2027-01-01T15:24:56Z",
+    "timestamp": "2027-01-01T15:45:01Z",
     "component": {
       "bom-ref": "product",
       "name": "Locktopus Morph X · Windows",
@@ -34,6 +34,10 @@
         {
           "name": "locktopus:dictionary-source:MorphSyllable.cs",
           "value": "6e16a8e53c12a7604ef0544e06b96dbc50f6149230f699e44cf7e9b0cf4739dc"
+        },
+        {
+          "name": "locktopus:asset-provenance",
+          "value": "All graphics and dictionaries were created by AI as part of the Locktopus Morph X project."
         }
       ]
     }
@@ -610,7 +614,7 @@
       "properties": [
         {
           "name": "locktopus:provenance",
-          "value": "Project resource; no separate source licence documented."
+          "value": "Created by AI as part of the Locktopus Morph X project."
         }
       ]
     },
@@ -638,7 +642,7 @@
       "properties": [
         {
           "name": "locktopus:provenance",
-          "value": "Project resource; no separate source licence documented."
+          "value": "Created by AI as part of the Locktopus Morph X project."
         }
       ]
     },
@@ -655,7 +659,7 @@
       "properties": [
         {
           "name": "locktopus:provenance",
-          "value": "Project resource; no separate source licence documented."
+          "value": "Created by AI as part of the Locktopus Morph X project."
         }
       ]
     },
@@ -672,7 +676,7 @@
       "properties": [
         {
           "name": "locktopus:provenance",
-          "value": "Project resource; no separate source licence documented."
+          "value": "Created by AI as part of the Locktopus Morph X project."
         }
       ]
     },
@@ -689,7 +693,7 @@
       "properties": [
         {
           "name": "locktopus:provenance",
-          "value": "Project resource; no separate source licence documented."
+          "value": "Created by AI as part of the Locktopus Morph X project."
         }
       ]
     },

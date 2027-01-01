@@ -17,6 +17,10 @@ Both apps use BouncyCastle.Cryptography, KeePassXC.Kdbx and ZXing.Net. Windows a
 - [Licences and notices (TXT)](https://github.com/Vincenty64/Locktopus-Download/releases/download/v4.7.0-R5-download/THIRD-PARTY-NOTICES.txt) contains the original terms for both platforms.
 - [SHA-256 checksums](https://github.com/Vincenty64/Locktopus-Download/releases/download/v4.7.0-R5-download/SHA256.txt) and the [manifest signature](https://github.com/Vincenty64/Locktopus-Download/releases/download/v4.7.0-R5-download/SHA256.sig) cover both apps and the four documents above. [How to verify downloads](Verify-download-EN.md).
 
-The inventory does not certify the absence of vulnerabilities. The full provenance of word lists and icon designs could not be established. See page 4 of the PDF. The separate optional dictionary download is outside the scope of this inventory.
+## Asset provenance
+
+All graphics and dictionaries were created by AI as part of the Locktopus Morph X project. See page 4 of the PDF.
+
+The inventory does not certify the absence of vulnerabilities. The separate optional dictionary download is outside the scope of this inventory.
 
 [Locktopus terms of use](Licence-EN.md)

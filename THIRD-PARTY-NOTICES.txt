@@ -4,7 +4,7 @@ Both: BouncyCastle.Cryptography 2.7.0 (MIT), KeePassXC.Kdbx 0.5.3 (MIT), ZXing.N
 Windows: libsodium 1.0.23 (ISC), Rust core 1.100.1 (MIT OR Apache-2.0). Full Rust toolchain notices cover more than this no_std module uses.
 Android: .NET Mono 10.0.15, .NET for Android 36.1.2, System.IO.Hashing 9.0.4 (MIT with accompanying notices).
 The Microsoft and Rust notice bundles are reproduced for attribution. Their lists are not evidence that every listed project is linked. See the platform SBOMs for file inventories.
-Local dictionaries and icons: see provenance notes in Locktopus-SBOM.pdf.
+All graphics and dictionaries were created by AI as part of the Locktopus Morph X project. See Locktopus-SBOM.pdf, page 4.
 
 ==============================================================================
 Licencja-BouncyCastle.txt
