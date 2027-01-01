@@ -7,3 +7,5 @@ The source code is not publicly available. You can request access from the autho
 Locktopus Morph X has not undergone an independent security audit.
 
 [Back to overview](../README.en.md)
+
+[Licences and software bill of materials](SBOM-EN.md)

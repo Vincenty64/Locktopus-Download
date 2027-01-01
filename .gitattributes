@@ -4,3 +4,6 @@ SHA256.txt -text
 *.apk -text
 *.zip -text
 Locktopus-PublicKey.txt -text
+
+THIRD-PARTY-NOTICES.txt -text
+SBOM-*.json -text

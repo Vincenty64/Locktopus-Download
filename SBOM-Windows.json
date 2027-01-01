@@ -1,0 +1,1145 @@
+{
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.6",
+  "version": 1,
+  "serialNumber": "urn:uuid:51e0c6fa-74d6-4a88-8fa5-b7719d74034e",
+  "metadata": {
+    "timestamp": "2027-01-01T15:24:56Z",
+    "component": {
+      "bom-ref": "product",
+      "name": "Locktopus Morph X · Windows",
+      "type": "application",
+      "description": "SHA-256 of Locktopus-Morph-X-4.7.0-R5-Windows-x64.zip",
+      "version": "4.7.0 R5",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "768ea1f84d680d3c786680d58ac240d5dfa8ef53ab61fd4452332fa2df833076"
+        }
+      ],
+      "author": "Witold Parafiniuk",
+      "properties": [
+        {
+          "name": "locktopus:inventory",
+          "value": "Distributed files and managed references. External platform interfaces are not redistributed. Runtime notice collections are broader than linked code."
+        },
+        {
+          "name": "locktopus:dictionary-source:MorphPhraseWords.cs",
+          "value": "0b2a2d9fc4f230c22965bfe15e86f8075bdefe972fde15d0af3a73f416ae1043"
+        },
+        {
+          "name": "locktopus:dictionary-source:PasswordGeneratorCore.cs",
+          "value": "e382bcee1b7af426ba1799f1eac5d3525c9554664ba1e8c18b93b7932c300beb"
+        },
+        {
+          "name": "locktopus:dictionary-source:MorphSyllable.cs",
+          "value": "6e16a8e53c12a7604ef0544e06b96dbc50f6149230f699e44cf7e9b0cf4739dc"
+        }
+      ]
+    }
+  },
+  "components": [
+    {
+      "bom-ref": "bc",
+      "name": "BouncyCastle.Cryptography",
+      "type": "library",
+      "purl": "pkg:nuget/BouncyCastle.Cryptography@2.7.0",
+      "description": "Cryptography",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://www.nuget.org/packages/BouncyCastle.Cryptography/2.7.0"
+        }
+      ],
+      "version": "2.7.0",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "author": "The Legion of the Bouncy Castle Inc."
+    },
+    {
+      "bom-ref": "kdbx",
+      "name": "KeePassXC.Kdbx",
+      "type": "library",
+      "purl": "pkg:nuget/KeePassXC.Kdbx@0.5.3",
+      "description": "KDBX reader and writer, derived from pidamg/keepass-dotnet (7fa3f9a2d4434df037545c5cd10e0a6d5876205e).",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://www.nuget.org/packages/KeePassXC.Kdbx/0.5.3"
+        }
+      ],
+      "version": "0.5.3",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "author": "gamba69, pidamg"
+    },
+    {
+      "bom-ref": "qr",
+      "name": "ZXing.Net",
+      "type": "library",
+      "purl": "pkg:nuget/ZXing.Net@0.16.11",
+      "description": "QR codes. net45 assembly with an external Authenticode signature.",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://www.nuget.org/packages/ZXing.Net/0.16.11"
+        }
+      ],
+      "version": "0.16.11",
+      "licenses": [
+        {
+          "expression": "Apache-2.0"
+        }
+      ],
+      "author": "ZXing.Net Development and the ZXing Project Authors"
+    },
+    {
+      "bom-ref": "sodium",
+      "name": "libsodium",
+      "type": "library",
+      "purl": "pkg:nuget/libsodium@1.0.23",
+      "description": "Windows x64 native library",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://www.nuget.org/packages/libsodium/1.0.23"
+        }
+      ],
+      "version": "1.0.23",
+      "licenses": [
+        {
+          "expression": "ISC"
+        }
+      ],
+      "author": "Frank Denis"
+    },
+    {
+      "bom-ref": "core",
+      "name": "Rust core",
+      "type": "library",
+      "description": "no_std shield.dll, rustc 20ddd0171. Runtime copyright and licence texts in ZIP.",
+      "version": "1.100.1",
+      "licenses": [
+        {
+          "expression": "MIT OR Apache-2.0"
+        }
+      ],
+      "author": "The Rust Project Developers"
+    },
+    {
+      "bom-ref": "desktop",
+      "name": "Microsoft.WindowsDesktop.App",
+      "type": "library",
+      "scope": "excluded",
+      "description": "External .NET Desktop 10 runtime base version requested by runtimeconfig, not bundled.",
+      "version": "10.0.0"
+    },
+    {
+      "bom-ref": "os",
+      "name": "Windows system APIs and .NET Framework 4.x",
+      "type": "platform",
+      "scope": "excluded",
+      "description": "Windows, WinRT, framework launcher and capture interfaces. Not bundled."
+    },
+    {
+      "bom-ref": "bin/BouncyCastle.Cryptography.dll",
+      "name": "BouncyCastle.Cryptography.dll",
+      "type": "file",
+      "version": "2.0.0.0",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "ef92fc661e8d7ba8ec4d39a7cdfcdba41f14cb327f0d24fe79d0b5bb428899b5"
+        }
+      ],
+      "properties": [
+        {
+          "name": "locktopus:location",
+          "value": "BouncyCastle.Cryptography.dll"
+        },
+        {
+          "name": "locktopus:external-assembly-reference",
+          "value": "System.Runtime"
+        },
+        {
+          "name": "locktopus:external-assembly-reference",
+          "value": "System.Collections"
+        },
+        {
+          "name": "locktopus:external-assembly-reference",
+          "value": "System.Net.Primitives"
+        },
+        {
+          "name": "locktopus:external-assembly-reference",
+          "value": "System.Numerics.Vectors"
+        },
+        {
+          "name": "locktopus:external-assembly-reference",
+          "value": "System.Threading"
+        },
+        {
+          "name": "locktopus:external-assembly-reference",
+          "value": "System.Text.Encoding.Extensions"
+        },
+        {
+          "name": "locktopus:external-assembly-reference",
+          "value": "System.IO.Compression"
+        },
+        {
+          "name": "locktopus:external-assembly-reference",
+          "value": "System.Security.Cryptography.X509Certificates"
+        },
+        {
+          "name": "locktopus:external-assembly-reference",
+          "value": "System.Security.Cryptography.Algorithms"
+        },
+        {
+          "name": "locktopus:external-assembly-reference",
+          "value": "System.Security.Cryptography.Encoding"
+        },
+        {
+          "name": "locktopus:external-assembly-reference",
+          "value": "System.Security.Cryptography.Primitives"
+        },
+        {
+          "name": "locktopus:external-assembly-reference",
+          "value": "System.Security.Cryptography.Csp"
+        },
+        {
+          "name": "locktopus:external-assembly-reference",
+          "value": "System.Runtime.Intrinsics"
+        },
+        {
+          "name": "locktopus:external-assembly-reference",
+          "value": "System.Collections.Concurrent"
+        },
+        {
+          "name": "locktopus:external-assembly-reference",
+          "value": "System.Memory"
+        },
+        {
+          "name": "locktopus:external-assembly-reference",
+          "value": "System.Runtime.CompilerServices.Unsafe"
+        },
+        {
+          "name": "locktopus:external-assembly-reference",
+          "value": "System.Console"
+        }
+      ]
+    },
+    {
+      "bom-ref": "bin/KeePassXC.Kdbx.dll",
+      "name": "KeePassXC.Kdbx.dll",
+      "type": "file",
+      "version": "0.5.3.0",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "daa31cf2bd6ff56f8732e8683c7e0312372c7489708c2f2b8ee4af85def841d5"
+        }
+      ],
+      "properties": [
+        {
+          "name": "locktopus:location",
+          "value": "KeePassXC.Kdbx.dll"
+        },
+        {
+          "name": "locktopus:external-assembly-reference",
+          "value": "System.Runtime"
+        },
+        {
+          "name": "locktopus:external-assembly-reference",
+          "value": "System.Collections"
+        },
+        {
+          "name": "locktopus:external-assembly-reference",
+          "value": "System.Security.Cryptography"
+        },
+        {
+          "name": "locktopus:external-assembly-reference",
+          "value": "System.Threading"
+        },
+        {
+          "name": "locktopus:external-assembly-reference",
+          "value": "System.IO.Compression"
+        },
+        {
+          "name": "locktopus:external-assembly-reference",
+          "value": "System.Xml.XDocument"
+        },
+        {
+          "name": "locktopus:external-assembly-reference",
+          "value": "System.Xml.ReaderWriter"
+        },
+        {
+          "name": "locktopus:external-assembly-reference",
+          "value": "System.Text.Encoding.Extensions"
+        },
+        {
+          "name": "locktopus:external-assembly-reference",
+          "value": "System.Linq"
+        },
+        {
+          "name": "locktopus:external-assembly-reference",
+          "value": "System.Memory"
+        },
+        {
+          "name": "locktopus:external-assembly-reference",
+          "value": "System.Runtime.InteropServices"
+        }
+      ]
+    },
+    {
+      "bom-ref": "bin/Locktopus.dll",
+      "name": "Locktopus.dll",
+      "type": "file",
+      "version": "4.7.0.5",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "f64454ead5286a43ce43b389776d3d5e5540241e9d285adac034837602c80546"
+        }
+      ],
+      "properties": [
+        {
+          "name": "locktopus:location",
+          "value": "Locktopus.dll"
+        },
+        {
+          "name": "locktopus:external-assembly-reference",
+          "value": "System.Runtime"
+        },
+        {
+          "name": "locktopus:external-assembly-reference",
+          "value": "System.Windows.Forms"
+        },
+        {
+          "name": "locktopus:external-assembly-reference",
+          "value": "System.Drawing.Primitives"
+        },
+        {
+          "name": "locktopus:external-assembly-reference",
+          "value": "System.Collections"
+        },
+        {
+          "name": "locktopus:external-assembly-reference",
+          "value": "System.Drawing.Common"
+        },
+        {
+          "name": "locktopus:external-assembly-reference",
+          "value": "System.Security.Cryptography"
+        },
+        {
+          "name": "locktopus:external-assembly-reference",
+          "value": "System.Text.Json"
+        },
+        {
+          "name": "locktopus:external-assembly-reference",
+          "value": "System.Security.Principal.Windows"
+        },
+        {
+          "name": "locktopus:external-assembly-reference",
+          "value": "System.IO.Compression"
+        },
+        {
+          "name": "locktopus:external-assembly-reference",
+          "value": "System.IO.FileSystem.DriveInfo"
+        },
+        {
+          "name": "locktopus:external-assembly-reference",
+          "value": "System.Runtime.InteropServices"
+        },
+        {
+          "name": "locktopus:external-assembly-reference",
+          "value": "System.Windows.Forms.Primitives"
+        },
+        {
+          "name": "locktopus:external-assembly-reference",
+          "value": "Microsoft.Win32.SystemEvents"
+        },
+        {
+          "name": "locktopus:external-assembly-reference",
+          "value": "System.Linq"
+        },
+        {
+          "name": "locktopus:external-assembly-reference",
+          "value": "System.Text.Encoding.Extensions"
+        },
+        {
+          "name": "locktopus:external-assembly-reference",
+          "value": "System.Diagnostics.Process"
+        },
+        {
+          "name": "locktopus:external-assembly-reference",
+          "value": "System.ComponentModel"
+        },
+        {
+          "name": "locktopus:external-assembly-reference",
+          "value": "System.Collections.Concurrent"
+        },
+        {
+          "name": "locktopus:external-assembly-reference",
+          "value": "System.Memory"
+        },
+        {
+          "name": "locktopus:external-assembly-reference",
+          "value": "System.Security.Cryptography.ProtectedData"
+        },
+        {
+          "name": "locktopus:external-assembly-reference",
+          "value": "System.Threading"
+        },
+        {
+          "name": "locktopus:external-assembly-reference",
+          "value": "System.ComponentModel.Primitives"
+        },
+        {
+          "name": "locktopus:external-assembly-reference",
+          "value": "System.Collections.NonGeneric"
+        },
+        {
+          "name": "locktopus:external-assembly-reference",
+          "value": "System.ComponentModel.TypeConverter"
+        },
+        {
+          "name": "locktopus:external-assembly-reference",
+          "value": "Microsoft.Win32.Primitives"
+        },
+        {
+          "name": "locktopus:external-assembly-reference",
+          "value": "System.Xml.ReaderWriter"
+        },
+        {
+          "name": "locktopus:external-assembly-reference",
+          "value": "System.Text.RegularExpressions"
+        }
+      ]
+    },
+    {
+      "bom-ref": "bin/zxing.dll",
+      "name": "zxing.dll",
+      "type": "file",
+      "version": "0.16.11.0",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "d08dee242a9fdff4969be37d140a998768f0197dd428337dbca42f593f5c2e53"
+        }
+      ],
+      "properties": [
+        {
+          "name": "locktopus:location",
+          "value": "zxing.dll"
+        },
+        {
+          "name": "locktopus:external-assembly-reference",
+          "value": "mscorlib"
+        },
+        {
+          "name": "locktopus:external-assembly-reference",
+          "value": "System.Drawing"
+        },
+        {
+          "name": "locktopus:external-assembly-reference",
+          "value": "System"
+        },
+        {
+          "name": "locktopus:external-assembly-reference",
+          "value": "System.Numerics"
+        }
+      ]
+    },
+    {
+      "bom-ref": "bin/Locktopus Morph X 4.7.0 R5.exe",
+      "name": "Locktopus Morph X 4.7.0 R5.exe",
+      "type": "file",
+      "version": "4.7.0.5",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "8a59b780484b9c1829683f3e55937169319a7bd1d39d34be5424680bd3e7a10a"
+        }
+      ],
+      "properties": [
+        {
+          "name": "locktopus:location",
+          "value": "Locktopus Morph X 4.7.0 R5.exe"
+        },
+        {
+          "name": "locktopus:external-assembly-reference",
+          "value": "mscorlib"
+        },
+        {
+          "name": "locktopus:external-assembly-reference",
+          "value": "System"
+        },
+        {
+          "name": "locktopus:external-assembly-reference",
+          "value": "System.Windows.Forms"
+        }
+      ]
+    },
+    {
+      "bom-ref": "bin/Locktopus.Capture.exe",
+      "name": "Locktopus.Capture.exe",
+      "type": "file",
+      "version": "0.0.0.0",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "7df4f38cbd4edeb3aa5fa6f7f16e8227a21f58b843b965649def3fcfd31d2c2b"
+        }
+      ],
+      "properties": [
+        {
+          "name": "locktopus:location",
+          "value": "Locktopus.Capture.exe"
+        },
+        {
+          "name": "locktopus:external-assembly-reference",
+          "value": "mscorlib"
+        },
+        {
+          "name": "locktopus:external-assembly-reference",
+          "value": "Windows.Foundation"
+        },
+        {
+          "name": "locktopus:external-assembly-reference",
+          "value": "Windows.Storage"
+        },
+        {
+          "name": "locktopus:external-assembly-reference",
+          "value": "Windows.Data"
+        },
+        {
+          "name": "locktopus:external-assembly-reference",
+          "value": "System.Runtime.WindowsRuntime"
+        },
+        {
+          "name": "locktopus:external-assembly-reference",
+          "value": "Windows.Media"
+        },
+        {
+          "name": "locktopus:external-assembly-reference",
+          "value": "Windows.Graphics"
+        }
+      ]
+    },
+    {
+      "bom-ref": "archive/Informacje-ZXing.txt",
+      "name": "Informacje-ZXing.txt",
+      "type": "file",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "524490f555cbd38587bfa9827e28f89a63e7e31b3fd61f92c26afdab8e0d66f0"
+        }
+      ]
+    },
+    {
+      "bom-ref": "archive/Informacje-biblioteki-KDBX.md",
+      "name": "Informacje-biblioteki-KDBX.md",
+      "type": "file",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "665aade27fae46e83447f05efc89b4824b493ee44980bc3a79c7e7899a0bf672"
+        }
+      ]
+    },
+    {
+      "bom-ref": "archive/Licencja-BouncyCastle.txt",
+      "name": "Licencja-BouncyCastle.txt",
+      "type": "file",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "be0592a6c76f398356fbf252a4fb43476fb3ca3c45331428c2f4f22c499e8311"
+        }
+      ]
+    },
+    {
+      "bom-ref": "archive/Licencja-ZXing.txt",
+      "name": "Licencja-ZXing.txt",
+      "type": "file",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "1eb85fc97224598dad1852b5d6483bbcf0aa8608790dcc657a5a2a761ae9c8c6"
+        }
+      ]
+    },
+    {
+      "bom-ref": "archive/Licencja-biblioteki-KDBX.txt",
+      "name": "Licencja-biblioteki-KDBX.txt",
+      "type": "file",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "629dcca11c1cda48985bd2447d260d45d1488e7a8a354a97a9410d744b2ac1f4"
+        }
+      ]
+    },
+    {
+      "bom-ref": "archive/Licencja-libsodium.txt",
+      "name": "Licencja-libsodium.txt",
+      "type": "file",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "508a76d186356c0dd807a670ef510964f8724557024796a2c426c6c0e19ab683"
+        }
+      ]
+    },
+    {
+      "bom-ref": "archive/Locktopus.ico",
+      "name": "Locktopus.ico",
+      "type": "file",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "5ee890aa6a65fb761f13d0d12e451386ac787b59140aa261094d8582a259a102"
+        }
+      ],
+      "properties": [
+        {
+          "name": "locktopus:provenance",
+          "value": "Project resource; no separate source licence documented."
+        }
+      ]
+    },
+    {
+      "bom-ref": "archive/Locktopus.runtimeconfig.json",
+      "name": "Locktopus.runtimeconfig.json",
+      "type": "file",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "4833f39212d763f71af4887fc5b35bb49c48d337514b5bfe97bb3112c73ba7b0"
+        }
+      ]
+    },
+    {
+      "bom-ref": "archive/MorphPhrase-EN.txt",
+      "name": "MorphPhrase-EN.txt",
+      "type": "file",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "960a00c1939e4f3c7ca49dc564e35b1d117ccce5998edcaf696c58d762192166"
+        }
+      ],
+      "properties": [
+        {
+          "name": "locktopus:provenance",
+          "value": "Project resource; no separate source licence documented."
+        }
+      ]
+    },
+    {
+      "bom-ref": "archive/MorphPhrase-PL.txt",
+      "name": "MorphPhrase-PL.txt",
+      "type": "file",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "3f1611364d62eaaffa344d9c78b24b785a08bc9101a6abd6a3cfa276ee082c87"
+        }
+      ],
+      "properties": [
+        {
+          "name": "locktopus:provenance",
+          "value": "Project resource; no separate source licence documented."
+        }
+      ]
+    },
+    {
+      "bom-ref": "archive/MorphSyllable-EN.txt",
+      "name": "MorphSyllable-EN.txt",
+      "type": "file",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "625840b7326abeb593e6220cb7225a483615187370e2198aa23d9d34376d72e4"
+        }
+      ],
+      "properties": [
+        {
+          "name": "locktopus:provenance",
+          "value": "Project resource; no separate source licence documented."
+        }
+      ]
+    },
+    {
+      "bom-ref": "archive/MorphSyllable-PL.txt",
+      "name": "MorphSyllable-PL.txt",
+      "type": "file",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "f69358398d9050a254d8ad955d10b2942f14a42f5edcbe2ee6a7fb591a616c36"
+        }
+      ],
+      "properties": [
+        {
+          "name": "locktopus:provenance",
+          "value": "Project resource; no separate source licence documented."
+        }
+      ]
+    },
+    {
+      "bom-ref": "archive/Pochodzenie-biblioteki-KDBX.md",
+      "name": "Pochodzenie-biblioteki-KDBX.md",
+      "type": "file",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "31219c0bdad05d76a7fc3cc418172d7445d88e98c62dd1d6c6b6a27bb6ea8342"
+        }
+      ]
+    },
+    {
+      "bom-ref": "archive/README-PL.txt",
+      "name": "README-PL.txt",
+      "type": "file",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "24c80a4e481c8f02fa4b609d14aa9da94d1306c2efe92a22c6bf88760ba18e4a"
+        }
+      ]
+    },
+    {
+      "bom-ref": "archive/README.txt",
+      "name": "README.txt",
+      "type": "file",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "adeae2d95b829b32848a67694b5e2ec517d4902e74ab7bf307c0d7368ee9023f"
+        }
+      ]
+    },
+    {
+      "bom-ref": "archive/Rust-COPYRIGHT-library.html",
+      "name": "Rust-COPYRIGHT-library.html",
+      "type": "file",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "626556344c12679d7cab2c1aa2ce80de01937b62c2c88c62f0650a469be18799"
+        }
+      ]
+    },
+    {
+      "bom-ref": "archive/libsodium.dll",
+      "name": "libsodium.dll",
+      "type": "file",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "96d67b19ce1d28857feff5b58f59b817ffdca723d95d7338b39b765510e06de6"
+        }
+      ]
+    },
+    {
+      "bom-ref": "archive/licenses/Apache-2.0.txt",
+      "name": "licenses/Apache-2.0.txt",
+      "type": "file",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "074e6e32c86a4c0ef8b3ed25b721ca23aca83df277cd88106ef7177c354615ff"
+        }
+      ]
+    },
+    {
+      "bom-ref": "archive/licenses/BSD-2-Clause.txt",
+      "name": "licenses/BSD-2-Clause.txt",
+      "type": "file",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "f32fb3b417a194167cfad068223fc975ba96c5960513a10f66a3c28720aec1df"
+        }
+      ]
+    },
+    {
+      "bom-ref": "archive/licenses/CC-BY-SA-4.0.txt",
+      "name": "licenses/CC-BY-SA-4.0.txt",
+      "type": "file",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "23ee78c8bae49cf08ea2f0c84945c66b987ebe4520881fb51b3dad4fb43d07c2"
+        }
+      ]
+    },
+    {
+      "bom-ref": "archive/licenses/GCC-exception-3.1.txt",
+      "name": "licenses/GCC-exception-3.1.txt",
+      "type": "file",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "a3966c9410ef94a1efbfa9ec04e9c1994026a70623fbf0885ce36737bfba3b54"
+        }
+      ]
+    },
+    {
+      "bom-ref": "archive/licenses/GPL-2.0-only.txt",
+      "name": "licenses/GPL-2.0-only.txt",
+      "type": "file",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "54b212ba1f97f6948fa5486239ab505dd820b02e50cbfd296b4062c8609a70af"
+        }
+      ]
+    },
+    {
+      "bom-ref": "archive/licenses/GPL-3.0-or-later.txt",
+      "name": "licenses/GPL-3.0-or-later.txt",
+      "type": "file",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "05315fce6c35f79b8a35454828995fa26336f235895ac64557abc028f4ffcea2"
+        }
+      ]
+    },
+    {
+      "bom-ref": "archive/licenses/ISC.txt",
+      "name": "licenses/ISC.txt",
+      "type": "file",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "0ff61769b238634e042ab759dddfd104a8e69d091e3600ae3410e401a6164381"
+        }
+      ]
+    },
+    {
+      "bom-ref": "archive/licenses/LLVM-exception.txt",
+      "name": "licenses/LLVM-exception.txt",
+      "type": "file",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "e34c58338bd89d43e709e226610d8f32b3e3c47f4ad9a99a8dc1d4ac7842488e"
+        }
+      ]
+    },
+    {
+      "bom-ref": "archive/licenses/MIT.txt",
+      "name": "licenses/MIT.txt",
+      "type": "file",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "b85dcd3e453d05982552c52b5fc9e0bdd6d23c6f8e844b984a88af32570b0cc0"
+        }
+      ]
+    },
+    {
+      "bom-ref": "archive/licenses/NCSA.txt",
+      "name": "licenses/NCSA.txt",
+      "type": "file",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "39cb0234065c92b9e6cee3830cbb52b1aa289aa8fe9ba2e66730fec5cf05c630"
+        }
+      ]
+    },
+    {
+      "bom-ref": "archive/licenses/OFL-1.1.txt",
+      "name": "licenses/OFL-1.1.txt",
+      "type": "file",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "8eea8287e5876b539670cadb82e99f9a7afddec6f6730811be1daf25d2e9bcfd"
+        }
+      ]
+    },
+    {
+      "bom-ref": "archive/licenses/Unicode-3.0.txt",
+      "name": "licenses/Unicode-3.0.txt",
+      "type": "file",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "f5062c9a188d81dfe66b56db4182dcf9e4b17c0d9b0d311a8e20b3a1b075c443"
+        }
+      ]
+    },
+    {
+      "bom-ref": "archive/shield.dll",
+      "name": "shield.dll",
+      "type": "file",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "6bbd78b548039950d48aed7de9b487e5b3297d0949d60f479d3b565e40a68881"
+        }
+      ]
+    }
+  ],
+  "dependencies": [
+    {
+      "ref": "product",
+      "dependsOn": [
+        "archive/Informacje-ZXing.txt",
+        "archive/Informacje-biblioteki-KDBX.md",
+        "archive/Licencja-BouncyCastle.txt",
+        "archive/Licencja-ZXing.txt",
+        "archive/Licencja-biblioteki-KDBX.txt",
+        "archive/Licencja-libsodium.txt",
+        "archive/Locktopus.ico",
+        "archive/Locktopus.runtimeconfig.json",
+        "archive/MorphPhrase-EN.txt",
+        "archive/MorphPhrase-PL.txt",
+        "archive/MorphSyllable-EN.txt",
+        "archive/MorphSyllable-PL.txt",
+        "archive/Pochodzenie-biblioteki-KDBX.md",
+        "archive/README-PL.txt",
+        "archive/README.txt",
+        "archive/Rust-COPYRIGHT-library.html",
+        "archive/licenses/Apache-2.0.txt",
+        "archive/licenses/BSD-2-Clause.txt",
+        "archive/licenses/CC-BY-SA-4.0.txt",
+        "archive/licenses/GCC-exception-3.1.txt",
+        "archive/licenses/GPL-2.0-only.txt",
+        "archive/licenses/GPL-3.0-or-later.txt",
+        "archive/licenses/ISC.txt",
+        "archive/licenses/LLVM-exception.txt",
+        "archive/licenses/MIT.txt",
+        "archive/licenses/NCSA.txt",
+        "archive/licenses/OFL-1.1.txt",
+        "archive/licenses/Unicode-3.0.txt",
+        "bc",
+        "bin/Locktopus Morph X 4.7.0 R5.exe",
+        "bin/Locktopus.Capture.exe",
+        "bin/Locktopus.dll",
+        "core",
+        "desktop",
+        "kdbx",
+        "os",
+        "qr",
+        "sodium"
+      ]
+    },
+    {
+      "ref": "bc",
+      "dependsOn": [
+        "bin/BouncyCastle.Cryptography.dll"
+      ]
+    },
+    {
+      "ref": "kdbx",
+      "dependsOn": [
+        "bc",
+        "bin/KeePassXC.Kdbx.dll"
+      ]
+    },
+    {
+      "ref": "qr",
+      "dependsOn": [
+        "bin/zxing.dll"
+      ]
+    },
+    {
+      "ref": "sodium",
+      "dependsOn": [
+        "archive/libsodium.dll"
+      ]
+    },
+    {
+      "ref": "core",
+      "dependsOn": [
+        "archive/shield.dll"
+      ]
+    },
+    {
+      "ref": "desktop",
+      "dependsOn": []
+    },
+    {
+      "ref": "os",
+      "dependsOn": []
+    },
+    {
+      "ref": "bin/BouncyCastle.Cryptography.dll",
+      "dependsOn": [
+        "desktop"
+      ]
+    },
+    {
+      "ref": "bin/KeePassXC.Kdbx.dll",
+      "dependsOn": [
+        "bin/BouncyCastle.Cryptography.dll",
+        "desktop"
+      ]
+    },
+    {
+      "ref": "bin/Locktopus.dll",
+      "dependsOn": [
+        "archive/libsodium.dll",
+        "archive/shield.dll",
+        "bin/BouncyCastle.Cryptography.dll",
+        "bin/KeePassXC.Kdbx.dll",
+        "bin/Locktopus.Capture.exe",
+        "bin/zxing.dll",
+        "desktop"
+      ]
+    },
+    {
+      "ref": "bin/zxing.dll",
+      "dependsOn": [
+        "desktop"
+      ]
+    },
+    {
+      "ref": "bin/Locktopus Morph X 4.7.0 R5.exe",
+      "dependsOn": [
+        "bin/Locktopus.dll",
+        "os"
+      ]
+    },
+    {
+      "ref": "bin/Locktopus.Capture.exe",
+      "dependsOn": [
+        "os"
+      ]
+    },
+    {
+      "ref": "archive/Informacje-ZXing.txt",
+      "dependsOn": []
+    },
+    {
+      "ref": "archive/Informacje-biblioteki-KDBX.md",
+      "dependsOn": []
+    },
+    {
+      "ref": "archive/Licencja-BouncyCastle.txt",
+      "dependsOn": []
+    },
+    {
+      "ref": "archive/Licencja-ZXing.txt",
+      "dependsOn": []
+    },
+    {
+      "ref": "archive/Licencja-biblioteki-KDBX.txt",
+      "dependsOn": []
+    },
+    {
+      "ref": "archive/Licencja-libsodium.txt",
+      "dependsOn": []
+    },
+    {
+      "ref": "archive/Locktopus.ico",
+      "dependsOn": []
+    },
+    {
+      "ref": "archive/Locktopus.runtimeconfig.json",
+      "dependsOn": []
+    },
+    {
+      "ref": "archive/MorphPhrase-EN.txt",
+      "dependsOn": []
+    },
+    {
+      "ref": "archive/MorphPhrase-PL.txt",
+      "dependsOn": []
+    },
+    {
+      "ref": "archive/MorphSyllable-EN.txt",
+      "dependsOn": []
+    },
+    {
+      "ref": "archive/MorphSyllable-PL.txt",
+      "dependsOn": []
+    },
+    {
+      "ref": "archive/Pochodzenie-biblioteki-KDBX.md",
+      "dependsOn": []
+    },
+    {
+      "ref": "archive/README-PL.txt",
+      "dependsOn": []
+    },
+    {
+      "ref": "archive/README.txt",
+      "dependsOn": []
+    },
+    {
+      "ref": "archive/Rust-COPYRIGHT-library.html",
+      "dependsOn": []
+    },
+    {
+      "ref": "archive/libsodium.dll",
+      "dependsOn": []
+    },
+    {
+      "ref": "archive/licenses/Apache-2.0.txt",
+      "dependsOn": []
+    },
+    {
+      "ref": "archive/licenses/BSD-2-Clause.txt",
+      "dependsOn": []
+    },
+    {
+      "ref": "archive/licenses/CC-BY-SA-4.0.txt",
+      "dependsOn": []
+    },
+    {
+      "ref": "archive/licenses/GCC-exception-3.1.txt",
+      "dependsOn": []
+    },
+    {
+      "ref": "archive/licenses/GPL-2.0-only.txt",
+      "dependsOn": []
+    },
+    {
+      "ref": "archive/licenses/GPL-3.0-or-later.txt",
+      "dependsOn": []
+    },
+    {
+      "ref": "archive/licenses/ISC.txt",
+      "dependsOn": []
+    },
+    {
+      "ref": "archive/licenses/LLVM-exception.txt",
+      "dependsOn": []
+    },
+    {
+      "ref": "archive/licenses/MIT.txt",
+      "dependsOn": []
+    },
+    {
+      "ref": "archive/licenses/NCSA.txt",
+      "dependsOn": []
+    },
+    {
+      "ref": "archive/licenses/OFL-1.1.txt",
+      "dependsOn": []
+    },
+    {
+      "ref": "archive/licenses/Unicode-3.0.txt",
+      "dependsOn": []
+    },
+    {
+      "ref": "archive/shield.dll",
+      "dependsOn": [
+        "os"
+      ]
+    }
+  ]
+}
