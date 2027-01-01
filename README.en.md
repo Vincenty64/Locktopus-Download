@@ -1,7 +1,7 @@
 ![Locktopus Morph X — Personal Cryptographic Data Protection System](Docs/Locktopus.svg)
 
 <!-- download-counts -->
-**Downloads for this release** · Android APK **0** · Windows ZIP **0** · Dictionaries ZIP **0**
+**Downloads for this release** · Android APK **2** · Windows ZIP **2** · Dictionaries ZIP **1**
 
 GitHub counts downloads of assets for this release. The download counter refreshes about once an hour.
 <!-- download-counts -->
