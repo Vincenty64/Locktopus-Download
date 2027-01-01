@@ -38,7 +38,9 @@ Zobacz, jak utworzyć sejf, dodać dokumenty i umieścić w nim bazę haseł. Fi
 
 Windows x64 wymaga środowiska .NET Desktop Runtime 10, a Android wersji 11 lub nowszej. Przed aktualizacją wykonaj kopię plików DAT.
 
-[Instalacja i aktualizacja krok po kroku](Docs/Instalacja-PL.md) · [Opcjonalna weryfikacja pakietu](Docs/Weryfikacja-pakietu-PL.md)
+> **Windows** — Aplikacja dla Windows nie ma obecnie podpisu Microsoft Authenticode. Przed jej uruchomieniem zalecamy [sprawdzenie sumy SHA-256 archiwum ZIP oraz podpisu cyfrowego manifestu wydania](Docs/Weryfikacja-pakietu-PL.md).
+
+[Instalacja i aktualizacja krok po kroku](Docs/Instalacja-PL.md) · [Weryfikacja pakietu](Docs/Weryfikacja-pakietu-PL.md)
 
 ## Najważniejsze funkcje
 

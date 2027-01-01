@@ -4,6 +4,8 @@
 
 **Wersja 4.7.0** · [Wydanie R5 na GitHubie](https://github.com/Vincenty64/Locktopus-Download/releases/latest)
 
+> **Windows** — Aplikacja dla Windows nie ma obecnie podpisu Microsoft Authenticode. Przed jej uruchomieniem zalecamy [sprawdzenie sumy SHA-256 archiwum ZIP oraz podpisu cyfrowego manifestu wydania](Weryfikacja-pakietu-PL.md).
+
 Przed instalacją możesz [sprawdzić pobrany ZIP lub APK i zweryfikować podpis wydawcy](Weryfikacja-pakietu-PL.md).
 
 - **Windows x64 (R5)** — jeśli brakuje środowiska .NET Desktop Runtime 10 x64, zainstaluj je. Rozpakuj całą zawartość archiwum ZIP do jednego folderu i uruchom z niego plik EXE. [Instrukcja Windows](../Instrukcja-Windows.txt)

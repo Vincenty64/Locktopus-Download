@@ -38,7 +38,9 @@ See how to create a vault, add documents and store a password database inside it
 
 Windows x64 requires .NET Desktop Runtime 10. Android requires version 11 or later. Back up your DAT files before updating.
 
-[Installation and update instructions](Docs/Installation-EN.md) · [Optional package verification](Docs/Verify-download-EN.md)
+> **Windows** — The Windows application is currently distributed without a Microsoft Authenticode signature. Before running it, we recommend [checking the ZIP file’s SHA-256 checksum and verifying the digital signature on the release manifest](Docs/Verify-download-EN.md).
+
+[Installation and update instructions](Docs/Installation-EN.md) · [Package verification](Docs/Verify-download-EN.md)
 
 ## Key features
 
