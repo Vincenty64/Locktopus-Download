@@ -74,6 +74,6 @@
 
 ---
 
-**Informacja o audycie** — według stanu na dzień przygotowania wersji 1.0 licencji Locktopus Morph X nie przeszedł niezależnego audytu bezpieczeństwa.
+**Informacja o audycie** — według stanu na dzień przygotowania wersji 1.0 licencji Locktopus Morph X nie był jeszcze poddany niezależnemu audytowi bezpieczeństwa.
 
 © Witold Parafiniuk · [Locktopus Morph X](../README.md)

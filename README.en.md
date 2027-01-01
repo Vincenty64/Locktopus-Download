@@ -110,6 +110,6 @@ The SBOM lists components and dependencies for this release. You only need the Z
 
 ## Author and licence
 
-**Witold Parafiniuk** owns the rights to Locktopus. Private, non-commercial home use is free. Business or professional use requires permission. The software has not undergone an independent security audit.
+**Witold Parafiniuk** owns the rights to Locktopus. Private, non-commercial home use is free. Business or professional use requires permission. The software has not yet undergone an independent security audit.
 
 [Licence and source code access](Docs/Licence-EN.md)

@@ -74,6 +74,6 @@
 
 ---
 
-**Audit status** — As of the date licence version 1.0 was prepared, Locktopus Morph X had not undergone an independent security audit.
+**Audit status** — As of the date licence version 1.0 was prepared, Locktopus Morph X had not yet undergone an independent security audit.
 
 © Witold Parafiniuk · [Locktopus Morph X](../README.en.md)

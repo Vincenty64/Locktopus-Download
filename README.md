@@ -110,6 +110,6 @@ Wykaz SBOM identyfikuje biblioteki użyte w konkretnym wydaniu i ich zależnośc
 
 ## Autor i licencja
 
-Autorem programu jest **Witold Parafiniuk**. Prywatny, niekomercyjny użytek domowy jest bezpłatny. Użytek firmowy lub zawodowy wymaga zgody autora. Program nie przeszedł niezależnego audytu bezpieczeństwa.
+Autorem programu jest **Witold Parafiniuk**. Prywatny, niekomercyjny użytek domowy jest bezpłatny. Użytek firmowy lub zawodowy wymaga zgody autora. Program nie był jeszcze poddany niezależnemu audytowi bezpieczeństwa.
 
 [Warunki licencji i dostęp do kodu](Docs/Licencja-PL.md)
