@@ -1,4 +1,4 @@
-# Licencje i wykaz komponentów 4.7.0 R5
+# Licencje i wykaz komponentów 4.7.0 R6
 
 [Strona główna](../README.md) · [English](SBOM-EN.md)
 
@@ -12,10 +12,10 @@ Obie aplikacje korzystają z BouncyCastle.Cryptography, KeePassXC.Kdbx i ZXing.N
 
 ## Co pobrać do weryfikacji
 
-- [Wykaz komponentów i licencji (PDF)](https://github.com/Vincenty64/Locktopus-Download/releases/download/v4.7.0-R5-download/Locktopus-SBOM.pdf) opisuje zakres kontroli, zależności i pochodzenie zasobów. Na pierwszej stronie są sumy SHA-256 paczek.
-- [Windows (JSON)](https://github.com/Vincenty64/Locktopus-Download/releases/download/v4.7.0-R5-download/SBOM-Windows.json) i [Android (JSON)](https://github.com/Vincenty64/Locktopus-Download/releases/download/v4.7.0-R5-download/SBOM-Android.json) to wykazy w formacie CycloneDX 1.6. Pole **metadata.component** identyfikuje paczkę. Listy **components** i **dependencies** opisują elementy oraz ich powiązania.
-- [Licencje i noty dostawców (TXT)](https://github.com/Vincenty64/Locktopus-Download/releases/download/v4.7.0-R5-download/THIRD-PARTY-NOTICES.txt) zawierają oryginalne teksty obu platform.
-- [Sumy SHA-256](https://github.com/Vincenty64/Locktopus-Download/releases/download/v4.7.0-R5-download/SHA256.txt) i [podpis manifestu](https://github.com/Vincenty64/Locktopus-Download/releases/download/v4.7.0-R5-download/SHA256.sig) obejmują obie aplikacje oraz cztery wymienione pliki dokumentacji. [Jak sprawdzić pobrane pliki](Weryfikacja-pakietu-PL.md).
+- [Wykaz komponentów i licencji (PDF)](https://github.com/Vincenty64/Locktopus-Download/releases/download/v4.7.0-R6-download/Locktopus-SBOM.pdf) opisuje zakres kontroli, zależności i pochodzenie zasobów. Na pierwszej stronie są sumy SHA-256 paczek.
+- [Windows (JSON)](https://github.com/Vincenty64/Locktopus-Download/releases/download/v4.7.0-R6-download/SBOM-Windows.json) i [Android (JSON)](https://github.com/Vincenty64/Locktopus-Download/releases/download/v4.7.0-R6-download/SBOM-Android.json) to wykazy w formacie CycloneDX 1.6. Pole **metadata.component** identyfikuje paczkę. Listy **components** i **dependencies** opisują elementy oraz ich powiązania.
+- [Licencje i noty dostawców (TXT)](https://github.com/Vincenty64/Locktopus-Download/releases/download/v4.7.0-R6-download/THIRD-PARTY-NOTICES.txt) zawierają oryginalne teksty obu platform.
+- [Sumy SHA-256](https://github.com/Vincenty64/Locktopus-Download/releases/download/v4.7.0-R6-download/SHA256.txt) i [podpis manifestu](https://github.com/Vincenty64/Locktopus-Download/releases/download/v4.7.0-R6-download/SHA256.sig) obejmują obie aplikacje oraz cztery wymienione pliki dokumentacji. [Jak sprawdzić pobrane pliki](Weryfikacja-pakietu-PL.md).
 
 ## Pochodzenie zasobów
 

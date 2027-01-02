@@ -1,4 +1,4 @@
-# Licences and software bill of materials for 4.7.0 R5
+# Licences and software bill of materials for 4.7.0 R6
 
 [Home](../README.en.md) · [Polski](SBOM-PL.md)
 
@@ -12,10 +12,10 @@ Both apps use BouncyCastle.Cryptography, KeePassXC.Kdbx and ZXing.Net. Windows a
 
 ## Verification files
 
-- [Component inventory and licences (Polish PDF)](https://github.com/Vincenty64/Locktopus-Download/releases/download/v4.7.0-R5-download/Locktopus-SBOM.pdf) covers scope, dependencies and asset provenance. The first page lists SHA-256 hashes for the two packages.
-- [Windows (JSON)](https://github.com/Vincenty64/Locktopus-Download/releases/download/v4.7.0-R5-download/SBOM-Windows.json) and [Android (JSON)](https://github.com/Vincenty64/Locktopus-Download/releases/download/v4.7.0-R5-download/SBOM-Android.json) are CycloneDX 1.6 inventories. The **metadata.component** field identifies the package. The **components** and **dependencies** arrays describe the files, libraries and relationships.
-- [Licences and notices (TXT)](https://github.com/Vincenty64/Locktopus-Download/releases/download/v4.7.0-R5-download/THIRD-PARTY-NOTICES.txt) contains the original terms for both platforms.
-- [SHA-256 checksums](https://github.com/Vincenty64/Locktopus-Download/releases/download/v4.7.0-R5-download/SHA256.txt) and the [manifest signature](https://github.com/Vincenty64/Locktopus-Download/releases/download/v4.7.0-R5-download/SHA256.sig) cover both apps and the four documents above. [How to verify downloads](Verify-download-EN.md).
+- [Component inventory and licences (Polish PDF)](https://github.com/Vincenty64/Locktopus-Download/releases/download/v4.7.0-R6-download/Locktopus-SBOM.pdf) covers scope, dependencies and asset provenance. The first page lists SHA-256 hashes for the two packages.
+- [Windows (JSON)](https://github.com/Vincenty64/Locktopus-Download/releases/download/v4.7.0-R6-download/SBOM-Windows.json) and [Android (JSON)](https://github.com/Vincenty64/Locktopus-Download/releases/download/v4.7.0-R6-download/SBOM-Android.json) are CycloneDX 1.6 inventories. The **metadata.component** field identifies the package. The **components** and **dependencies** arrays describe the files, libraries and relationships.
+- [Licences and notices (TXT)](https://github.com/Vincenty64/Locktopus-Download/releases/download/v4.7.0-R6-download/THIRD-PARTY-NOTICES.txt) contains the original terms for both platforms.
+- [SHA-256 checksums](https://github.com/Vincenty64/Locktopus-Download/releases/download/v4.7.0-R6-download/SHA256.txt) and the [manifest signature](https://github.com/Vincenty64/Locktopus-Download/releases/download/v4.7.0-R6-download/SHA256.sig) cover both apps and the four documents above. [How to verify downloads](Verify-download-EN.md).
 
 ## Asset provenance
 

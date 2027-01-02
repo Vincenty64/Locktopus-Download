@@ -1,4 +1,4 @@
-Locktopus Morph X 4.7.0 R1
+Locktopus Morph X 4.7.0 R6
 
 Locktopus Morph X — Personal Cryptographic Data Protection System
 Choose a vault for documents, photos and other files. Choose a password database for account names, passwords and sign-in codes. You can use either on its own or keep a database inside a vault and give it a separate password.
@@ -7,6 +7,8 @@ A vault and a standalone database both use the .dat file extension. This guide c
 
 Before you start on Windows
 Extract the entire ZIP into one folder and start Locktopus from there. The EXE needs the libraries beside it. If Windows asks for a runtime, install Microsoft .NET Desktop Runtime 10 for Windows x64.
+
+On first launch, review the licence and tick the checkbox to enable Accept. Scrolling to the end is optional. Acceptance is saved locally. If the terms change, you will be asked again. Open Readme and select Software licence to review the terms and acceptance date.
 
 Expand Vaults or Password databases on the dashboard. If only one item is visible, expand the list inside that section too. Returning to the dashboard lets you switch between open files. Before leaving the computer, lock them or press Ctrl+Shift+L while Locktopus is active.
 

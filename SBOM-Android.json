@@ -1,20 +1,20 @@
 {
   "bomFormat": "CycloneDX",
   "specVersion": "1.6",
-  "version": 2,
-  "serialNumber": "urn:uuid:089dd269-0b17-4cd4-817d-02331241dfa6",
+  "version": 1,
+  "serialNumber": "urn:uuid:412d7101-9fa3-4785-916e-b5d693f857c9",
   "metadata": {
-    "timestamp": "2027-01-01T15:45:01Z",
+    "timestamp": "2027-01-02T12:14:49Z",
     "component": {
       "bom-ref": "product",
       "name": "Locktopus Morph X · Android",
       "type": "application",
-      "description": "SHA-256 of Locktopus-Morph-X-4.7.0-R5-Android.apk",
-      "version": "4.7.0 R5",
+      "description": "SHA-256 of Locktopus-Morph-X-4.7.0-R6-Android.apk",
+      "version": "4.7.0 R6",
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "442cef37357c3520b3ede3432f87171e10efc7454a7230a999eebf6f4eab9ecc"
+          "content": "efea86bf523a157d1b9f73c621f3a34986cf6c2150da1a8bb3b2dc8631a4f854"
         }
       ],
       "author": "Witold Parafiniuk",
@@ -24,8 +24,12 @@
           "value": "Distributed files and managed references. External platform interfaces are not redistributed. Runtime notice collections are broader than linked code."
         },
         {
+          "name": "locktopus:asset-provenance",
+          "value": "All graphics and dictionaries were created by AI as part of the Locktopus Morph X project."
+        },
+        {
           "name": "locktopus:versionCode",
-          "value": "474"
+          "value": "475"
         },
         {
           "name": "locktopus:dictionary-source:MorphPhraseWords.cs",
@@ -38,10 +42,6 @@
         {
           "name": "locktopus:dictionary-source:MorphSyllable.cs",
           "value": "6e16a8e53c12a7604ef0544e06b96dbc50f6149230f699e44cf7e9b0cf4739dc"
-        },
-        {
-          "name": "locktopus:asset-provenance",
-          "value": "All graphics and dictionaries were created by AI as part of the Locktopus Morph X project."
         }
       ]
     }
@@ -261,7 +261,7 @@
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "a5a6b023cc87cc6f1ff5d60eb054cb33318e53978faa8f9d1d9e719005051301"
+          "content": "ba71e4f4e28c0de4bade37ee86e836432e72c124633ca6fac0201d675cecf5fd"
         }
       ],
       "properties": [
@@ -271,7 +271,7 @@
         },
         {
           "name": "locktopus:lz4-sha256",
-          "value": "54ad8b01b3cd9c13b0b43d84218d325ef30ccf89b0da5903fca245e6dbb404d0"
+          "value": "dbd9e231b69ab7e81668390487ba5fdeec9b324cfeac6371a28c9a16cffb9433"
         }
       ]
     },
@@ -349,7 +349,7 @@
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "ed8f9afd150b727b00ef0f5d67af74a5bf6a32623cc845365e6be1933f833807"
+          "content": "081c4205da981b4fa0c973c7c2a0e092043cce035b88cc0ed9ccea1efaa3eda8"
         }
       ],
       "properties": [
@@ -359,7 +359,7 @@
         },
         {
           "name": "locktopus:lz4-sha256",
-          "value": "f0944bbde86abda675a43be78d3e5d3dd90e544322648a9c9108f3c27331b559"
+          "value": "000c99054fb19a0ed97dd43b755a6ea83fd1b20ce9c254e7e251a802bb16e08c"
         }
       ]
     },
@@ -4397,7 +4397,7 @@
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "a5a6b023cc87cc6f1ff5d60eb054cb33318e53978faa8f9d1d9e719005051301"
+          "content": "ba71e4f4e28c0de4bade37ee86e836432e72c124633ca6fac0201d675cecf5fd"
         }
       ],
       "properties": [
@@ -4407,7 +4407,7 @@
         },
         {
           "name": "locktopus:lz4-sha256",
-          "value": "54ad8b01b3cd9c13b0b43d84218d325ef30ccf89b0da5903fca245e6dbb404d0"
+          "value": "dbd9e231b69ab7e81668390487ba5fdeec9b324cfeac6371a28c9a16cffb9433"
         }
       ]
     },
@@ -4485,7 +4485,7 @@
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "ed8f9afd150b727b00ef0f5d67af74a5bf6a32623cc845365e6be1933f833807"
+          "content": "081c4205da981b4fa0c973c7c2a0e092043cce035b88cc0ed9ccea1efaa3eda8"
         }
       ],
       "properties": [
@@ -4495,7 +4495,7 @@
         },
         {
           "name": "locktopus:lz4-sha256",
-          "value": "f0944bbde86abda675a43be78d3e5d3dd90e544322648a9c9108f3c27331b559"
+          "value": "000c99054fb19a0ed97dd43b755a6ea83fd1b20ce9c254e7e251a802bb16e08c"
         }
       ]
     },
@@ -8532,7 +8532,7 @@
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "2af44755a6feaa660e2ca1745da99945cacbec8ecc21580a0905338d4bc3dcd5"
+          "content": "f51c06bfc150594dd623cda208dc3c286b02b3aaef620e10f9978cffdb497acd"
         }
       ]
     },
@@ -8741,7 +8741,7 @@
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "69925d088e0a15fc801c79e690ba0223c9d5feca6add079e895e3a2b75f49fa9"
+          "content": "dc020d36d4f86cdb2d0072af51a5eafb0289b5eba96bf890fc930730a3ff18e9"
         }
       ]
     },
@@ -8785,7 +8785,7 @@
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "f35ba705a17ddfec5668d9225c2183fd57fcc40d873240c4933b282dc5288826"
+          "content": "cbfd1a9c2a0a4c753016438bcd862f1834bf45b9456e9b1a6dc23e738992b2a4"
         }
       ]
     },
@@ -8851,7 +8851,7 @@
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "a7883683d42856ac3856a462af2ff0ecca31d18a225e680af26345c2ba9bbda2"
+          "content": "256e574a058b45c5bd83f9d65dfcd8e5c40d70b9b94f079194b087922417267c"
         }
       ]
     },
@@ -8895,7 +8895,7 @@
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "2774962072c39cf4bc50ba93765332b442a54f1a826343595c54af91b395331c"
+          "content": "e25e583f5364cc7ee33a11e7cf2a8caad727b3b4f447582893a10ab05b89339e"
         }
       ]
     },

@@ -2,6 +2,12 @@
 
 [English](#changelog) · [Wszystkie wydania](https://github.com/Vincenty64/Locktopus-Download/releases)
 
+## [4.7.0 R6](https://github.com/Vincenty64/Locktopus-Download/releases/tag/v4.7.0-R6-download)
+
+Przy pierwszym uruchomieniu R6 w Windows i na Androidzie wybierz język, zapoznaj się z licencją i zaznacz pole zgody. Przycisk **Akceptuję** stanie się wtedy aktywny. Nie musisz przewijać tekstu do końca.
+
+Aplikacja zapisuje potwierdzenie lokalnie na urządzeniu. Dopóki jest ono dostępne, kolejna aktualizacja poprosi o zgodę tylko wtedy, gdy zmienią się warunki licencji. Treść i datę akceptacji znajdziesz w **Readme → Licencja programu**.
+
 ## [4.7.0 R5](https://github.com/Vincenty64/Locktopus-Download/releases/tag/v4.7.0-R5-download)
 
 - W Readme obu aplikacji można teraz przeglądać licencje komponentów zewnętrznych bez dostępu do internetu.
@@ -35,6 +41,12 @@ Dodano podpisy cyfrowe MorphSignature na Windows i Androidzie oraz ostrzeżenia 
 # Changelog
 
 [Polski](#historia-zmian) · [All releases](https://github.com/Vincenty64/Locktopus-Download/releases)
+
+## [4.7.0 R6](https://github.com/Vincenty64/Locktopus-Download/releases/tag/v4.7.0-R6-download)
+
+When you first open R6 on Windows or Android, choose a language, review the licence and tick the checkbox to enable **Accept**. You can do this without scrolling to the end.
+
+The app saves your acceptance on this device. While that record is available, updates only ask again if the terms change. To review the terms and acceptance date, open **Readme → Software licence**.
 
 ## [4.7.0 R5](https://github.com/Vincenty64/Locktopus-Download/releases/tag/v4.7.0-R5-download)
 

@@ -24,11 +24,11 @@ In a trusted installation of Locktopus, open **Security → Verify APK package**
 Open PowerShell in the folder containing the download. Run the command for your file. Adjust the name if your browser renamed it.
 
 ```powershell
-(Get-FileHash -LiteralPath '.\Locktopus-Morph-X-4.7.0-R5-Windows-x64.zip' -Algorithm SHA256).Hash
+(Get-FileHash -LiteralPath '.\Locktopus-Morph-X-4.7.0-R6-Windows-x64.zip' -Algorithm SHA256).Hash
 ```
 
 ```powershell
-(Get-FileHash -LiteralPath '.\Locktopus-Morph-X-4.7.0-R5-Android.apk' -Algorithm SHA256).Hash
+(Get-FileHash -LiteralPath '.\Locktopus-Morph-X-4.7.0-R6-Android.apk' -Algorithm SHA256).Hash
 ```
 
 Compare all 64 characters with the expected checksum. Uppercase and lowercase letters are equivalent.

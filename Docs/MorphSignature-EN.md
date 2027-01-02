@@ -1,6 +1,6 @@
 # MorphSignature step by step
 
-[Home](../README.en.md) · [Polski](MorphSignature-PL.md) · Locktopus Morph X 4.7.0 R5
+[Home](../README.en.md) · [Polski](MorphSignature-PL.md) · Locktopus Morph X 4.7.0 R6
 
 **Do you need a signature?** If you just want to store encrypted data, you can leave **No check** selected. Signatures are especially useful when moving a vault between devices, receiving a backup from another person or checking whether a cloud copy is identical to the file that was signed.
 

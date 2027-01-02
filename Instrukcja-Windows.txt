@@ -1,4 +1,4 @@
-Locktopus Morph X 4.7.0 R5
+Locktopus Morph X 4.7.0 R6
 
 Locktopus Morph X — Personal Cryptographic Data Protection System
 Jeśli chcesz chronić dokumenty, zdjęcia lub inne pliki, utwórz sejf. Jeśli chcesz mieć pod ręką loginy, hasła i kody do kont, utwórz bazę haseł. Możesz korzystać z każdego z tych rozwiązań osobno. Możesz też schować bazę wewnątrz sejfu i otwierać ją drugim hasłem.
@@ -7,6 +7,10 @@ Zarówno sejf, jak i samodzielna baza są zapisane w pliku z rozszerzeniem .dat.
 
 Zanim zaczniesz pracę w Windows
 Rozpakuj cały pobrany pakiet ZIP do jednego folderu i uruchom program z tego folderu. Plik EXE korzysta z bibliotek znajdujących się obok niego. Jeśli system poprosi o środowisko uruchomieniowe, wybierz Microsoft .NET Desktop Runtime 10 dla Windows x64.
+
+Przy pierwszym uruchomieniu R6 w Windows i na Androidzie wybierz język, zapoznaj się z licencją i zaznacz pole zgody. Przycisk Akceptuję stanie się wtedy aktywny. Nie musisz przewijać tekstu do końca.
+
+Aplikacja zapisuje potwierdzenie lokalnie na urządzeniu. Dopóki jest ono dostępne, kolejna aktualizacja poprosi o zgodę tylko wtedy, gdy zmienią się warunki licencji. Treść i datę akceptacji znajdziesz w Readme → Licencja programu.
 
 Na pulpicie rozwiń Sejfy lub Bazy haseł. Jeśli widzisz tylko pierwszy plik, rozwiń również listę w tej sekcji. Powrót na pulpit pozwala przełączyć się między otwartymi plikami. Gdy odchodzisz od komputera, wybierz blokadę lub użyj Ctrl+Shift+L w aktywnym oknie programu.
 

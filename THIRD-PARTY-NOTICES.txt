@@ -1,4 +1,4 @@
-Locktopus Morph X 4.7.0 R5  |  THIRD-PARTY NOTICES
+Locktopus Morph X 4.7.0 R6  |  THIRD-PARTY NOTICES
 Windows x64 and Android (arm64-v8a, x86_64). Original notices follow.
 Both: BouncyCastle.Cryptography 2.7.0 (MIT), KeePassXC.Kdbx 0.5.3 (MIT), ZXing.Net 0.16.11 (Apache-2.0).
 Windows: libsodium 1.0.23 (ISC), Rust core 1.100.1 (MIT OR Apache-2.0). Full Rust toolchain notices cover more than this no_std module uses.

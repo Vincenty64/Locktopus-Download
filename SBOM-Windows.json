@@ -1,20 +1,20 @@
 {
   "bomFormat": "CycloneDX",
   "specVersion": "1.6",
-  "version": 2,
-  "serialNumber": "urn:uuid:51e0c6fa-74d6-4a88-8fa5-b7719d74034e",
+  "version": 1,
+  "serialNumber": "urn:uuid:2a95f93b-5dbe-4002-a49a-1ad74971a874",
   "metadata": {
-    "timestamp": "2027-01-01T15:45:01Z",
+    "timestamp": "2027-01-02T12:14:47Z",
     "component": {
       "bom-ref": "product",
       "name": "Locktopus Morph X · Windows",
       "type": "application",
-      "description": "SHA-256 of Locktopus-Morph-X-4.7.0-R5-Windows-x64.zip",
-      "version": "4.7.0 R5",
+      "description": "SHA-256 of Locktopus-Morph-X-4.7.0-R6-Windows-x64.zip",
+      "version": "4.7.0 R6",
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "768ea1f84d680d3c786680d58ac240d5dfa8ef53ab61fd4452332fa2df833076"
+          "content": "6b1e5b11a64982af3da11b79616a55d923e3e4185d985870a8a373e13782e27d"
         }
       ],
       "author": "Witold Parafiniuk",
@@ -22,6 +22,10 @@
         {
           "name": "locktopus:inventory",
           "value": "Distributed files and managed references. External platform interfaces are not redistributed. Runtime notice collections are broader than linked code."
+        },
+        {
+          "name": "locktopus:asset-provenance",
+          "value": "All graphics and dictionaries were created by AI as part of the Locktopus Morph X project."
         },
         {
           "name": "locktopus:dictionary-source:MorphPhraseWords.cs",
@@ -34,10 +38,6 @@
         {
           "name": "locktopus:dictionary-source:MorphSyllable.cs",
           "value": "6e16a8e53c12a7604ef0544e06b96dbc50f6149230f699e44cf7e9b0cf4739dc"
-        },
-        {
-          "name": "locktopus:asset-provenance",
-          "value": "All graphics and dictionaries were created by AI as part of the Locktopus Morph X project."
         }
       ]
     }
@@ -303,11 +303,11 @@
       "bom-ref": "bin/Locktopus.dll",
       "name": "Locktopus.dll",
       "type": "file",
-      "version": "4.7.0.5",
+      "version": "4.7.0.6",
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "f64454ead5286a43ce43b389776d3d5e5540241e9d285adac034837602c80546"
+          "content": "f8647dcb0b3b1556ce02afc9b97dfd4715ddb23c2f3791f8cc573b598c30c510"
         }
       ],
       "properties": [
@@ -460,20 +460,20 @@
       ]
     },
     {
-      "bom-ref": "bin/Locktopus Morph X 4.7.0 R5.exe",
-      "name": "Locktopus Morph X 4.7.0 R5.exe",
+      "bom-ref": "bin/Locktopus Morph X 4.7.0 R6.exe",
+      "name": "Locktopus Morph X 4.7.0 R6.exe",
       "type": "file",
-      "version": "4.7.0.5",
+      "version": "4.7.0.6",
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "8a59b780484b9c1829683f3e55937169319a7bd1d39d34be5424680bd3e7a10a"
+          "content": "8afde4c2d071e3f9b2a6bfa2d4c96b2d5165ec2753f625b2cc9b254e29960ff1"
         }
       ],
       "properties": [
         {
           "name": "locktopus:location",
-          "value": "Locktopus Morph X 4.7.0 R5.exe"
+          "value": "Locktopus Morph X 4.7.0 R6.exe"
         },
         {
           "name": "locktopus:external-assembly-reference",
@@ -497,7 +497,7 @@
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "7df4f38cbd4edeb3aa5fa6f7f16e8227a21f58b843b965649def3fcfd31d2c2b"
+          "content": "6e448aae270266acf2faa7107838b0dbabc97e0db7129ecc639b6537eedd1687"
         }
       ],
       "properties": [
@@ -715,7 +715,7 @@
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "24c80a4e481c8f02fa4b609d14aa9da94d1306c2efe92a22c6bf88760ba18e4a"
+          "content": "ba65737062ad444aed3ed23f1c0b2ff8fcd7084868adced63d84e82af3106183"
         }
       ]
     },
@@ -726,7 +726,7 @@
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "adeae2d95b829b32848a67694b5e2ec517d4902e74ab7bf307c0d7368ee9023f"
+          "content": "f8b62c2aa61a692c4aed2f3226782d129b432fe3711be57671ff9ef8262f32de"
         }
       ]
     },
@@ -929,7 +929,7 @@
         "archive/licenses/OFL-1.1.txt",
         "archive/licenses/Unicode-3.0.txt",
         "bc",
-        "bin/Locktopus Morph X 4.7.0 R5.exe",
+        "bin/Locktopus Morph X 4.7.0 R6.exe",
         "bin/Locktopus.Capture.exe",
         "bin/Locktopus.dll",
         "core",
@@ -1011,7 +1011,7 @@
       ]
     },
     {
-      "ref": "bin/Locktopus Morph X 4.7.0 R5.exe",
+      "ref": "bin/Locktopus Morph X 4.7.0 R6.exe",
       "dependsOn": [
         "bin/Locktopus.dll",
         "os"
