@@ -80,7 +80,7 @@ Wylosuj hasło, krótką historię lub ciąg sylab. W MorphTrainer możesz ćwic
 
 ## Funkcje zaawansowane
 
-Dostosuj profil ochrony, maskowanie rozmiaru i ustawienia sesji. Zarządzaj kopiami zapasowymi, historią wpisów i wymianą danych przez KDBX.
+Dostosuj profil ochrony, maskowanie rozmiaru i ustawienia sesji. Zarządzaj kopiami zapasowymi, historią wpisów i wymianą danych z programami obsługującymi format KDBX.
 
 [Przewodnik po ustawieniach zaawansowanych](Docs/Zaawansowane-PL.md)
 

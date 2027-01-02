@@ -80,7 +80,7 @@ Generate a random password, a short story or a sequence of syllables. Use MorphT
 
 ## Advanced features
 
-Adjust protection profiles, size masking and session settings. Manage backups, entry history and KDBX transfers.
+Adjust protection profiles, size masking and session settings. Manage backups and entry history. Exchange data with applications that support the KDBX format.
 
 [Explore advanced settings](Docs/Advanced-EN.md)
 

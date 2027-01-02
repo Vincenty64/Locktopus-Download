@@ -53,7 +53,7 @@ Rozwiń wybrany temat, aby sprawdzić, które ustawienia warto dobrać do swoich
 
 **Historia i kosz.** Jeśli omyłkowo zmienisz wartość pola, sprawdź historię wpisu. Usunięte wpisy znajdziesz w koszu do czasu jego opróżnienia. Przywrócenie dawnych wartości pól nie przywraca poprzedniej treści załączników.
 
-**Eksport KDBX.** Aby przenieść dane do KeePassXC lub KeePassDX, wyeksportuj bazę do KDBX. Eksport obejmuje aktywne wpisy, grupy i pola własne. Historia, kosz, tagi Morph, ulubione i terminy pozostają w źródłowej bazie DAT. Przed przekazaniem pliku sprawdź również notatki i pola własne.
+**Eksport KDBX.** Aby przenieść dane do innych programów obsługujących format KDBX, wyeksportuj bazę w tym formacie. Eksport obejmuje aktywne wpisy, grupy i pola własne. Historia, kosz, tagi Morph, ulubione i terminy pozostają w źródłowej bazie DAT. Przed przekazaniem pliku sprawdź również notatki i pola własne.
 
 </details>
 

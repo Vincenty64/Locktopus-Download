@@ -53,7 +53,7 @@ Expand a topic to find settings that suit your devices and the way you work.
 
 **History and recycle bin.** If you accidentally change a field, check the entry history. Deleted entries remain in the recycle bin until you empty it. Restoring earlier field values does not restore previous attachment contents.
 
-**KDBX export.** To move data to KeePassXC or KeePassDX, export your database to KDBX. The export includes active entries, groups and custom fields. History, the recycle bin, Morph tags, favourites and due dates remain in the original DAT database. Review notes and custom fields before sharing the file.
+**KDBX export.** To transfer data to other applications that support the KDBX format, export your database in that format. The export includes active entries, groups and custom fields. History, the recycle bin, Morph tags, favourites and due dates remain in the original DAT database. Review notes and custom fields before sharing the file.
 
 </details>
 
