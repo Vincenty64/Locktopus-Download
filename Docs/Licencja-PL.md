@@ -1,6 +1,6 @@
 # Locktopus Morph X — licencja użytkownika końcowego
 
-**Wersja warunków 1.0 · Windows i Android**  
+**Wersja warunków 1.1 · Windows i Android**  
 **Autor i licencjodawca — Witold Parafiniuk**
 
 [Strona główna](../README.md) · [Licencje komponentów i SBOM](SBOM-PL.md) · [Zgłaszanie podatności](../SECURITY.md)
@@ -50,16 +50,18 @@
 ## 7. Dane użytkownika i odzyskiwanie dostępu
 
 1. Użytkownik zachowuje przysługujące mu prawa do swoich danych. Licencja nie przyznaje Autorowi prawa dostępu do haseł, dokumentów, kluczy ani zawartości sejfów użytkownika.
-2. Przechowuj aktualne kopie zapasowe plików DAT i okresowo sprawdzaj możliwość ich odtworzenia. Materiały odzyskiwania zabezpiecz oddzielnie. Przed aktualizacją, migracją lub importem zachowaj kopię danych źródłowych.
+2. Zachowuj aktualne kopie plików DAT na niezależnym nośniku lub w innej chronionej lokalizacji. Regularnie sprawdzaj, czy możesz otworzyć kopię i odczytać dane. Sama synchronizacja może powielić uszkodzenie lub usunięcie pliku. Zabezpiecz potrzebne klucze i materiały odzyskiwania oddzielnie od kopii danych. Przed aktualizacją, migracją lub importem zachowaj sprawdzoną kopię danych źródłowych.
 3. Utrata wymaganych haseł, kluczy lub materiałów odzyskiwania może trwale uniemożliwić odczyt danych. Autor nie zapewnia usługi odzyskiwania utraconych danych lub poświadczeń.
 4. Dodanie dokumentu do sejfu pozostawia oryginał w jego dotychczasowej lokalizacji. Kopie wyeksportowane bez szyfrowania wymagają odrębnej ochrony.
+5. Błąd Programu lub jego aktualizacji, awaria urządzenia, uszkodzenie pliku albo błąd synchronizacji mogą spowodować trwałą utratę danych lub dostępu do nich nawet wtedy, gdy masz prawidłowe hasło i wszystkie wymagane klucze. Nie przechowuj jedynej kopii ważnych danych w Programie. Zapewnij sobie niezależny, odpowiednio zabezpieczony sposób dostępu do nich.
 
 ## 8. Odpowiedzialność, aktualizacje i pomoc
 
-1. Autor nie udziela dodatkowej gwarancji całkowitej odporności Programu na zagrożenia, bezbłędnego działania ani możliwości odzyskania danych w każdej sytuacji. Przed użyciem zapoznaj się z [opisem zakresu ochrony](Ochrona-PL.md).
-2. Odpowiedzialność Autora za działanie Programu i ewentualne szkody, w tym utratę danych, określają właściwe przepisy prawa. Niniejsze warunki nie wyłączają ani nie ograniczają odpowiedzialności, której nie można wyłączyć lub ograniczyć umową.
-3. Bezpłatna licencja nie obejmuje indywidualnej obsługi technicznej, gwarantowanego czasu odpowiedzi ani zobowiązania do opracowania nowych funkcji. Pozostają w mocy obowiązki dotyczące zgodności Programu z umową, aktualizacji i bezpieczeństwa, jeśli wynikają z właściwych przepisów.
-4. Problemy z działaniem Programu możesz zgłosić Autorowi, podając wersję, system i opis problemu bez danych poufnych. Zgłoszenia dotyczące bezpieczeństwa kieruj kanałem wskazanym w punkcie 5.
+1. Autor udostępnia Program nieodpłatnie do użytku określonego w punkcie 2, w stanie, w jakim się znajduje. Nie udziela dodatkowej gwarancji nieprzerwanego lub bezbłędnego działania, przydatności do szczególnego celu, całkowitej odporności na zagrożenia ani odzyskania danych w każdej sytuacji. Przed użyciem zapoznaj się z [opisem zakresu ochrony](Ochrona-PL.md).
+2. W ramach bezpłatnej licencji, w zakresie dozwolonym przez prawo i z zastrzeżeniem punktu 8.3, wyłącza się odpowiedzialność umowną Autora za szkody majątkowe wynikłe ze zwykłego niedbalstwa, polegające na utracie lub uszkodzeniu danych, utracie dostępu do nich, poniesieniu kosztów ich odtworzenia lub utracie korzyści. Dotyczy to również takich szkód spowodowanych błędem Programu lub jego aktualizacji.
+3. Wyłączenie z punktu 8.2 nie dotyczy konsumentów ani osób, którym prawo przyznaje w tym zakresie taką samą ochronę. Nie obejmuje szkód wyrządzonych umyślnie lub wskutek rażącego niedbalstwa, szkód na osobie ani odpowiedzialności, której nie można ograniczyć lub wyłączyć umową. Akceptacja licencji nie oznacza zrzeczenia się ustawowych praw.
+4. Bezpłatna licencja nie obejmuje indywidualnej obsługi technicznej, gwarantowanego czasu odpowiedzi ani zobowiązania do opracowania nowych funkcji. Pozostają w mocy obowiązki dotyczące zgodności Programu z umową, aktualizacji i bezpieczeństwa, jeśli wynikają z właściwych przepisów.
+5. Problemy z działaniem Programu możesz zgłosić Autorowi, podając wersję, system i opis problemu bez danych poufnych. Zgłoszenia dotyczące bezpieczeństwa kieruj kanałem wskazanym w punkcie 5.
 
 ## 9. Czas obowiązywania i zmiany warunków
 

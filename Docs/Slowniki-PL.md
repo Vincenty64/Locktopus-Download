@@ -1,6 +1,6 @@
 # Słowniki
 
-[**Pobierz sześć słowników (ZIP)**](https://github.com/Vincenty64/Locktopus-Download/releases/download/v4.7.0-R6-download/Locktopus-Slowniki.zip) · [Sumy kontrolne słowników](../Slowniki/SHA256.txt)
+[**Pobierz sześć słowników (ZIP)**](https://github.com/Vincenty64/Locktopus-Download/releases/download/v4.7.0-R7-download/Locktopus-Slowniki.zip) · [Sumy kontrolne słowników](../Slowniki/SHA256.txt)
 
 Po rozpakowaniu wybierz w aplikacji plik TXT odpowiedni dla generatora. Słowniki możesz też potraktować jako **wzory do tworzenia własnych**. Skopiuj przykład, dodaj słowa lub sylaby i zapisz plik w UTF-8. W MorphPhrase zachowaj nazwy kategorii i średniki, na przykład `kto;latarnik`.
 

@@ -1,6 +1,6 @@
 # Dictionaries
 
-[**Download all six dictionaries (ZIP)**](https://github.com/Vincenty64/Locktopus-Download/releases/download/v4.7.0-R6-download/Locktopus-Slowniki.zip) · [Dictionary checksums](../Slowniki/SHA256.txt)
+[**Download all six dictionaries (ZIP)**](https://github.com/Vincenty64/Locktopus-Download/releases/download/v4.7.0-R7-download/Locktopus-Slowniki.zip) · [Dictionary checksums](../Slowniki/SHA256.txt)
 
 Extract the archive and select the TXT file for your generator in the app. You can also **build your own dictionary** by copying an example, adding words or syllables and saving it as UTF-8. For MorphPhrase, preserve the category names and semicolons used in the sample, such as `kto;baker`.
 

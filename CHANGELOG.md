@@ -2,6 +2,14 @@
 
 [English](#changelog) · [Wszystkie wydania](https://github.com/Vincenty64/Locktopus-Download/releases)
 
+## [4.7.0 R7](https://github.com/Vincenty64/Locktopus-Download/releases/tag/v4.7.0-R7-download)
+
+**R7 wprowadza licencję 1.1.** Po aktualizacji z R6 aplikacja ponownie poprosi o zgodę, ponieważ zmieniły się warunki. Punkty 7 i 8 opisują ryzyko utraty danych, zasady tworzenia kopii oraz zakres i wyjątki od ograniczenia odpowiedzialności autora.
+
+Przed aktualizacją zachowaj niezależną kopię pliku DAT i sprawdź, czy możesz ją otworzyć. Błąd programu lub uszkodzenie pliku mogą uniemożliwić odczyt danych nawet przy prawidłowym haśle i komplecie kluczy.
+
+[Licencja 1.1](Docs/Licencja-PL.md) · [Licencja 1.0 dla R6](https://github.com/Vincenty64/Locktopus-Download/blob/v4.7.0-R6-download/Docs/Licencja-PL.md)
+
 ## [4.7.0 R6](https://github.com/Vincenty64/Locktopus-Download/releases/tag/v4.7.0-R6-download)
 
 Przy pierwszym uruchomieniu R6 w Windows i na Androidzie wybierz język, zapoznaj się z licencją i zaznacz pole zgody. Przycisk **Akceptuję** stanie się wtedy aktywny. Nie musisz przewijać tekstu do końca.
@@ -41,6 +49,14 @@ Dodano podpisy cyfrowe MorphSignature na Windows i Androidzie oraz ostrzeżenia 
 # Changelog
 
 [Polski](#historia-zmian) · [All releases](https://github.com/Vincenty64/Locktopus-Download/releases)
+
+## [4.7.0 R7](https://github.com/Vincenty64/Locktopus-Download/releases/tag/v4.7.0-R7-download)
+
+**R7 introduces licence 1.1.** When you upgrade from R6, the app asks you to accept the revised terms. Sections 7 and 8 explain the risk of data loss, how to keep backups, and the scope and exceptions of the author’s liability limitation.
+
+Before updating, keep an independent copy of your DAT file and check that you can open it. A software error or file corruption may prevent access even if you have the correct password and all required keys.
+
+[Licence 1.1](Docs/Licence-EN.md) · [Licence 1.0 for R6](https://github.com/Vincenty64/Locktopus-Download/blob/v4.7.0-R6-download/Docs/Licence-EN.md)
 
 ## [4.7.0 R6](https://github.com/Vincenty64/Locktopus-Download/releases/tag/v4.7.0-R6-download)
 

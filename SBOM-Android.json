@@ -2,19 +2,19 @@
   "bomFormat": "CycloneDX",
   "specVersion": "1.6",
   "version": 1,
-  "serialNumber": "urn:uuid:412d7101-9fa3-4785-916e-b5d693f857c9",
+  "serialNumber": "urn:uuid:24bca2ac-649e-4cbc-8191-7ba0e69e1ea4",
   "metadata": {
-    "timestamp": "2027-01-02T12:14:49Z",
+    "timestamp": "2027-01-02T13:25:32Z",
     "component": {
       "bom-ref": "product",
       "name": "Locktopus Morph X · Android",
       "type": "application",
-      "description": "SHA-256 of Locktopus-Morph-X-4.7.0-R6-Android.apk",
-      "version": "4.7.0 R6",
+      "description": "SHA-256 of Locktopus-Morph-X-4.7.0-R7-Android.apk",
+      "version": "4.7.0 R7",
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "efea86bf523a157d1b9f73c621f3a34986cf6c2150da1a8bb3b2dc8631a4f854"
+          "content": "666fbc00bcbf27af90da5790d369e70e3c83a0944f5e98d459769fa162520c80"
         }
       ],
       "author": "Witold Parafiniuk",
@@ -29,7 +29,7 @@
         },
         {
           "name": "locktopus:versionCode",
-          "value": "475"
+          "value": "476"
         },
         {
           "name": "locktopus:dictionary-source:MorphPhraseWords.cs",
@@ -261,7 +261,7 @@
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "ba71e4f4e28c0de4bade37ee86e836432e72c124633ca6fac0201d675cecf5fd"
+          "content": "c4781688b6b481425bdc0fa30d1f6ffb8cc0155beab12602b0889451aa4b2e30"
         }
       ],
       "properties": [
@@ -271,7 +271,7 @@
         },
         {
           "name": "locktopus:lz4-sha256",
-          "value": "dbd9e231b69ab7e81668390487ba5fdeec9b324cfeac6371a28c9a16cffb9433"
+          "value": "db312992fdf8983466e2d1f9a7ba3861ee8639355d3091a9e1e021db4b9dca8b"
         }
       ]
     },
@@ -349,7 +349,7 @@
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "081c4205da981b4fa0c973c7c2a0e092043cce035b88cc0ed9ccea1efaa3eda8"
+          "content": "f529663b634748d042959274a938f6b15d306438396fe2deaa5c78460d33f77a"
         }
       ],
       "properties": [
@@ -359,7 +359,7 @@
         },
         {
           "name": "locktopus:lz4-sha256",
-          "value": "000c99054fb19a0ed97dd43b755a6ea83fd1b20ce9c254e7e251a802bb16e08c"
+          "value": "f5c0b6880bf9e839ed19e3655e5ba993ef1297e42461a3c9629a9b4993699a84"
         }
       ]
     },
@@ -4397,7 +4397,7 @@
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "ba71e4f4e28c0de4bade37ee86e836432e72c124633ca6fac0201d675cecf5fd"
+          "content": "c4781688b6b481425bdc0fa30d1f6ffb8cc0155beab12602b0889451aa4b2e30"
         }
       ],
       "properties": [
@@ -4407,7 +4407,7 @@
         },
         {
           "name": "locktopus:lz4-sha256",
-          "value": "dbd9e231b69ab7e81668390487ba5fdeec9b324cfeac6371a28c9a16cffb9433"
+          "value": "db312992fdf8983466e2d1f9a7ba3861ee8639355d3091a9e1e021db4b9dca8b"
         }
       ]
     },
@@ -4485,7 +4485,7 @@
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "081c4205da981b4fa0c973c7c2a0e092043cce035b88cc0ed9ccea1efaa3eda8"
+          "content": "f529663b634748d042959274a938f6b15d306438396fe2deaa5c78460d33f77a"
         }
       ],
       "properties": [
@@ -4495,7 +4495,7 @@
         },
         {
           "name": "locktopus:lz4-sha256",
-          "value": "000c99054fb19a0ed97dd43b755a6ea83fd1b20ce9c254e7e251a802bb16e08c"
+          "value": "f5c0b6880bf9e839ed19e3655e5ba993ef1297e42461a3c9629a9b4993699a84"
         }
       ]
     },
@@ -8532,7 +8532,7 @@
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "f51c06bfc150594dd623cda208dc3c286b02b3aaef620e10f9978cffdb497acd"
+          "content": "53fad47a12ab4aab625230e012f4b903bd5e268ffdfdd3eec104ff6c1d1b38fb"
         }
       ]
     },
@@ -8741,7 +8741,7 @@
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "dc020d36d4f86cdb2d0072af51a5eafb0289b5eba96bf890fc930730a3ff18e9"
+          "content": "9e7b90ac1809d7efb8e26721b020bff95afd127d9f6dde24585ddb53fcd46217"
         }
       ]
     },
@@ -8785,7 +8785,7 @@
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "cbfd1a9c2a0a4c753016438bcd862f1834bf45b9456e9b1a6dc23e738992b2a4"
+          "content": "030d7816cb38759037f3d3504f1ddcf487126b567f47526dd8d28b8c3110efd3"
         }
       ]
     },
@@ -8851,7 +8851,7 @@
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "256e574a058b45c5bd83f9d65dfcd8e5c40d70b9b94f079194b087922417267c"
+          "content": "0914cb3673f754ff14af8b4891edce219ab1be7896f0b2ac7b01431ac698480a"
         }
       ]
     },
@@ -8895,7 +8895,7 @@
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "e25e583f5364cc7ee33a11e7cf2a8caad727b3b4f447582893a10ab05b89339e"
+          "content": "8c433c645ee9735488af034881f1496aae9d5628af58f4e43fe1f0cf94141c76"
         }
       ]
     },

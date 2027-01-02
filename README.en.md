@@ -16,27 +16,27 @@ GitHub counts downloads of assets for this release. The download counter refresh
 
 **Locktopus works without an internet connection.** [Offline use](#privacy-and-offline-use)
 
-## New in 4.7.0 R6
+## New in 4.7.0 R7
 
-When you first open R6 on Windows or Android, choose a language, review the licence and tick the checkbox to enable **Accept**. You can do this without scrolling to the end.
+**R7 introduces licence 1.1.** When you upgrade from R6, the app asks you to accept the revised terms. Sections 7 and 8 explain the risk of data loss, how to keep backups, and the scope and exceptions of the author’s liability limitation.
 
-The app saves your acceptance on this device. While that record is available, updates only ask again if the terms change. To review the terms and acceptance date, open **Readme → Software licence**.
+Before updating, keep an independent copy of your DAT file and check that you can open it. A software error or file corruption may prevent access even if you have the correct password and all required keys.
 
-[Software licence](Docs/Licence-EN.md)
+[Licence 1.1](Docs/Licence-EN.md) · [Licence 1.0 for R6](https://github.com/Vincenty64/Locktopus-Download/blob/v4.7.0-R6-download/Docs/Licence-EN.md)
 
 ## Locktopus in 4 minutes
 
 See how to create a vault, add documents and store a password database inside it. The video also covers the password generator, Shamir’s secret sharing, access recovery and digital signature verification.
 
-[<img src="Docs/Locktopus-Morph-X-PL.jpg" alt="Locktopus in 4 minutes" width="480">](https://github.com/Vincenty64/Locktopus-Download/releases/download/v4.7.0-R6-download/Locktopus-Morph-X-PL.mp4)
+[<img src="Docs/Locktopus-Morph-X-PL.jpg" alt="Locktopus in 4 minutes" width="480">](https://github.com/Vincenty64/Locktopus-Download/releases/download/v4.7.0-R7-download/Locktopus-Morph-X-PL.mp4)
 
-[**Download the video in Polish**](https://github.com/Vincenty64/Locktopus-Download/releases/download/v4.7.0-R6-download/Locktopus-Morph-X-PL.mp4) · MP4 · Full HD · 04:00 · 22 MB
+[**Download the video in Polish**](https://github.com/Vincenty64/Locktopus-Download/releases/download/v4.7.0-R7-download/Locktopus-Morph-X-PL.mp4) · MP4 · Full HD · 04:00 · 22 MB
 
 ## Download
 
-[![Download Locktopus (Windows x64 · ZIP)](Docs/Windows-EN.svg)](https://github.com/Vincenty64/Locktopus-Download/releases/download/v4.7.0-R6-download/Locktopus-Morph-X-4.7.0-R6-Windows-x64.zip) [![Download Locktopus (Android 11+ · APK)](Docs/Android-EN.svg)](https://github.com/Vincenty64/Locktopus-Download/releases/download/v4.7.0-R6-download/Locktopus-Morph-X-4.7.0-R6-Android.apk)
+[![Download Locktopus (Windows x64 · ZIP)](Docs/Windows-EN.svg)](https://github.com/Vincenty64/Locktopus-Download/releases/download/v4.7.0-R7-download/Locktopus-Morph-X-4.7.0-R7-Windows-x64.zip) [![Download Locktopus (Android 11+ · APK)](Docs/Android-EN.svg)](https://github.com/Vincenty64/Locktopus-Download/releases/download/v4.7.0-R7-download/Locktopus-Morph-X-4.7.0-R7-Android.apk)
 
-**Version 4.7.0** · [R6 release on GitHub](https://github.com/Vincenty64/Locktopus-Download/releases/latest)
+**Version 4.7.0** · [R7 release on GitHub](https://github.com/Vincenty64/Locktopus-Download/releases/latest)
 
 Windows x64 requires .NET Desktop Runtime 10. Android requires version 11 or later. Back up your DAT files before updating.
 
@@ -90,7 +90,7 @@ Adjust protection profiles, size masking and session settings. Manage backups an
 
 This 18-page guide explains how to respond to a lost phone, exposed recovery card or conflicting copies of a DAT file.
 
-[**Download the English PDF**](https://github.com/Vincenty64/Locktopus-Download/raw/main/Docs/Locktopus-Security-4.7.0-R6-EN.pdf) · [Pobierz PDF po polsku](https://github.com/Vincenty64/Locktopus-Download/raw/main/Docs/Locktopus-Security-4.7.0-R6-PL.pdf)
+[**Download the English PDF**](https://github.com/Vincenty64/Locktopus-Download/raw/main/Docs/Locktopus-Security-4.7.0-R7-EN.pdf) · [Pobierz PDF po polsku](https://github.com/Vincenty64/Locktopus-Download/raw/main/Docs/Locktopus-Security-4.7.0-R7-PL.pdf)
 
 ## Technical guide
 
@@ -100,7 +100,7 @@ Follow a database from creation on a laptop to unlocking on a phone. The 28-page
 
 ## Dictionaries
 
-[**Download all six dictionaries (ZIP)**](https://github.com/Vincenty64/Locktopus-Download/releases/download/v4.7.0-R6-download/Locktopus-Slowniki.zip) · [Dictionary checksums](Slowniki/SHA256.txt)
+[**Download all six dictionaries (ZIP)**](https://github.com/Vincenty64/Locktopus-Download/releases/download/v4.7.0-R7-download/Locktopus-Slowniki.zip) · [Dictionary checksums](Slowniki/SHA256.txt)
 
 Use six Polish and English word lists for phrases, stories and syllables, or use them as templates for your own lists.
 

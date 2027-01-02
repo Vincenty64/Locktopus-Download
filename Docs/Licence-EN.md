@@ -1,6 +1,6 @@
 # Locktopus Morph X — End User Licence Agreement (EULA)
 
-**Licence version 1.0 · Windows and Android**  
+**Licence version 1.1 · Windows and Android**  
 **Author and licensor — Witold Parafiniuk**
 
 [Overview](../README.en.md) · [Component licences and SBOM](SBOM-EN.md) · [Report a vulnerability](../SECURITY.md#report-a-vulnerability-privately)
@@ -50,16 +50,18 @@
 ## 7. User data and access recovery
 
 1. You retain your rights to your data. This licence does not grant the Author access to your passwords, documents, keys or vault contents.
-2. Keep up-to-date backups of your DAT files and periodically check that you can restore them. Store recovery materials securely and separately. Keep a copy of the original data before updating, migrating or importing.
+2. Keep current backups of your DAT files on separate storage or in another secure location. Regularly check that you can open a backup and read the data. Synchronisation alone can propagate corruption or deletion. Secure the required keys and recovery materials separately from data backups. Before updating, migrating or importing, retain a verified copy of the original data.
 3. Losing the required passwords, keys or recovery materials may make your data permanently unreadable. The Author does not provide a service for recovering lost data or credentials.
 4. Adding a document to a vault leaves the original in its existing location. Copies exported without encryption require separate protection.
+5. A defect in the Software or an update, device failure, file corruption or a synchronisation error can permanently destroy data or prevent access even if you have the correct password and all required keys. Do not keep the only copy of important data in the Software. Maintain an independent, appropriately secured way to access it.
 
 ## 8. Liability, updates and support
 
-1. The Author gives no additional guarantee that the Software will be immune to all threats, operate without errors or allow data recovery in every situation. Before using it, read the [description of the scope of protection](Protection-EN.md).
-2. Applicable law governs the Author’s liability for the operation of the Software and any resulting damage, including data loss. These terms do not exclude or limit any liability that cannot lawfully be excluded or limited by agreement.
-3. The free licence does not include individual technical support, a guaranteed response time or a commitment to develop new features. Any applicable statutory obligations concerning conformity of the Software with the agreement, updates and security remain in force.
-4. You may report problems to the Author by providing the Software version, operating system and a description of the problem without confidential data. Use the channel specified in Section 5 for security reports.
+1. The Author provides the Software free of charge for the use specified in Section 2, as is. The Author gives no additional guarantee of uninterrupted or error-free operation, fitness for a particular purpose, complete protection against threats or successful data recovery in every situation. Before using it, read the [description of the scope of protection](Protection-EN.md).
+2. Under the free licence, to the extent permitted by law and subject to Section 8.3, the Author excludes contractual liability for financial losses caused by ordinary negligence consisting of loss or corruption of data, loss of access to data, data recovery costs or lost profits. This includes such losses caused by defects in the Software or its updates.
+3. The exclusion in Section 8.2 does not apply to consumers or persons entitled by law to equivalent protection in this respect. It does not cover intentional harm, gross negligence, personal injury or any liability that cannot lawfully be limited or excluded by agreement. Accepting this licence does not waive statutory rights.
+4. The free licence does not include individual technical support, a guaranteed response time or a commitment to develop new features. Any applicable statutory obligations concerning conformity of the Software with the agreement, updates and security remain in force.
+5. You may report problems to the Author by providing the Software version, operating system and a description of the problem without confidential data. Use the channel specified in Section 5 for security reports.
 
 ## 9. Duration and changes to the terms
 

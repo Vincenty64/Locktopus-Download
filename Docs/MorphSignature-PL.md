@@ -1,6 +1,6 @@
 # MorphSignature krok po kroku
 
-[Strona główna](../README.md) · [English](MorphSignature-EN.md) · Locktopus Morph X 4.7.0 R6
+[Strona główna](../README.md) · [English](MorphSignature-EN.md) · Locktopus Morph X 4.7.0 R7
 
 **Czy potrzebujesz podpisu?** Jeśli chcesz po prostu przechowywać zaszyfrowane dane, możesz pozostawić ustawienie **Bez kontroli**. Podpis przydaje się szczególnie wtedy, gdy przenosisz sejf między urządzeniami, odbierasz kopie od innej osoby lub chcesz sprawdzić, czy plik w chmurze jest dokładnie tym, który został podpisany.
 
